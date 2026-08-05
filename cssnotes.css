@@ -1,0 +1,355 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+  user-select: none;
+}
+body,html{
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  color: white;
+}
+.main .main-nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    background: linear-gradient(to bottom , rgb(187, 2, 2) , rgb(92, 2, 2));
+    padding: 10px 12px;
+    position: fixed;
+    left: 100px;
+    top: 60px;
+    z-index: 20;
+    border-radius: 5px;
+    transition: all .3s ease-in;
+}
+.main .main-nav a:hover{
+    box-shadow: 0px 0px 30px rgb(187, 2, 2);
+    scale: 1.1;
+}
+.main .card-container{
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px; 
+    background: url(background2.png); 
+    background-size: cover;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+.main .card-container .card-title{
+    width: 50%;
+    text-align: center;
+}
+.main .card-container .card-title h2{
+    font-size: 100px;
+    font-weight: 600;
+    opacity: 0.8;
+    letter-spacing: -3px;
+    margin-top: 50px;
+}
+.main .card-container .card-title p{
+    font-size: 1.2rem;
+    opacity: 0.7;
+    margin-top: 10px;
+}
+.main .card-container .main-cardbox{
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 100px;
+    gap: 20px;
+} 
+.main .card-container .main-cardbox .box-card{
+    background: rgba(17, 17, 17, 0.2);
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(111, 111, 111, 0.3);
+    width: 30%;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    transition: all .3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.main .card-container .main-cardbox .box-card p{
+    text-align: center;
+    opacity: 0.7;
+    font-weight: 300;
+}
+.main .card-container .main-cardbox .box-card>i:nth-of-type(1){
+    align-self: center;
+    font-size: 30px;
+    background: linear-gradient(to bottom , rgb(187, 2, 2) , rgb(92, 2, 2));
+    padding: 5px;
+    border-radius: 5px;
+}
+.main .card-container .main-cardbox .box-card p:nth-of-type(1){
+    color: red;
+    font-weight: bold;
+}
+.main .card-container .main-cardbox .box-card p:nth-of-type(2){
+    border-bottom: 1px solid rgba(111, 111, 111, 0.8);
+    padding-bottom: 20px;
+}
+.main .card-container .main-cardbox .box-card a{
+    text-decoration: none;
+    padding: 10px 5px;
+    color: white;
+    opacity: 0.6;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s ease-in;
+}
+.main .card-container .main-cardbox .box-card a:hover{
+    opacity: 1;
+}
+.main .card-container .main-cardbox .box-card:hover{
+    transform: translateY(-8px);
+}
+
+@media screen and (max-width:1700px){
+
+    .main .main-nav a{
+        left:60px;
+        top:45px;
+    }
+
+    .main .card-container{
+        padding:90px 60px;
+    }
+
+    .main .card-container .card-title{
+        width:65%;
+    }
+
+    .main .card-container .card-title h2{
+        font-size:90px;
+    }
+
+    .main .card-container .card-title p{
+        font-size:1.1rem;
+    }
+
+    .main .card-container .main-cardbox{
+        width:70%;
+        margin-top:80px;
+        justify-content:center;
+    }
+
+    .main .card-container .main-cardbox .box-card{
+        width:31%;
+    }
+
+}
+
+@media screen and (max-width:1300px){
+
+    .main .main-nav a{
+        left:35px;
+        top:35px;
+        font-size:28px;
+    }
+
+    .main .card-container{
+        padding:80px 35px;
+    }
+
+    .main .card-container .card-title{
+        width:80%;
+    }
+
+    .main .card-container .card-title h2{
+        font-size:72px;
+    }
+
+    .main .card-container .card-title p{
+        font-size:1rem;
+    }
+
+    .main .card-container .main-cardbox{
+        width:95%;
+        margin-top:70px;
+        justify-content:center;
+    }
+
+    .main .card-container .main-cardbox .box-card{
+        width:31%;
+    }
+
+}
+
+@media screen and (max-width:992px){
+
+    .main .main-nav a{
+        left:25px;
+        top:25px;
+        font-size:26px;
+        padding:8px 10px;
+    }
+
+    .main .card-container{
+        padding:70px 25px;
+    }
+
+    .main .card-container .card-title{
+        width:90%;
+    }
+
+    .main .card-container .card-title h2{
+        font-size:60px;
+        line-height:1.1;
+        margin-top:60px;
+    }
+
+    .main .card-container .card-title p{
+        font-size:1rem;
+    }
+
+    .main .card-container .main-cardbox{
+        width:100%;
+        margin-top:60px;
+        justify-content:center;
+        gap:20px;
+    }
+
+    .main .card-container .main-cardbox .box-card{
+        width:47%;
+        padding:22px;
+    }
+
+    .main .card-container .main-cardbox .box-card h2{
+        font-size:28px;
+        text-align:center;
+    }
+
+    .main .card-container .main-cardbox .box-card p{
+        font-size:15px;
+    }
+
+}
+
+@media screen and (max-width:768px){
+
+    .main .main-nav a{
+        left:20px;
+        top:20px;
+        font-size:24px;
+        padding:8px 10px;
+    }
+
+    .main .card-container{
+        padding:60px 20px;
+    }
+
+    .main .card-container .card-title{
+        width:100%;
+    }
+
+    .main .card-container .card-title h2{
+        font-size:48px;
+        line-height:1.1;
+        letter-spacing:-1px;
+        margin-top:60px;
+    }
+
+    .main .card-container .card-title p{
+        font-size:15px;
+        padding:0 10px;
+    }
+
+    .main .card-container .main-cardbox{
+        width:100%;
+        margin-top:50px;
+        gap:18px;
+        justify-content:center;
+    }
+
+    .main .card-container .main-cardbox .box-card{
+        width:48%;
+        padding:20px;
+    }
+
+    .main .card-container .main-cardbox .box-card h2{
+        font-size:24px;
+        text-align:center;
+    }
+
+    .main .card-container .main-cardbox .box-card p{
+        font-size:14px;
+    }
+
+    .main .card-container .main-cardbox .box-card a{
+        font-size:14px;
+    }
+
+}
+
+@media screen and (max-width:576px){
+
+    .main .main-nav a{
+        left:15px;
+        top:15px;
+        font-size:22px;
+        padding:8px 10px;
+    }
+
+    .main .card-container{
+        padding:50px 15px;
+    }
+
+    .main .card-container .card-title{
+        width:100%;
+    }
+
+    .main .card-container .card-title h2{
+        font-size:36px;
+        line-height:1.2;
+        letter-spacing:0;
+        margin-top:60px;
+    }
+
+    .main .card-container .card-title p{
+        font-size:14px;
+        padding:0 5px;
+    }
+
+    .main .card-container .main-cardbox{
+        width:100%;
+        margin-top:40px;
+        gap:16px;
+    }
+
+    .main .card-container .main-cardbox .box-card{
+        width:100%;
+        padding:18px;
+        gap:16px;
+    }
+
+    .main .card-container .main-cardbox .box-card > i:nth-of-type(1){
+        font-size:26px;
+    }
+
+    .main .card-container .main-cardbox .box-card h2{
+        font-size:22px;
+        text-align:center;
+    }
+
+    .main .card-container .main-cardbox .box-card p{
+        font-size:14px;
+    }
+
+    .main .card-container .main-cardbox .box-card a{
+        font-size:14px;
+    }
+
+}

@@ -1,0 +1,3412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Level 2 | CSS Learning Path</title>
+
+    <link rel="stylesheet" href="level2.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+
+</head>
+
+<body>
+
+<div class="main">
+
+    <aside class="sidebar">
+
+    <div class="top">
+
+        <div class="logo">
+
+        <h2>CSS3</h2>
+
+        <p>Level 2</p>
+
+        </div>
+
+        <ul>
+
+        <li><a href="#selectors" class="active">CSS Selectors</a></li>
+
+        <li><a href="#universal">Universal Selector</a></li>
+
+        <li><a href="#element">Element Selector</a></li>
+
+        <li><a href="#idselector">ID Selector</a></li>
+
+        <li><a href="#classselector">Class Selector</a></li>
+
+        <li><a href="#descendant">Descendant Selector</a></li>
+
+        <li><a href="#child">Child Selector</a></li>
+
+        <li><a href="#adjacent">Adjacent Selector</a></li>
+
+        <li><a href="#attribute">Attribute Selector</a></li>
+
+        <li><a href="#pseudo">Pseudo Classes</a></li>
+
+        <li><a href="#pseudoelement">Pseudo Elements</a></li>
+
+        <li><a href="#cascade">CSS Cascading</a></li>
+
+        <li><a href="#specificity">Specificity</a></li>
+
+        <li><a href="#important">!important</a></li>
+
+        <li><a href="#inheritance">Inheritance</a></li>
+
+        <li><a href="#comments">CSS Comments</a></li>
+
+        <li><a href="#practice">Practice</a></li>
+
+        </ul>
+
+        </div>
+
+    <div class="back">
+
+    <a href="cssnotes.html">
+
+    <i class="ri-logout-box-line"></i>
+
+    Back
+
+    </a>
+
+    </div>
+
+    </aside>
+
+    <div class="content">
+
+    <header class="hero">
+
+    <span class="badge">
+
+    LEVEL 2
+
+    </span>
+
+    <h1>
+
+    CSS Selectors & Advanced Basics
+
+    </h1>
+
+    <p>
+
+    Learn CSS Selectors, Pseudo Classes, Pseudo Elements,
+    Specificity, Cascading, Inheritance and Best Practices with
+    professional notes, examples and interview questions.
+
+    </p>
+
+    </header>
+
+    <section class="card" id="selectors">
+
+    <h2>CSS Selectors</h2>
+
+    <p>
+
+    A CSS Selector is used to select HTML elements so that styles can be applied to them.
+
+    Without selectors, CSS cannot identify which HTML element should receive styling.
+
+    Every CSS rule always starts with a selector.
+
+    </p>
+
+    <h3>Types of Selectors</h3>
+
+    <ul>
+
+    <li>Universal Selector</li>
+
+    <li>Element Selector</li>
+
+    <li>ID Selector</li>
+
+    <li>Class Selector</li>
+
+    <li>Descendant Selector</li>
+
+    <li>Child Selector</li>
+
+    <li>Adjacent Sibling Selector</li>
+
+    <li>Attribute Selector</li>
+
+    </ul>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Selectors are one of the most important concepts in CSS because every styling rule begins with a selector.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Every CSS rule starts with a selector.</li>
+
+    <li>Selectors identify HTML elements.</li>
+
+    <li>Different selectors have different priorities.</li>
+
+    <li>Selectors improve code reusability.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is a CSS Selector?</li>
+
+    <li>Why are Selectors used?</li>
+
+    <li>How many types of Selectors are commonly used?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    CSS Selectors are used to target HTML elements and apply styles efficiently.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="universal">
+
+    <h2>Universal Selector (*)</h2>
+
+    <p>
+
+    The Universal Selector selects every HTML element present on the webpage.
+
+    It is represented using the <b>*</b> symbol.
+
+    It is mainly used for resetting browser default spacing.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    *{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    *{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Almost every professional project starts with the Universal Selector to reset browser styles.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Selects every HTML element.</li>
+
+    <li>Uses the * symbol.</li>
+
+    <li>Mainly used for CSS Reset.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using unnecessary heavy properties.</li>
+
+    <li>Applying animations globally.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is Universal Selector?</li>
+
+    <li>Which symbol is used?</li>
+
+    <li>Why is it used?</li>
+
+    </ol>
+
+    </div>
+    <div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Remove the default margin from all HTML elements.</li>
+
+<li>Apply <b>box-sizing: border-box</b> to every element.</li>
+
+<li>Reset the padding of all elements using the Universal Selector.</li>
+
+<li>Create a CSS Reset using the Universal Selector.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Universal Selector selects every HTML element on a webpage using the <b>*</b> symbol. It is commonly used for resetting default browser styles such as margin, padding and box-sizing before writing the main CSS.
+
+</p>
+
+</div>
+
+    </section>
+
+    <section class="card" id="element">
+
+    <h2>Element Selector</h2>
+
+    <p>
+
+    The Element Selector selects HTML elements using their tag names.
+
+    Every matching element receives the same style.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    element selector{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:red;
+
+    font-size:45px;
+
+    }
+
+    p{
+
+    font-size:18px;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Element Selectors are useful for applying common styles to all elements of the same type.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Uses HTML tag names.</li>
+
+    <li>Selects all matching elements.</li>
+
+    <li>Easy to understand.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using the wrong HTML tag name.</li>
+
+<li>Expecting only one element to be selected.</li>
+
+<li>Applying styles without understanding that all matching elements will be affected.</li>
+
+<li>Overwriting styles accidentally with another selector.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is an Element Selector?</li>
+
+<li>How does an Element Selector work?</li>
+
+<li>Can an Element Selector style multiple elements?</li>
+
+<li>Give one example of an Element Selector.</li>
+
+<li>What is the difference between an Element Selector and a Class Selector?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Change the color of all &lt;h1&gt; elements to blue.</li>
+
+<li>Increase the font size of every paragraph.</li>
+
+<li>Apply a background color to all button elements.</li>
+
+<li>Style all images with a border using an Element Selector.</li>
+
+</ol>
+
+</div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    Element Selectors style every HTML element having the same tag name.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="idselector">
+
+    <h2>ID Selector (#)</h2>
+
+    <p>
+
+    The <b>ID Selector</b> is used to select a single unique HTML element using its
+    <b>id</b> attribute.
+
+    Since an ID should be unique, it is normally used only once on a webpage.
+
+    The ID Selector is represented using the <b>#</b> symbol.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    id selector{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    &lt;h1 id="heading"&gt;
+
+    Welcome to CSS
+
+    &lt;/h1&gt;
+
+    #heading{
+
+    color:red;
+
+    font-size:45px;
+
+    text-align:center;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    The browser searches for the element whose id is
+    <b>heading</b> and applies the given styles only to that element.
+
+    No other HTML element is affected.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Always keep an ID unique because it identifies a single element on the webpage.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Uses the <b>#</b> symbol.</li>
+
+    <li>Selects only one unique HTML element.</li>
+
+    <li>Has higher priority than Class and Element Selectors.</li>
+
+    <li>Mainly used for Hero Sections, Headers and unique components.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using the same ID on multiple elements.</li>
+
+    <li>Forgetting the # symbol.</li>
+
+    <li>Adding spaces inside the ID name.</li>
+
+    <li>Using IDs everywhere instead of Classes.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is an ID Selector?</li>
+
+    <li>Which symbol is used for an ID Selector?</li>
+
+    <li>Can multiple elements have the same ID?</li>
+
+    <li>Why should an ID be unique?</li>
+
+    <li>Which has higher priority: ID or Class?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a heading using an ID.</li>
+
+    <li>Center the heading using an ID Selector.</li>
+
+    <li>Change the background color of a unique section.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The ID Selector selects one unique HTML element using the
+    <b>id</b> attribute and is represented using the <b>#</b> symbol.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="classselector">
+
+    <h2>Class Selector (.)</h2>
+
+    <p>
+
+    The <b>Class Selector</b> is used to select one or multiple HTML elements using
+    the <b>class</b> attribute.
+
+    Unlike an ID, the same class can be used on many HTML elements.
+
+    The Class Selector is represented using the <b>.</b> (dot) symbol.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    class selector{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    &lt;div class="card"&gt;
+
+    Card One
+
+    &lt;/div&gt;
+
+    &lt;div class="card"&gt;
+
+    Card Two
+
+    &lt;/div&gt;
+
+    .card{
+
+    background:#1e1f24;
+
+    color:white;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Every element having the class name
+    <b>card</b> receives the same styles.
+
+    This makes the code reusable and easier to maintain.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    The Class Selector is the most widely used selector in modern web development because it can be reused multiple times.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Uses the <b>.</b> (dot) symbol.</li>
+
+    <li>Can select multiple HTML elements.</li>
+
+    <li>Reusable and easy to maintain.</li>
+
+    <li>Most commonly used in professional websites.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Forgetting the dot (.).</li>
+
+    <li>Using spaces in class names.</li>
+
+    <li>Creating unnecessary classes.</li>
+
+    <li>Using IDs where Classes should be used.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is a Class Selector?</li>
+
+    <li>Which symbol represents a Class Selector?</li>
+
+    <li>Can one class be used on multiple elements?</li>
+
+    <li>Difference between ID Selector and Class Selector?</li>
+
+    <li>Which selector is most commonly used in CSS?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create three cards using one class.</li>
+
+    <li>Style multiple buttons using the same class.</li>
+
+    <li>Create two paragraphs using one class.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The Class Selector selects multiple HTML elements using the
+    <b>class</b> attribute and is represented using the <b>.</b> symbol. It is the most commonly used selector in CSS.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="descendant">
+
+    <h2>Descendant Selector (Space)</h2>
+
+    <p>
+
+    The <b>Descendant Selector</b> is used to select all matching child elements inside a specific parent element.
+
+    It is represented using a <b>space</b> between two selectors.
+
+    The child element can be nested at any level inside the parent element.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    parent child{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    &lt;div class="container"&gt;
+
+        &lt;h2&gt;CSS Tutorial&lt;/h2&gt;
+
+        &lt;p&gt;Paragraph One&lt;/p&gt;
+
+        &lt;div&gt;
+
+            &lt;p&gt;Paragraph Two&lt;/p&gt;
+
+        &lt;/div&gt;
+
+    &lt;/div&gt;
+
+    .container p{
+
+    color:red;
+
+    font-size:18px;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    The selector <b>.container p</b> selects every paragraph inside the container.
+
+    Both the direct paragraph and the nested paragraph receive the same styles.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    The Descendant Selector selects every matching element inside a parent, no matter how deeply it is nested.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Uses a space between selectors.</li>
+
+    <li>Selects all matching descendants.</li>
+
+    <li>Works on every nesting level.</li>
+
+    <li>Commonly used in website layouts.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Confusing Descendant Selector with Child Selector.</li>
+
+    <li>Using the wrong parent element.</li>
+
+    <li>Forgetting the space between selectors.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is a Descendant Selector?</li>
+
+    <li>Which symbol is used in a Descendant Selector?</li>
+
+    <li>Can it select nested elements?</li>
+
+    <li>Difference between Descendant and Child Selector?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Change the color of all paragraphs inside a div.</li>
+
+    <li>Style all images inside a gallery.</li>
+
+    <li>Increase the font size of headings inside a section.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The Descendant Selector selects all matching elements inside a parent element, regardless of nesting level.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="child">
+
+    <h2>Child Selector (>)</h2>
+
+    <p>
+
+    The <b>Child Selector</b> selects only the direct children of a parent element.
+
+    It is represented using the <b>></b> symbol.
+
+    Nested child elements are not selected.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    parent > child{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    &lt;div class="box"&gt;
+
+        &lt;p&gt;Paragraph One&lt;/p&gt;
+
+        &lt;div&gt;
+
+            &lt;p&gt;Paragraph Two&lt;/p&gt;
+
+        &lt;/div&gt;
+
+    &lt;/div&gt;
+
+    .box > p{
+
+    color:blue;
+
+    font-weight:bold;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Only the first paragraph is styled because it is the direct child of the container.
+
+    The nested paragraph is ignored.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Use the Child Selector when you want to target only immediate child elements.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Uses the <b>></b> symbol.</li>
+
+    <li>Selects only direct children.</li>
+
+    <li>Nested elements are ignored.</li>
+
+    <li>Provides more precise styling.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Expecting nested elements to be selected.</li>
+
+    <li>Using a space instead of <b>></b>.</li>
+
+    <li>Selecting the wrong parent.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is a Child Selector?</li>
+
+    <li>Which symbol is used for Child Selector?</li>
+
+    <li>Does it select nested elements?</li>
+
+    <li>Difference between Child and Descendant Selector?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Style only direct list items.</li>
+
+    <li>Select direct paragraphs inside a div.</li>
+
+    <li>Create an example showing the difference between Child and Descendant Selector.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The Child Selector selects only the direct children of a parent element using the <b>></b> symbol.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="adjacent">
+
+    <h2>Adjacent Sibling Selector (+)</h2>
+
+    <p>
+
+    The <b>Adjacent Sibling Selector</b> selects the element that comes immediately after another element.
+
+    It is represented using the <b>+</b> symbol.
+
+    Only the first immediate sibling is selected.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector1 + selector2{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    &lt;h2&gt;CSS&lt;/h2&gt;
+
+    &lt;p&gt;First Paragraph&lt;/p&gt;
+
+    &lt;p&gt;Second Paragraph&lt;/p&gt;
+
+    h2 + p{
+
+    color:red;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Only the first paragraph immediately after the heading becomes red.
+
+    The second paragraph is not affected.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Adjacent Sibling Selector always selects only one immediate sibling.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Uses the <b>+</b> symbol.</li>
+
+    <li>Selects only the next sibling.</li>
+
+    <li>Works only with sibling elements.</li>
+
+    <li>Useful in forms and layouts.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Expecting all siblings to be selected.</li>
+
+    <li>Confusing + with ~ selector.</li>
+
+    <li>Writing selectors in the wrong order.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is an Adjacent Sibling Selector?</li>
+
+    <li>Which symbol is used?</li>
+
+    <li>How many elements does it select?</li>
+
+    <li>Difference between + and ~ ?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Style the paragraph after an h1.</li>
+
+    <li>Change the color of the label after an input.</li>
+
+    <li>Create an example using +.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The Adjacent Sibling Selector selects only the immediate next sibling using the <b>+</b> symbol.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="attribute">
+
+    <h2>Attribute Selector ([ ])</h2>
+
+    <p>
+
+    The <b>Attribute Selector</b> selects HTML elements based on their attributes or attribute values.
+
+    Instead of selecting elements by tag name, class or ID, it targets elements containing specific attributes.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    [attribute]{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Syntax with Value</h3>
+
+    <pre>
+
+    [attribute="value"]{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    &lt;input type="text"&gt;
+
+    &lt;input type="password"&gt;
+
+    &lt;input type="email"&gt;
+
+    input[type="text"]{
+
+    border:2px solid red;
+
+    background:#fff5f5;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Only the input whose type is <b>text</b> receives the styles.
+
+    Password and email fields remain unchanged.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Attribute Selectors are widely used for styling forms without creating extra classes.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Uses square brackets <b>[ ]</b>.</li>
+
+    <li>Can select elements using attribute names.</li>
+
+    <li>Can also select elements using attribute values.</li>
+
+    <li>Very useful for form elements.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Forgetting quotation marks around attribute values.</li>
+
+    <li>Using the wrong attribute name.</li>
+
+    <li>Typing incorrect attribute values.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is an Attribute Selector?</li>
+
+    <li>Which brackets are used?</li>
+
+    <li>Can it select elements using attribute values?</li>
+
+    <li>Give one real-life use of an Attribute Selector.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Style only text input fields.</li>
+
+    <li>Change the background of password fields.</li>
+
+    <li>Select all elements having a title attribute.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The Attribute Selector selects elements based on their attributes or attribute values using square brackets <b>[ ]</b>.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="pseudo">
+
+    <h2>Pseudo Classes</h2>
+
+    <p>
+
+    A <b>Pseudo Class</b> is used to style an HTML element based on its current state.
+
+    Unlike normal selectors, Pseudo Classes apply styles when a user interacts with an element or when the element is in a specific condition.
+
+    Pseudo Classes always begin with a <b>single colon (:)</b>.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Pseudo Classes make websites more interactive without using JavaScript.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Starts with a single colon (:).</li>
+
+    <li>Works on the state of an element.</li>
+
+    <li>No JavaScript is required.</li>
+
+    <li>Improves User Experience.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    Pseudo Classes apply CSS when an element enters a specific state such as hover, active or checked.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="hover">
+
+    <h2>:hover</h2>
+
+    <p>
+
+    The <b>:hover</b> pseudo class applies styles when the mouse pointer is placed over an element.
+
+    It is mostly used for buttons, links, images and cards.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector:hover{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    button{
+
+    background:red;
+
+    color:white;
+
+    }
+
+    button:hover{
+
+    background:black;
+
+    transform:scale(1.05);
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    When the user moves the mouse over the button, the background changes to black and the button slightly enlarges.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    :hover is one of the most frequently used Pseudo Classes in CSS.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Works when the mouse enters an element.</li>
+
+    <li>Commonly used with buttons and links.</li>
+
+    <li>Creates interactive user interfaces.</li>
+
+    <li>Often combined with transition.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Not defining the normal state.</li>
+
+    <li>Using hover-only interactions on touch devices.</li>
+
+    <li>Forgetting transitions.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is :hover?</li>
+
+    <li>When is :hover activated?</li>
+
+    <li>Where is :hover commonly used?</li>
+
+    <li>Can :hover work on images?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a hover effect for a button.</li>
+
+    <li>Scale an image on hover.</li>
+
+    <li>Underline a link using :hover.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    :hover styles an element when the mouse pointer moves over it.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="active">
+
+    <h2>:active</h2>
+
+    <p>
+
+    The <b>:active</b> pseudo class applies styles while an element is being clicked.
+
+    The effect lasts only until the mouse button is released.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector:active{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    button:active{
+
+    transform:scale(.95);
+
+    background:#111;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    When the button is pressed, it becomes slightly smaller and changes its background color.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    :active provides visual feedback when a user clicks an element.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Works only while clicking.</li>
+
+    <li>Usually combined with :hover.</li>
+
+    <li>Improves user interaction.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Expecting :active to remain after clicking.</li>
+
+    <li>Confusing :active with :focus.</li>
+
+    <li>Using large animations.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is :active?</li>
+
+    <li>When does :active work?</li>
+
+    <li>Difference between :hover and :active?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a button press effect.</li>
+
+    <li>Reduce button size while clicking.</li>
+
+    <li>Change button background on click.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    :active applies styles only while an element is being pressed.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="checked">
+
+    <h2>:checked</h2>
+
+    <p>
+
+    The <b>:checked</b> pseudo class is used to select radio buttons and checkboxes that are currently selected.
+
+    It is mainly used in forms, custom checkboxes, toggle switches and interactive user interfaces.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector:checked{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    &lt;input type="checkbox" checked&gt;
+
+    input:checked{
+
+    accent-color:red;
+
+    }
+
+    </pre>
+
+    <h3>Another Example</h3>
+
+    <pre>
+
+    input[type="radio"]:checked{
+
+    transform:scale(1.2);
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Whenever a checkbox or radio button is selected, the browser automatically applies the styles written inside the <b>:checked</b> pseudo class.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    The :checked pseudo class only works with radio buttons and checkboxes.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Works with checkbox and radio inputs.</li>
+
+    <li>Activated only after selection.</li>
+
+    <li>Commonly used in forms.</li>
+
+    <li>Useful for custom toggle switches.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using :checked on div elements.</li>
+
+    <li>Expecting unchecked inputs to receive the style.</li>
+
+    <li>Using incorrect input types.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is :checked?</li>
+
+    <li>Which HTML elements support :checked?</li>
+
+    <li>Can :checked work on a div?</li>
+
+    <li>Where is :checked commonly used?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a checked checkbox.</li>
+
+    <li>Increase the size of a selected radio button.</li>
+
+    <li>Create a custom toggle using :checked.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The :checked pseudo class selects checked radio buttons and checkboxes.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="nthoftype">
+
+    <h2>:nth-of-type()</h2>
+
+    <p>
+
+    The <b>:nth-of-type()</b> pseudo class selects elements according to their position among sibling elements of the same type.
+
+    It is commonly used for styling alternate rows, cards, lists and tables.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector:nth-of-type(value){
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    li:nth-of-type(2){
+
+    color:red;
+
+    }
+
+    </pre>
+
+    <h3>Even & Odd Example</h3>
+
+    <pre>
+
+    tr:nth-of-type(even){
+
+    background:#222;
+
+    }
+
+    tr:nth-of-type(odd){
+
+    background:#333;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    The browser counts only the same type of elements.
+
+    For example, <b>li:nth-of-type(2)</b> styles only the second list item.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    :nth-of-type() is widely used for zebra-striped tables.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Selects elements according to their position.</li>
+
+    <li>Counts only the same element type.</li>
+
+    <li>Supports numbers, even and odd.</li>
+
+    <li>Reduces the need for extra classes.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Confusing :nth-child() with :nth-of-type().</li>
+
+    <li>Using incorrect position values.</li>
+
+    <li>Expecting different element types to be counted together.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is :nth-of-type()?</li>
+
+    <li>Difference between :nth-child() and :nth-of-type()?</li>
+
+    <li>What do even and odd mean?</li>
+
+    <li>Give one practical use of :nth-of-type().</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Style every even table row.</li>
+
+    <li>Change the color of the third paragraph.</li>
+
+    <li>Apply alternate backgrounds to list items.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The :nth-of-type() pseudo class selects elements based on their order among sibling elements of the same type.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="pseudoelement">
+
+    <h2>Pseudo Elements</h2>
+
+    <p>
+
+    A <b>Pseudo Element</b> is used to style a specific part of an HTML element instead of styling the entire element.
+
+    Pseudo Elements begin with a <b>double colon (::)</b>.
+
+    They are commonly used to style the first letter, first line and selected text.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Pseudo Elements style a part of an element, while Pseudo Classes style the state of an element.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Starts with double colon (::).</li>
+
+    <li>Styles only a specific part of an element.</li>
+
+    <li>No extra HTML is required.</li>
+
+    <li>Improves typography and UI.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    Pseudo Elements allow developers to style different parts of an element without modifying the HTML structure.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="firstletter">
+
+    <h2>::first-letter</h2>
+
+    <p>
+
+    The <b>::first-letter</b> pseudo element is used to style only the first letter of a block-level element.
+
+    It is commonly used in magazines, newspapers and blogs to create a decorative first letter called a <b>Drop Cap</b>.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector::first-letter{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    p::first-letter{
+
+    font-size:42px;
+
+    color:red;
+
+    font-weight:bold;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Only the first letter of every paragraph becomes large, bold and red.
+    The remaining text keeps its normal styling.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    ::first-letter is mainly used in blogs, newspapers and article websites.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Styles only the first letter.</li>
+
+    <li>Works mainly with block-level elements.</li>
+
+    <li>Creates a Drop Cap effect.</li>
+
+    <li>Improves typography.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using it on inline elements.</li>
+
+    <li>Expecting the whole word to change.</li>
+
+    <li>Using very large font sizes.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is ::first-letter?</li>
+
+    <li>Where is it commonly used?</li>
+
+    <li>What is a Drop Cap?</li>
+
+    <li>Can it style the complete paragraph?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a newspaper-style paragraph.</li>
+
+    <li>Increase the size of the first letter.</li>
+
+    <li>Change the first letter color.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The ::first-letter pseudo element styles only the first letter of an HTML element.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="firstline">
+
+    <h2>::first-line</h2>
+
+    <p>
+
+    The <b>::first-line</b> pseudo element styles only the first line of a block of text.
+
+    The remaining lines remain unchanged.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector::first-line{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    p::first-line{
+
+    color:red;
+
+    font-weight:bold;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Only the first visible line of the paragraph becomes bold and red.
+
+    The browser automatically changes the first line according to the screen size.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    The first line may change automatically on different screen sizes.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Styles only the first visible line.</li>
+
+    <li>Works mainly on block elements.</li>
+
+    <li>Responsive by nature.</li>
+
+    <li>Useful for articles and blogs.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Expecting multiple lines to change.</li>
+
+    <li>Using it on inline elements.</li>
+
+    <li>Ignoring responsive behavior.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is ::first-line?</li>
+
+    <li>Can it style the whole paragraph?</li>
+
+    <li>Why can the first line change?</li>
+
+    <li>Where is it used?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Make the first line blue.</li>
+
+    <li>Apply bold font to the first line.</li>
+
+    <li>Create a highlighted article introduction.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The ::first-line pseudo element styles only the first visible line of text.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="selection">
+
+    <h2>::selection</h2>
+
+    <p>
+
+    The <b>::selection</b> pseudo element styles the text selected by the user using the mouse or keyboard.
+
+    It is commonly used to customize the text highlight color according to the website theme.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    ::selection{
+
+    background:red;
+
+    color:white;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    ::selection{
+
+    background:#e10f0f;
+
+    color:#ffffff;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Whenever the user selects text, the selected portion appears with a red background and white text.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Many professional websites customize the selection color to match their brand identity.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Works only on selected text.</li>
+
+    <li>Mainly changes background and text color.</li>
+
+    <li>Improves branding.</li>
+
+    <li>Enhances User Experience.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using poor contrast colors.</li>
+
+    <li>Making selected text difficult to read.</li>
+
+    <li>Applying unsupported properties.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is ::selection?</li>
+
+    <li>Which properties are commonly used with ::selection?</li>
+
+    <li>Why do websites customize selection color?</li>
+
+    <li>Can ::selection style unselected text?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a custom selection color.</li>
+
+    <li>Use your brand color as the selection background.</li>
+
+    <li>Make selected text white.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The ::selection pseudo element styles only the text selected by the user.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="cascade">
+
+    <h2>CSS Cascading</h2>
+
+    <p>
+
+    The word <b>Cascading</b> means "flowing from top to bottom."
+
+    When multiple CSS rules target the same HTML element, the browser decides which rule should be applied.
+
+    This decision-making process is called <b>CSS Cascading</b>.
+
+    </p>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    p{
+
+    color:blue;
+
+    }
+
+    p{
+
+    color:red;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Both rules target the same paragraph.
+    Since the second rule is written later, the paragraph color becomes red.
+
+    </p>
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    If two CSS rules have the same specificity, the rule written later in the stylesheet will be applied.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>CSS is read from top to bottom.</li>
+
+    <li>The last matching rule wins.</li>
+
+    <li>Specificity affects Cascading.</li>
+
+    <li>Inline CSS has higher priority than External CSS.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Writing duplicate CSS rules.</li>
+
+    <li>Ignoring the order of CSS rules.</li>
+
+    <li>Using !important unnecessarily.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is CSS Cascading?</li>
+
+    <li>What happens if two rules have the same specificity?</li>
+
+    <li>Does CSS read from top to bottom?</li>
+
+    <li>Which rule is applied when specificity is equal?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create two CSS rules for the same selector.</li>
+
+    <li>Change the order of the rules and observe the result.</li>
+
+    <li>Check which rule is applied by the browser.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    CSS Cascading decides which CSS rule is applied when multiple rules target the same HTML element.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="specificity">
+
+    <h2>CSS Specificity</h2>
+
+    <p>
+
+    <b>Specificity</b> is the priority system used by CSS to decide which selector should be applied when multiple selectors target the same HTML element.
+
+    The selector with the higher specificity wins.
+
+    </p>
+
+    <h3>Specificity Priority</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Selector</th>
+
+    <th>Priority</th>
+
+    </tr>
+
+    <tr>
+
+    <td>Inline CSS</td>
+
+    <td>Highest</td>
+
+    </tr>
+
+    <tr>
+
+    <td>ID Selector</td>
+
+    <td>High</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Class / Attribute / Pseudo Class</td>
+
+    <td>Medium</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Element Selector</td>
+
+    <td>Low</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Universal Selector</td>
+
+    <td>Lowest</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    #title{
+
+    color:red;
+
+    }
+
+    .heading{
+
+    color:blue;
+
+    }
+
+    h1{
+
+    color:green;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    If an element has an ID, a Class and an Element Selector applied to it, the ID Selector wins because it has the highest specificity.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Specificity works only when multiple selectors target the same element.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>ID Selector has higher priority than Class Selector.</li>
+
+    <li>Class Selector has higher priority than Element Selector.</li>
+
+    <li>Inline CSS has the highest priority.</li>
+
+    <li>Universal Selector has the lowest priority.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using too many ID Selectors.</li>
+
+    <li>Ignoring specificity while debugging CSS.</li>
+
+    <li>Using !important without understanding specificity.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is CSS Specificity?</li>
+
+    <li>Which selector has the highest priority?</li>
+
+    <li>Does an ID override a Class?</li>
+
+    <li>When is Specificity used?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create an ID and a Class for the same element.</li>
+
+    <li>Observe which style is applied.</li>
+
+    <li>Compare Class Selector and Element Selector.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    Specificity decides which selector has the highest priority when multiple selectors target the same HTML element.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="important">
+
+    <h2>!important</h2>
+
+    <p>
+
+    The <b>!important</b> keyword gives a CSS property the highest priority.
+
+    It overrides almost every normal CSS rule.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    p{
+
+    color:red !important;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    p{
+
+    color:blue;
+
+    }
+
+    p{
+
+    color:red !important;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Even if another selector has higher specificity, the property containing <b>!important</b> usually wins.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Professional developers use <b>!important</b> only when absolutely necessary.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Overrides normal CSS rules.</li>
+
+    <li>Should be used rarely.</li>
+
+    <li>Makes debugging difficult if overused.</li>
+
+    <li>Useful for quick style overrides.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using !important everywhere.</li>
+
+    <li>Ignoring CSS Specificity.</li>
+
+    <li>Making CSS difficult to maintain.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is !important?</li>
+
+    <li>Why should !important be avoided?</li>
+
+    <li>When should !important be used?</li>
+
+    <li>Does !important override Specificity?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Override a Class using !important.</li>
+
+    <li>Compare normal CSS with !important.</li>
+
+    <li>Observe which style is applied.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The <b>!important</b> keyword gives a CSS property the highest priority and should be used only when necessary.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="inheritance">
+
+    <h2>Inheritance</h2>
+
+    <p>
+
+    <b>Inheritance</b> is a CSS feature in which some properties automatically pass from a parent element to its child elements.
+
+    This helps reduce duplicate code and keeps the design consistent across the webpage.
+
+    However, not every CSS property is inherited.
+
+    </p>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    body{
+
+    color:white;
+
+    font-family:"Poppins",sans-serif;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    The text color and font-family automatically apply to headings, paragraphs and other child elements unless another style overrides them.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Text-related properties are usually inherited, while layout properties such as margin, padding and border are not.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Reduces duplicate CSS.</li>
+
+    <li>Text properties are inherited.</li>
+
+    <li>Margin, Padding and Border are not inherited.</li>
+
+    <li>Makes CSS cleaner and easier to maintain.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Expecting margin to be inherited.</li>
+
+    <li>Thinking every CSS property inherits automatically.</li>
+
+    <li>Overriding inherited properties unnecessarily.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is Inheritance in CSS?</li>
+
+    <li>Which CSS properties are inherited?</li>
+
+    <li>Is Margin inherited?</li>
+
+    <li>Why is Inheritance useful?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Apply font-family to the body.</li>
+
+    <li>Observe inherited text color.</li>
+
+    <li>Check whether margin is inherited.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    Inheritance automatically passes certain CSS properties from parent elements to child elements.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="comments">
+
+    <h2>CSS Comments</h2>
+
+    <p>
+
+    Comments are used to write notes inside CSS code.
+
+    They are ignored by the browser and do not affect the webpage.
+
+    Comments help developers organize and understand the code.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    /* This is a CSS Comment */
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    /* Hero Section */
+
+    .hero{
+
+    background:#111;
+
+    }
+
+    /* Button */
+
+    .btn{
+
+    background:red;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    The browser completely ignores comments.
+
+    They exist only to improve readability and documentation.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Comments are useful for separating large CSS files into different sections.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Ignored by the browser.</li>
+
+    <li>Improve code readability.</li>
+
+    <li>Useful for teamwork.</li>
+
+    <li>Help organize large projects.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Forgetting to close comments.</li>
+
+    <li>Writing unnecessary comments.</li>
+
+    <li>Placing comments inside property values.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is a CSS Comment?</li>
+
+    <li>Does the browser execute comments?</li>
+
+    <li>Why are comments important?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    CSS Comments improve code readability without affecting the webpage.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="bestpractice">
+
+    <h2>CSS Best Practices</h2>
+
+    <ul>
+
+    <li>Use External CSS for large projects.</li>
+
+    <li>Write meaningful class names.</li>
+
+    <li>Avoid duplicate CSS.</li>
+
+    <li>Keep proper indentation.</li>
+
+    <li>Use CSS Variables whenever possible.</li>
+
+    <li>Write responsive code.</li>
+
+    <li>Group related properties together.</li>
+
+    <li>Avoid unnecessary !important.</li>
+
+    <li>Comment important sections.</li>
+
+    <li>Keep selectors simple.</li>
+
+    </ul>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    Following CSS Best Practices makes code cleaner, faster and easier to maintain.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="practice">
+
+    <h2>Level 2 Practice Set</h2>
+
+    <ol>
+
+    <li>Create a webpage using all CSS Selectors.</li>
+
+    <li>Create a Hover Button.</li>
+
+    <li>Build a Custom Checkbox using :checked.</li>
+
+    <li>Style alternate table rows using :nth-of-type().</li>
+
+    <li>Create a newspaper article using ::first-letter.</li>
+
+    <li>Customize the text selection color.</li>
+
+    <li>Create examples showing CSS Specificity.</li>
+
+    <li>Override a style using !important.</li>
+
+    <li>Create a webpage following CSS Best Practices.</li>
+
+    <li>Explain the difference between Child and Descendant Selector.</li>
+
+    </ol>
+
+    </section>
+
+    <section class="card">
+
+    <h2>🎉 Level 2 Completed</h2>
+
+    <p>
+
+    Congratulations!
+
+    You have successfully completed <b>CSS Level 2</b>.
+
+    In this level, you learned CSS Selectors, Pseudo Classes, Pseudo Elements, Cascading, Specificity, <b>!important</b>, Inheritance, Comments and CSS Best Practices.
+
+    You are now ready to move to the next level.
+
+    </p>
+
+    </section>
+
+    <div class="navigation">
+
+    <a href="level1.html" class="btn">
+
+
+    Previous Level
+
+    </a>
+
+    <a href="level3.html" class="btn">
+
+    Next Level
+
+
+    </a>
+
+    </div>
+
+    <footer>
+
+    <p>
+
+    © 2026 On Time Tech Academy. All Rights Reserved.
+
+    </p>
+
+    </footer>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

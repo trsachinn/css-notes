@@ -1,0 +1,3771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Level 1 | CSS Learning Path</title>
+    <link rel="stylesheet" href="level1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="main">
+
+    <aside class="sidebar">
+
+        <div class="top">
+            <div class="logo">
+                <h2>CSS3</h2>
+                <p>Level 1</p>
+            </div>
+
+            <ul>
+                <li><a href="#intro" class="active">Introduction CSS</a></li>
+                <li><a href="#why">Why use CSS?</a></li>
+                <li><a href="#syntax">Syntax CSS</a></li>
+                <li><a href="#include">Include CSS</a></li>
+                <li><a href="#color">Color Property</a></li>
+                <li><a href="#colorsystem">Color System</a></li>
+                <li><a href="#number">Number System</a></li>
+                <li><a href="#hex">Shorthand Hex</a></li>
+                <li><a href="#text">Text Properties</a></li>
+                <li><a href="#unit">Units</a></li>
+            </ul>
+        </div>
+
+        <div class="back">
+            <a href="cssnotes.html"><i class="ri-logout-box-line"></i>Back</a>
+        </div>
+
+    </aside>
+
+    <div class="content">
+
+    <header class="hero">
+
+    <span class="badge">
+
+    LEVEL 1
+
+    </span>
+
+    <h1>
+
+    CSS Fundamentals
+
+    </h1>
+
+    <p>
+
+    Learn CSS step by step with professional notes,
+    examples, interview questions and practice.
+
+    </p>
+
+    </header>
+    <section class="card" id="intro">
+
+    <h2>Introduction to CSS</h2>
+
+    <p>
+
+    <b>CSS</b> stands for
+    <b>Cascading Style Sheets.</b>
+
+    It is a stylesheet language used to design HTML webpages.
+
+    CSS controls the appearance of a webpage such as
+    colors, fonts, spacing, borders, shadows, layout,
+    animations and responsiveness.
+
+    </p>
+
+    <h3>Why CSS was Created?</h3>
+
+    <p>
+
+    Before CSS,
+    developers used HTML attributes to style webpages.
+
+    As websites became larger,
+    managing design became difficult.
+
+    CSS was introduced to separate
+    content from design.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:red;
+
+    font-size:40px;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    HTML creates the structure.
+
+    CSS makes the webpage beautiful.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>CSS stands for Cascading Style Sheets.</li>
+
+    <li>CSS is used only for designing.</li>
+
+    <li>CSS can style multiple HTML pages using one file.</li>
+
+    <li>CSS makes websites responsive.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Missing semicolon (;)</li>
+
+    <li>Wrong selector name</li>
+
+    <li>Wrong CSS file path</li>
+
+    <li>Missing curly braces { }</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ul>
+
+    <li>What is CSS?</li>
+
+    <li>What does CSS stand for?</li>
+
+    <li>Why is CSS used?</li>
+
+    <li>Who developed CSS?</li>
+
+    </ul>
+
+    </div>
+
+    </section>
+    <section class="card" id="why">
+
+    <h2>Why Use CSS?</h2>
+
+    <p>
+
+    CSS is used to make HTML webpages beautiful, modern and responsive.
+
+    Without CSS, every webpage looks plain because HTML only creates the structure of a webpage.
+
+    CSS gives style, color, spacing, layout and animations to HTML elements.
+
+    </p>
+
+    <h3>Advantages of CSS</h3>
+
+    <ul>
+
+    <li>✔ Makes websites attractive and professional.</li>
+
+    <li>✔ Separates design from HTML.</li>
+
+    <li>✔ Reduces repeated code.</li>
+
+    <li>✔ Easy to maintain large websites.</li>
+
+    <li>✔ Faster website loading using external CSS.</li>
+
+    <li>✔ Responsive design for mobile, tablet and desktop.</li>
+
+    <li>✔ Better user experience.</li>
+
+    <li>✔ Easy to update website design.</li>
+
+    </ul>
+
+    <h3>Real Life Example</h3>
+
+    <p>
+
+    Imagine building a house.
+
+    HTML is the bricks, doors and windows.
+
+    CSS is the paint, decoration, furniture and lighting.
+
+    Without decoration, the house works but doesn't look attractive.
+
+    The same happens with websites.
+
+    </p>
+
+    <h3>Example Without CSS</h3>
+
+    <pre>
+
+    <h1>Welcome</h1>
+
+    <p>This is my website.</p>
+
+    <button>Click Here</button>
+
+    </pre>
+
+    <h3>Example With CSS</h3>
+
+    <pre>
+
+    h1{
+
+    color:red;
+
+    font-size:45px;
+
+    text-align:center;
+
+    }
+
+    button{
+
+    background:red;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:8px;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    CSS improves only the appearance of a webpage.
+
+    It does not create the webpage structure.
+
+    Always use External CSS for large projects.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>CSS saves development time.</li>
+
+    <li>One CSS file can style multiple HTML pages.</li>
+
+    <li>CSS improves website readability.</li>
+
+    <li>CSS is supported by all modern browsers.</li>
+
+    <li>CSS helps build responsive websites.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using Inline CSS everywhere.</li>
+
+    <li>Writing duplicate CSS properties.</li>
+
+    <li>Not organizing CSS properly.</li>
+
+    <li>Using too many unnecessary colors.</li>
+
+    <li>Ignoring responsive design.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>Why do we use CSS?</li>
+
+    <li>What are the advantages of CSS?</li>
+
+    <li>Can HTML work without CSS?</li>
+
+    <li>Why is External CSS recommended?</li>
+
+    <li>How does CSS improve User Experience?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    CSS is used to style HTML webpages.
+
+    It improves colors, fonts, spacing, layouts and responsiveness.
+
+    CSS separates design from content which makes websites easier to manage.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="syntax">
+
+    <h2>CSS Syntax</h2>
+
+    <p>
+
+    CSS Syntax is the rule that tells the browser
+    how a style should be applied to an HTML element.
+
+    Every CSS rule is made up of a <b>Selector</b>,
+    one or more <b>Properties</b>, and their corresponding
+    <b>Values</b>.
+
+    </p>
+
+    <h3>Basic Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    property:value;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:red;
+
+    font-size:40px;
+
+    text-align:center;
+
+    }
+
+    </pre>
+
+    <h3>Syntax Explanation</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Part</th>
+
+    <th>Description</th>
+
+    </tr>
+
+    <tr>
+
+    <td>Selector</td>
+
+    <td>Selects the HTML element.</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Property</td>
+
+    <td>Defines what you want to change.</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Value</td>
+
+    <td>Specifies the new style.</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Declaration</td>
+
+    <td>Property and Value together.</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Declaration Block</td>
+
+    <td>Everything inside { }</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example Breakdown</h3>
+
+    <pre>
+
+    h1{
+
+    color:red;
+
+    }
+
+    </pre>
+
+    <ul>
+
+    <li><b>h1</b> → Selector</li>
+
+    <li><b>color</b> → Property</li>
+
+    <li><b>red</b> → Value</li>
+
+    <li><b>color:red;</b> → Declaration</li>
+
+    <li><b>{ }</b> → Declaration Block</li>
+
+    </ul>
+
+    <h3>Multiple Properties</h3>
+
+    <pre>
+
+    p{
+
+    color:black;
+
+    font-size:18px;
+
+    line-height:30px;
+
+    letter-spacing:1px;
+
+    }
+
+    </pre>
+
+    <h3>Multiple Selectors</h3>
+
+    <pre>
+
+    h1,h2,h3{
+
+    color:red;
+
+    font-weight:bold;
+
+    }
+
+    </pre>
+
+    <h3>Universal Selector</h3>
+
+    <pre>
+
+    *{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    }
+
+    </pre>
+
+    <h3>How Browser Reads CSS</h3>
+
+    <p>
+
+    The browser first finds the selector.
+
+    Then it reads every property and value
+    inside the declaration block.
+
+    Finally, it applies those styles to the selected HTML element.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <ul>
+
+    <li>Every property ends with a semicolon (;).</li>
+
+    <li>Declarations must be inside curly braces { }.</li>
+
+    <li>You can write multiple properties inside one selector.</li>
+
+    <li>One selector can have unlimited properties.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Selector always comes first.</li>
+
+    <li>Property and Value are separated using (:).</li>
+
+    <li>Each declaration ends with (;).</li>
+
+    <li>Declaration Block is enclosed inside { }.</li>
+
+    <li>CSS ignores extra spaces.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Forgetting the semicolon (;).</li>
+
+    <li>Missing curly braces.</li>
+
+    <li>Writing Property before Selector.</li>
+
+    <li>Wrong property spelling.</li>
+
+    <li>Writing invalid values.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is CSS Syntax?</li>
+
+    <li>What is a Selector?</li>
+
+    <li>What is a Property?</li>
+
+    <li>What is a Value?</li>
+
+    <li>What is a Declaration?</li>
+
+    <li>What is a Declaration Block?</li>
+
+    <li>Can one selector contain multiple properties?</li>
+
+    <li>Why is a semicolon used in CSS?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    A CSS rule consists of a Selector,
+    Property and Value.
+    Multiple declarations are placed inside
+    a Declaration Block using curly braces.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="include">
+
+    <h2>How to Include CSS in HTML</h2>
+
+    <p>
+
+    There are <b>three different ways</b> to apply CSS to an HTML document.
+
+    Each method has its own purpose and use case.
+
+    </p>
+
+    <table>
+
+    <tr>
+
+    <th>Method</th>
+
+    <th>Best For</th>
+
+    </tr>
+
+    <tr>
+
+    <td>Inline CSS</td>
+
+    <td>Testing Small Styles</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Internal CSS</td>
+
+    <td>Single HTML Page</td>
+
+    </tr>
+
+    <tr>
+
+    <td>External CSS</td>
+
+    <td>Professional Websites</td>
+
+    </tr>
+
+    </table>
+
+    <hr>
+
+    <h2>1. Inline CSS</h2>
+
+    <p>
+
+    Inline CSS is written directly inside an HTML element using the
+    <b>style</b> attribute.
+
+    It affects only that specific element.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+        &lt;h1 style="color:red;"&gt;
+
+        Hello World
+
+        &lt;/h1&gt;
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    <h1 style="color:red;">
+
+    Hello World
+
+    </h1>
+
+    </pre>
+
+    <h3>Output</h3>
+
+    <p>
+
+    The heading color becomes <b>Red</b>.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Inline CSS has the highest priority among all CSS methods.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Advantages</h3>
+
+    <ul>
+
+    <li>Easy to use.</li>
+
+    <li>Good for testing.</li>
+
+    <li>No separate CSS file required.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Disadvantages</h3>
+
+    <ul>
+
+    <li>Not reusable.</li>
+
+    <li>Makes HTML messy.</li>
+
+    <li>Hard to maintain.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>2. Internal CSS</h2>
+
+    <p>
+
+    Internal CSS is written inside the
+    <b>&lt;style&gt;</b> tag within the
+    <b>&lt;head&gt;</b> section.
+
+    It styles only the current webpage.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <h3>Syntax</h3>
+
+<pre>
+
+&lt;head&gt;
+
+    &lt;style&gt;
+
+        h1{
+
+            color:red;
+
+        }
+
+    &lt;/style&gt;
+
+&lt;/head&gt;
+
+</pre>
+
+    <h3>Example</h3>
+
+<pre>
+
+&lt;style&gt;
+
+body{
+
+    background:black;
+
+}
+
+h1{
+
+    color:white;
+
+}
+
+&lt;/style&gt;
+
+&lt;h1&gt;Hello CSS&lt;/h1&gt;
+
+</pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Internal CSS is useful for small projects
+    containing only one webpage.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Advantages</h3>
+
+    <ul>
+
+    <li>No external file needed.</li>
+
+    <li>Easy to edit.</li>
+
+    <li>Better than Inline CSS.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Disadvantages</h3>
+
+    <ul>
+
+    <li>Cannot be reused on other pages.</li>
+
+    <li>Large websites become difficult to manage.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>3. External CSS</h2>
+
+    <p>
+
+    External CSS stores all styles inside a separate
+    <b>.css</b> file.
+
+    The HTML file connects to it using the
+    <b>&lt;link&gt;</b> tag.
+
+    Professional websites always use External CSS.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+        &lt;link rel="stylesheet" href="style.css"&gt;
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:red;
+
+    font-size:45px;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    One External CSS file can style hundreds of webpages.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Advantages</h3>
+
+    <ul>
+
+    <li>Reusable.</li>
+
+    <li>Easy Maintenance.</li>
+
+    <li>Clean HTML.</li>
+
+    <li>Faster Development.</li>
+
+    <li>Professional Method.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Disadvantages</h3>
+
+    <ul>
+
+    <li>Wrong file path breaks styling.</li>
+
+    <li>CSS file must be linked correctly.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>Difference Between Inline, Internal & External CSS</h2>
+
+    <table>
+
+    <tr>
+
+    <th>Feature</th>
+
+    <th>Inline</th>
+
+    <th>Internal</th>
+
+    <th>External</th>
+
+    </tr>
+
+    <tr>
+
+    <td>Reusable</td>
+
+    <td>❌ No</td>
+
+    <td>❌ No</td>
+
+    <td>✅ Yes</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Easy Maintenance</td>
+
+    <td>❌</td>
+
+    <td>⭐⭐</td>
+
+    <td>⭐⭐⭐⭐⭐</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Performance</td>
+
+    <td>Low</td>
+
+    <td>Medium</td>
+
+    <td>Best</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Professional</td>
+
+    <td>❌</td>
+
+    <td>⭐⭐</td>
+
+    <td>⭐⭐⭐⭐⭐</td>
+
+    </tr>
+
+    </table>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>How many ways are there to apply CSS?</li>
+
+    <li>Which CSS method is best?</li>
+
+    <li>Difference between Internal and External CSS?</li>
+
+    <li>Why is External CSS recommended?</li>
+
+    <li>Which CSS has the highest priority?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    CSS can be applied using Inline, Internal and External methods.
+
+    For professional websites, always use <b>External CSS</b> because it keeps the code clean, reusable and easy to maintain.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="color">
+
+    <h2>Color & Background Color Property</h2>
+
+    <p>
+
+    Colors play an important role in web design. They improve readability,
+    highlight important content, and make a website visually attractive.
+
+    CSS provides different properties to change the color of text and the
+    background of HTML elements.
+
+    </p>
+
+    <hr>
+
+    <h2>Color Property</h2>
+
+    <p>
+
+    The <b>color</b> property is used to change the text color of an HTML element.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    color:red;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:red;
+
+    }
+
+    p{
+
+    color:blue;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    The browser changes only the text color.
+
+    It does not affect the background.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    The default text color is usually black.
+
+    Always choose a text color that has good contrast with the background.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Changes only text color.</li>
+
+    <li>Works on every HTML element.</li>
+
+    <li>Accepts Named, Hex, RGB and RGBA colors.</li>
+
+    <li>Inherited by child elements unless overridden.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using light text on a light background.</li>
+
+    <li>Using too many colors on one page.</li>
+
+    <li>Poor color contrast.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>Background Color Property</h2>
+
+    <p>
+
+    The <b>background-color</b> property changes the background color of an HTML element.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    background-color:black;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    body{
+
+    background-color:#111;
+
+    }
+
+    .card{
+
+    background-color:white;
+
+    }
+
+    </pre>
+
+    <h3>Explanation</h3>
+
+    <p>
+
+    Unlike the color property,
+    background-color changes only the background of an element,
+    not the text color.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Use high contrast between text color and background color for better readability.
+
+    Example:
+
+    White text + Black background ✔
+
+    Yellow text + White background ✖
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Best Practices</h3>
+
+    <ul>
+
+    <li>Keep the background simple.</li>
+
+    <li>Maintain proper color contrast.</li>
+
+    <li>Use your brand colors consistently.</li>
+
+    <li>Avoid using too many bright colors together.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using transparent text on a transparent background.</li>
+
+    <li>Choosing low contrast colors.</li>
+
+    <li>Using different background colors for every section without consistency.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>Difference Between Color & Background Color</h2>
+
+    <table>
+
+    <tr>
+
+    <th>Property</th>
+
+    <th>Purpose</th>
+
+    </tr>
+
+    <tr>
+
+    <td>color</td>
+
+    <td>Changes the text color.</td>
+
+    </tr>
+
+    <tr>
+
+    <td>background-color</td>
+
+    <td>Changes the background color of an element.</td>
+
+    </tr>
+
+    </table>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is the color property?</li>
+
+    <li>What is the background-color property?</li>
+
+    <li>What is the difference between color and background-color?</li>
+
+    <li>Can both properties be used together?</li>
+
+    <li>Why is color contrast important in web design?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a heading with red text.</li>
+
+    <li>Create a paragraph with blue text.</li>
+
+    <li>Give the body a black background.</li>
+
+    <li>Create a card with a white background.</li>
+
+    <li>Use both color and background-color together.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    The <b>color</b> property changes the text color, while
+    the <b>background-color</b> property changes the background color of an element.
+
+    Using both properties together helps create attractive and readable webpages.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="colorsystem">
+
+    <h2>Color System</h2>
+
+    <p>
+
+    CSS provides different ways to define colors.
+
+    A color can be written using a <b>Color Name</b>,
+    a <b>Hexadecimal Code</b>,
+    an <b>RGB Value</b>,
+    or an <b>RGBA Value</b>.
+
+    Each method produces the same color but uses a different format.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    All modern browsers support Named Colors,
+    Hex Colors,
+    RGB and RGBA.
+
+    Choose the format according to your project requirements.
+
+    </p>
+
+    </div>
+
+    <hr>
+
+    <h2>1. Named Colors</h2>
+
+    <p>
+
+    Named Colors are predefined color names supported by CSS.
+
+    These names are easy to remember and are mostly used in small projects.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    color:red;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:red;
+
+    }
+
+    p{
+
+    color:blue;
+
+    }
+
+    button{
+
+    background-color:green;
+
+    color:white;
+
+    }
+
+    </pre>
+
+    <h3>Common Named Colors</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Color Name</th>
+
+    <th>Preview</th>
+
+    </tr>
+
+    <tr>
+
+    <td>Red</td>
+
+    <td>🔴</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Blue</td>
+
+    <td>🔵</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Green</td>
+
+    <td>🟢</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Black</td>
+
+    <td>⚫</td>
+
+    </tr>
+
+    <tr>
+
+    <td>White</td>
+
+    <td>⚪</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Yellow</td>
+
+    <td>🟡</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Orange</td>
+
+    <td>🟠</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Purple</td>
+
+    <td>🟣</td>
+
+    </tr>
+
+    </table>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Easy to understand.</li>
+
+    <li>Good for beginners.</li>
+
+    <li>Limited number of colors.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Wrong color spelling.</li>
+
+    <li>Using unavailable color names.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>2. Hex Color</h2>
+
+    <p>
+
+    Hex Color uses six hexadecimal digits to represent a color.
+
+    It always starts with the <b>#</b> symbol.
+
+    Each pair represents
+    <b>Red</b>,
+    <b>Green</b>
+    and
+    <b>Blue</b>.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    color:#ff0000;
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:#ff0000;
+
+    }
+
+    body{
+
+    background:#111111;
+
+    }
+
+    .card{
+
+    background:#ffffff;
+
+    }
+
+    </pre>
+
+    <table>
+
+    <tr>
+
+    <th>Hex Code</th>
+
+    <th>Color</th>
+
+    </tr>
+
+    <tr>
+
+    <td>#ff0000</td>
+
+    <td>Red</td>
+
+    </tr>
+
+    <tr>
+
+    <td>#00ff00</td>
+
+    <td>Green</td>
+
+    </tr>
+
+    <tr>
+
+    <td>#0000ff</td>
+
+    <td>Blue</td>
+
+    </tr>
+
+    <tr>
+
+    <td>#000000</td>
+
+    <td>Black</td>
+
+    </tr>
+
+    <tr>
+
+    <td>#ffffff</td>
+
+    <td>White</td>
+
+    </tr>
+
+    </table>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Starts with #.</li>
+
+    <li>Uses six hexadecimal digits.</li>
+
+    <li>Most commonly used in web development.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Missing # symbol.</li>
+
+    <li>Writing invalid hexadecimal characters.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>3. RGB Color</h2>
+
+    <p>
+
+    RGB stands for <b>Red, Green and Blue</b>.
+
+    Each value ranges from <b>0 to 255</b>.
+
+    Combining these three values creates millions of colors.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    color:rgb(255,0,0);
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:rgb(255,0,0);
+
+    }
+
+    p{
+
+    color:rgb(0,0,255);
+
+    }
+
+    body{
+
+    background:rgb(20,20,20);
+
+    }
+
+    </pre>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Values range from 0–255.</li>
+
+    <li>Very flexible.</li>
+
+    <li>Easy to create custom colors.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Writing values above 255.</li>
+
+    <li>Using negative values.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>4. RGBA Color</h2>
+
+    <p>
+
+    RGBA stands for <b>Red, Green, Blue and Alpha</b>.
+
+    The Alpha value controls the transparency of a color.
+
+    Alpha ranges from <b>0</b> to <b>1</b>.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    color:rgba(255,0,0,.5);
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    .card{
+
+    background:rgba(225,15,15,.2);
+
+    }
+
+    button{
+
+    background:rgba(0,0,0,.8);
+
+    color:white;
+
+    }
+
+    </pre>
+
+    <table>
+
+    <tr>
+
+    <th>Alpha</th>
+
+    <th>Result</th>
+
+    </tr>
+
+    <tr>
+
+    <td>0</td>
+
+    <td>Fully Transparent</td>
+
+    </tr>
+
+    <tr>
+
+    <td>0.5</td>
+
+    <td>50% Visible</td>
+
+    </tr>
+
+    <tr>
+
+    <td>1</td>
+
+    <td>Fully Visible</td>
+
+    </tr>
+
+    </table>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    RGBA is mainly used for transparent backgrounds,
+    glass effects and overlays.
+
+    </p>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is a Named Color?</li>
+
+    <li>What is Hex Color?</li>
+
+    <li>What does RGB stand for?</li>
+
+    <li>What is RGBA?</li>
+
+    <li>What is the Alpha value?</li>
+
+    <li>Difference between RGB and RGBA?</li>
+
+    <li>Which color format is most commonly used?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a heading using Named Color.</li>
+
+    <li>Create a paragraph using Hex Color.</li>
+
+    <li>Create a button using RGB.</li>
+
+    <li>Create a card using RGBA.</li>
+
+    <li>Write five Hex Colors.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    CSS supports four common color formats:
+
+    <b>Named Color</b>,
+    <b>Hex Color</b>,
+    <b>RGB</b>
+    and
+    <b>RGBA</b>.
+
+    Among these, Hex and RGB are used most often in modern websites, while RGBA is useful for transparency effects.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="number">
+
+    <h2>Number System</h2>
+
+    <p>
+
+    A Number System is a way of representing numbers using a specific set of symbols.
+
+    In CSS, the <b>Hexadecimal Number System</b> is used to write Hex Color Codes.
+
+    Understanding Decimal, Binary and Hexadecimal makes it easier to understand how colors work in CSS.
+
+    </p>
+
+    <hr>
+
+    <h2>1. Decimal Number System (Base 10)</h2>
+
+    <p>
+
+    The Decimal Number System is the most common number system used in daily life.
+
+    It contains <b>10 digits</b>.
+
+    </p>
+
+    <h3>Digits</h3>
+
+    <pre>
+
+    0 1 2 3 4 5 6 7 8 9
+
+    </pre>
+
+    <h3>Examples</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Decimal Number</th>
+
+    <th>Value</th>
+
+    </tr>
+
+    <tr>
+
+    <td>10</td>
+
+    <td>Ten</td>
+
+    </tr>
+
+    <tr>
+
+    <td>25</td>
+
+    <td>Twenty Five</td>
+
+    </tr>
+
+    <tr>
+
+    <td>100</td>
+
+    <td>One Hundred</td>
+
+    </tr>
+
+    <tr>
+
+    <td>255</td>
+
+    <td>Maximum RGB Value</td>
+
+    </tr>
+
+    </table>
+
+    <hr>
+
+    <h2>2. Binary Number System (Base 2)</h2>
+
+    <p>
+
+    The Binary Number System contains only two digits.
+
+    Computers understand Binary Language.
+
+    </p>
+
+    <h3>Digits</h3>
+
+    <pre>
+
+    0 1
+
+    </pre>
+
+    <h3>Examples</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Binary</th>
+
+    <th>Decimal</th>
+
+    </tr>
+
+    <tr>
+
+    <td>0000</td>
+
+    <td>0</td>
+
+    </tr>
+
+    <tr>
+
+    <td>0001</td>
+
+    <td>1</td>
+
+    </tr>
+
+    <tr>
+
+    <td>0010</td>
+
+    <td>2</td>
+
+    </tr>
+
+    <tr>
+
+    <td>11111111</td>
+
+    <td>255</td>
+
+    </tr>
+
+    </table>
+
+    <hr>
+
+    <h2>3. Hexadecimal Number System (Base 16)</h2>
+
+    <p>
+
+    The Hexadecimal Number System contains <b>16 symbols</b>.
+
+    It uses numbers from <b>0–9</b> and letters from <b>A–F</b>.
+
+    CSS Hex Colors are written using this number system.
+
+    </p>
+
+    <h3>Digits</h3>
+
+    <pre>
+
+    0 1 2 3 4 5 6 7 8 9 A B C D E F
+
+    </pre>
+
+    <h3>Examples</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Hex</th>
+
+    <th>Decimal</th>
+
+    </tr>
+
+    <tr>
+
+    <td>A</td>
+
+    <td>10</td>
+
+    </tr>
+
+    <tr>
+
+    <td>B</td>
+
+    <td>11</td>
+
+    </tr>
+
+    <tr>
+
+    <td>C</td>
+
+    <td>12</td>
+
+    </tr>
+
+    <tr>
+
+    <td>D</td>
+
+    <td>13</td>
+
+    </tr>
+
+    <tr>
+
+    <td>E</td>
+
+    <td>14</td>
+
+    </tr>
+
+    <tr>
+
+    <td>F</td>
+
+    <td>15</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example in CSS</h3>
+
+    <pre>
+
+    color:#ff0000;
+
+    background:#000000;
+
+    border-color:#ffffff;
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Hexadecimal values are used to create millions of colors in CSS.
+
+    Each pair of digits represents Red, Green and Blue.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Decimal uses Base 10.</li>
+
+    <li>Binary uses Base 2.</li>
+
+    <li>Hexadecimal uses Base 16.</li>
+
+    <li>CSS Hex Colors always start with <b>#</b>.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Writing invalid Hex characters like G or Z.</li>
+
+    <li>Forgetting the # symbol.</li>
+
+    <li>Confusing Decimal with Hexadecimal values.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is a Number System?</li>
+
+    <li>How many digits are used in Decimal?</li>
+
+    <li>What is Binary?</li>
+
+    <li>What is Hexadecimal?</li>
+
+    <li>Why is Hexadecimal used in CSS?</li>
+
+    </ol>
+
+    </div>
+
+    </section>
+
+    <section class="card" id="hex">
+
+    <h2>Shorthand Hex Code</h2>
+
+    <p>
+
+    A Shorthand Hex Code is a shorter version of a six-digit Hex Color.
+
+    It can only be used when each pair of digits is the same.
+
+    </p>
+
+    <h3>Examples</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Full Hex Code</th>
+
+    <th>Short Hex Code</th>
+
+    </tr>
+
+    <tr>
+
+    <td>#ffffff</td>
+
+    <td>#fff</td>
+
+    </tr>
+
+    <tr>
+
+    <td>#000000</td>
+
+    <td>#000</td>
+
+    </tr>
+
+    <tr>
+
+    <td>#ff0000</td>
+
+    <td>#f00</td>
+
+    </tr>
+
+    <tr>
+
+    <td>#00ff00</td>
+
+    <td>#0f0</td>
+
+    </tr>
+
+    <tr>
+
+    <td>#0000ff</td>
+
+    <td>#00f</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    color:#f00;
+
+    }
+
+    body{
+
+    background:#000;
+
+    }
+
+    .card{
+
+    background:#fff;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Use shorthand only when every color pair is identical.
+
+    Example:
+
+    #ffffff → #fff ✔
+
+    #f5f5f5 → ❌ Cannot be shortened.
+
+    </p>
+
+    </div>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Shorthand Hex always contains 3 digits.</li>
+
+    <li>It is equivalent to the 6-digit Hex Code.</li>
+
+    <li>It makes CSS shorter and cleaner.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Trying to shorten invalid Hex values.</li>
+
+    <li>Removing digits from any random Hex code.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is Shorthand Hex Code?</li>
+
+    <li>When can a Hex Code be shortened?</li>
+
+    <li>Can #f5f5f5 be written as #f5f?</li>
+
+    <li>What is the shorthand of #ffffff?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    Decimal, Binary and Hexadecimal are common number systems.
+
+    CSS uses the Hexadecimal Number System to represent colors.
+
+    Shorthand Hex Code is a shorter form of a valid six-digit Hex Color.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="text">
+
+    <h2>Text Properties</h2>
+
+    <p>
+
+    CSS Text Properties are used to control the appearance of text on a webpage.
+
+    They help make text readable, attractive and properly aligned.
+
+    Using text properties, we can change alignment, font size, font family,
+    spacing, decoration and transformation of text.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Text Properties improve readability and User Experience.
+
+    Always use clean fonts and proper spacing.
+
+    </p>
+
+    </div>
+
+    <hr>
+
+    <h2>1. text-align</h2>
+
+    <p>
+
+    The <b>text-align</b> property is used to align text horizontally inside an element.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    text-align:value;
+
+    }
+
+    </pre>
+
+    <h3>Values</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Value</th>
+
+    <th>Description</th>
+
+    </tr>
+
+    <tr>
+
+    <td>left</td>
+
+    <td>Aligns text to the left.</td>
+
+    </tr>
+
+    <tr>
+
+    <td>center</td>
+
+    <td>Aligns text to the center.</td>
+
+    </tr>
+
+    <tr>
+
+    <td>right</td>
+
+    <td>Aligns text to the right.</td>
+
+    </tr>
+
+    <tr>
+
+    <td>justify</td>
+
+    <td>Stretches text equally from both sides.</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    text-align:center;
+
+    }
+
+    p{
+
+    text-align:justify;
+
+    }
+
+    </pre>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Center is mostly used for headings.</li>
+
+    <li>Justify is commonly used in articles.</li>
+
+    <li>Left alignment is the browser default.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using justify for very short text.</li>
+
+    <li>Center aligning every paragraph.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>2. font-size</h2>
+
+    <p>
+
+    The <b>font-size</b> property changes the size of text.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    font-size:20px;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    font-size:48px;
+
+    }
+
+    p{
+
+    font-size:18px;
+
+    }
+
+    </pre>
+
+    <table>
+
+    <tr>
+
+    <th>Unit</th>
+
+    <th>Example</th>
+
+    </tr>
+
+    <tr>
+
+    <td>px</td>
+
+    <td>18px</td>
+
+    </tr>
+
+    <tr>
+
+    <td>em</td>
+
+    <td>1.2em</td>
+
+    </tr>
+
+    <tr>
+
+    <td>rem</td>
+
+    <td>1rem</td>
+
+    </tr>
+
+    <tr>
+
+    <td>%</td>
+
+    <td>120%</td>
+
+    </tr>
+
+    </table>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    For responsive websites,
+    using <b>rem</b> is generally recommended because it scales better with the root font size.
+
+    </p>
+
+    </div>
+
+    <hr>
+
+    <h2>3. font-family</h2>
+
+    <p>
+
+    The <b>font-family</b> property is used to change the font style of text.
+
+    Different fonts give different looks to a webpage.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    font-family:Arial,sans-serif;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    body{
+
+    font-family:Poppins,sans-serif;
+
+    }
+
+    h1{
+
+    font-family:Georgia,serif;
+
+    }
+
+    </pre>
+
+    <table>
+
+    <tr>
+
+    <th>Font Family</th>
+
+    <th>Use</th>
+
+    </tr>
+
+    <tr>
+
+    <td>Arial</td>
+
+    <td>Simple UI</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Poppins</td>
+
+    <td>Modern Websites</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Roboto</td>
+
+    <td>Professional UI</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Georgia</td>
+
+    <td>Articles & Blogs</td>
+
+    </tr>
+
+    </table>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Always provide a fallback font.</li>
+
+    <li>Use web-safe or Google Fonts.</li>
+
+    <li>Keep the same font family throughout the website.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>4. font-weight</h2>
+
+    <p>
+
+    The <b>font-weight</b> property controls how bold or light the text appears.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    font-weight:bold;
+
+    }
+
+    </pre>
+
+    <h3>Values</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Value</th>
+
+    <th>Description</th>
+
+    </tr>
+
+    <tr>
+
+    <td>100</td>
+
+    <td>Thin</td>
+
+    </tr>
+
+    <tr>
+
+    <td>300</td>
+
+    <td>Light</td>
+
+    </tr>
+
+    <tr>
+
+    <td>400</td>
+
+    <td>Normal</td>
+
+    </tr>
+
+    <tr>
+
+    <td>500</td>
+
+    <td>Medium</td>
+
+    </tr>
+
+    <tr>
+
+    <td>600</td>
+
+    <td>Semi Bold</td>
+
+    </tr>
+
+    <tr>
+
+    <td>700</td>
+
+    <td>Bold</td>
+
+    </tr>
+
+    <tr>
+
+    <td>800</td>
+
+    <td>Extra Bold</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    font-weight:700;
+
+    }
+
+    p{
+
+    font-weight:400;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Most headings use 600 or 700 weight,
+    while paragraphs usually use 400.
+
+    </p>
+
+    </div>
+
+    
+    <hr>
+
+    <h2>5. text-decoration</h2>
+
+    <p>
+
+    The <b>text-decoration</b> property is used to add or remove decorations
+    from text such as underline, overline and line-through.
+
+    It is commonly used to remove the underline from links.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    text-decoration:value;
+
+    }
+
+    </pre>
+
+    <h3>Values</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Value</th>
+
+    <th>Description</th>
+
+    </tr>
+
+    <tr>
+
+    <td>none</td>
+
+    <td>Removes decoration</td>
+
+    </tr>
+
+    <tr>
+
+    <td>underline</td>
+
+    <td>Adds underline</td>
+
+    </tr>
+
+    <tr>
+
+    <td>overline</td>
+
+    <td>Adds line above text</td>
+
+    </tr>
+
+    <tr>
+
+    <td>line-through</td>
+
+    <td>Strikes through text</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    a{
+
+    text-decoration:none;
+
+    }
+
+    h2{
+
+    text-decoration:underline;
+
+    }
+
+    del{
+
+    text-decoration:line-through;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Most websites remove the default underline from links
+    and add a hover effect instead.
+
+    </p>
+
+    </div>
+
+    <hr>
+
+    <h2>6. line-height</h2>
+
+    <p>
+
+    The <b>line-height</b> property controls the vertical spacing
+    between lines of text.
+
+    Proper line spacing makes long paragraphs easier to read.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    line-height:30px;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    p{
+
+    line-height:32px;
+
+    }
+
+    </pre>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Improves readability.</li>
+
+    <li>Useful for paragraphs.</li>
+
+    <li>Avoid very small or very large spacing.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>7. letter-spacing</h2>
+
+    <p>
+
+    The <b>letter-spacing</b> property controls the space
+    between characters.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    letter-spacing:2px;
+
+    }
+
+    </pre>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    letter-spacing:3px;
+
+    }
+
+    </pre>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Letter spacing is mostly used in headings,
+    logos and navigation menus.
+
+    </p>
+
+    </div>
+
+    <hr>
+
+    <h2>8. text-transform</h2>
+
+    <p>
+
+    The <b>text-transform</b> property changes the capitalization
+    of text without changing the original HTML content.
+
+    </p>
+
+    <h3>Syntax</h3>
+
+    <pre>
+
+    selector{
+
+    text-transform:value;
+
+    }
+
+    </pre>
+
+    <h3>Values</h3>
+
+    <table>
+
+    <tr>
+
+    <th>Value</th>
+
+    <th>Description</th>
+
+    </tr>
+
+    <tr>
+
+    <td>uppercase</td>
+
+    <td>ALL LETTERS CAPITAL</td>
+
+    </tr>
+
+    <tr>
+
+    <td>lowercase</td>
+
+    <td>all letters small</td>
+
+    </tr>
+
+    <tr>
+
+    <td>capitalize</td>
+
+    <td>First Letter Capital</td>
+
+    </tr>
+
+    <tr>
+
+    <td>none</td>
+
+    <td>No Change</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    text-transform:uppercase;
+
+    }
+
+    p{
+
+    text-transform:capitalize;
+
+    }
+
+    </pre>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Does not change the original HTML text.</li>
+
+    <li>Only changes the visual appearance.</li>
+
+    <li>Useful for headings and buttons.</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What is text-decoration?</li>
+
+    <li>What is line-height?</li>
+
+    <li>What is letter-spacing?</li>
+
+    <li>What is text-transform?</li>
+
+    <li>Difference between uppercase and capitalize?</li>
+
+    <li>Why do we use line-height?</li>
+
+    <li>Which property removes underline from links?</li>
+
+    <li>Which property controls spacing between letters?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using too much letter spacing.</li>
+
+    <li>Setting very large line-height.</li>
+
+    <li>Using uppercase for long paragraphs.</li>
+
+    <li>Removing link underline without adding a hover effect.</li>
+
+    <li>Applying text-transform unnecessarily.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a heading with uppercase text.</li>
+
+    <li>Remove underline from a link.</li>
+
+    <li>Add underline to a heading.</li>
+
+    <li>Create a paragraph with line-height of 30px.</li>
+
+    <li>Add 2px letter spacing to a heading.</li>
+
+    <li>Convert text into Capitalize format.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Summary</h3>
+
+    <p>
+
+    CSS Text Properties help control the appearance of text.
+
+    They allow you to align text, change font size and family,
+    adjust font weight, add or remove decorations,
+    control line spacing, increase letter spacing,
+    and change text capitalization.
+
+    Using these properties correctly makes websites more attractive
+    and improves readability.
+
+    </p>
+
+    </div>
+
+    </section>
+    <section class="card" id="unit">
+
+    <h2>Units in CSS</h2>
+
+    <p>
+
+    CSS Units are used to define the size of elements, text, margins,
+    padding, width, height and spacing.
+
+    Without units, the browser cannot determine the size of an element.
+
+    </p>
+
+    <div class="note">
+
+    <h3>⭐ Notes</h3>
+
+    <p>
+
+    Choosing the correct unit is important for creating responsive and
+    professional websites.
+
+    </p>
+
+    </div>
+
+    <hr>
+
+    <h2>Types of CSS Units</h2>
+
+    <p>
+
+    CSS Units are divided into two categories.
+
+    </p>
+
+    <ul>
+
+    <li><b>1. Absolute Units</b></li>
+
+    <li><b>2. Relative Units</b></li>
+
+    </ul>
+
+    <hr>
+
+    <h2>Absolute Units</h2>
+
+    <p>
+
+    Absolute Units have fixed values.
+    They do not change according to screen size.
+
+    </p>
+
+    <table>
+
+    <tr>
+
+    <th>Unit</th>
+
+    <th>Description</th>
+
+    </tr>
+
+    <tr>
+
+    <td>px</td>
+
+    <td>Pixels (Most Common)</td>
+
+    </tr>
+
+    <tr>
+
+    <td>cm</td>
+
+    <td>Centimeter</td>
+
+    </tr>
+
+    <tr>
+
+    <td>mm</td>
+
+    <td>Millimeter</td>
+
+    </tr>
+
+    <tr>
+
+    <td>in</td>
+
+    <td>Inch</td>
+
+    </tr>
+
+    <tr>
+
+    <td>pt</td>
+
+    <td>Point</td>
+
+    </tr>
+
+    <tr>
+
+    <td>pc</td>
+
+    <td>Pica</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    h1{
+
+    font-size:40px;
+
+    }
+
+    .card{
+
+    width:500px;
+
+    }
+
+    </pre>
+
+    <div class="important">
+
+    <h3>📌 Important Points</h3>
+
+    <ul>
+
+    <li>Fixed Size</li>
+
+    <li>Best for Icons</li>
+
+    <li>Most Common Unit is px</li>
+
+    </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>Relative Units</h2>
+
+    <p>
+
+    Relative Units change according to screen size or parent element.
+
+    These units are used for Responsive Web Design.
+
+    </p>
+
+    <table>
+
+    <tr>
+
+    <th>Unit</th>
+
+    <th>Description</th>
+
+    </tr>
+
+    <tr>
+
+    <td>%</td>
+
+    <td>Relative to Parent</td>
+
+    </tr>
+
+    <tr>
+
+    <td>em</td>
+
+    <td>Relative to Parent Font Size</td>
+
+    </tr>
+
+    <tr>
+
+    <td>rem</td>
+
+    <td>Relative to Root Font Size</td>
+
+    </tr>
+
+    <tr>
+
+    <td>vw</td>
+
+    <td>Viewport Width</td>
+
+    </tr>
+
+    <tr>
+
+    <td>vh</td>
+
+    <td>Viewport Height</td>
+
+    </tr>
+
+    <tr>
+
+    <td>vmin</td>
+
+    <td>Minimum Viewport Size</td>
+
+    </tr>
+
+    <tr>
+
+    <td>vmax</td>
+
+    <td>Maximum Viewport Size</td>
+
+    </tr>
+
+    </table>
+
+    <h3>Example</h3>
+
+    <pre>
+
+    .container{
+
+    width:80%;
+
+    }
+
+    h1{
+
+    font-size:2rem;
+
+    }
+
+    .hero{
+
+    height:100vh;
+
+    }
+
+    .box{
+
+    width:50vw;
+
+    }
+
+    </pre>
+
+    <hr>
+
+    <h2>Absolute vs Relative Units</h2>
+
+    <table>
+
+    <tr>
+
+    <th>Absolute</th>
+
+    <th>Relative</th>
+
+    </tr>
+
+    <tr>
+
+    <td>Fixed Size</td>
+
+    <td>Flexible Size</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Not Responsive</td>
+
+    <td>Responsive</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Uses px</td>
+
+    <td>Uses %, rem, em, vw, vh</td>
+
+    </tr>
+
+    <tr>
+
+    <td>Good for Small Elements</td>
+
+    <td>Good for Layouts</td>
+
+    </tr>
+
+    </table>
+
+    <div class="note">
+
+    <h3>⭐ Best Practice</h3>
+
+    <ul>
+
+    <li>Use <b>rem</b> for Font Size.</li>
+
+    <li>Use <b>%</b> for Width.</li>
+
+    <li>Use <b>vh</b> for Hero Section Height.</li>
+
+    <li>Use <b>vw</b> for Responsive Width.</li>
+
+    <li>Use <b>px</b> only where fixed size is required.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="mistake">
+
+    <h3>⚠️ Common Mistakes</h3>
+
+    <ul>
+
+    <li>Using only px everywhere.</li>
+
+    <li>Using em without understanding inheritance.</li>
+
+    <li>Using 100vh for every section.</li>
+
+    <li>Mixing too many units unnecessarily.</li>
+
+    </ul>
+
+    </div>
+
+    <div class="interview">
+
+    <h3>💡 Interview Questions</h3>
+
+    <ol>
+
+    <li>What are CSS Units?</li>
+
+    <li>What is the difference between Absolute and Relative Units?</li>
+
+    <li>What is px?</li>
+
+    <li>What is rem?</li>
+
+    <li>Difference between em and rem?</li>
+
+    <li>What is vh?</li>
+
+    <li>What is vw?</li>
+
+    <li>Which unit is best for Responsive Design?</li>
+
+    <li>Why do developers prefer rem over px?</li>
+
+    <li>What is the difference between vh and %?</li>
+
+    </ol>
+
+    </div>
+
+    <div class="practice">
+
+    <h3>📝 Practice Questions</h3>
+
+    <ol>
+
+    <li>Create a heading using 3rem font size.</li>
+
+    <li>Create a container with width 80%.</li>
+
+    <li>Create a Hero Section with height 100vh.</li>
+
+    <li>Create a Box with width 40vw.</li>
+
+    <li>Create a Paragraph using 1.2rem.</li>
+
+    </ol>
+
+    </div>
+
+    <div class="summary">
+
+    <h3>📖 Level 1 Summary</h3>
+
+    <ul>
+
+    <li>✅ Introduction to CSS</li>
+
+    <li>✅ Why use CSS</li>
+
+    <li>✅ CSS Syntax</li>
+
+    <li>✅ Include CSS</li>
+
+    <li>✅ Color Property</li>
+
+    <li>✅ Background Color</li>
+
+    <li>✅ Color System</li>
+
+    <li>✅ Number System</li>
+
+    <li>✅ Shorthand Hex Code</li>
+
+    <li>✅ Text Properties</li>
+
+    <li>✅ CSS Units</li>
+
+    </ul>
+
+    </div>
+
+    <div class="important">
+
+    <h3>🎉 Congratulations!</h3>
+
+    <p>
+
+    You have successfully completed <b>CSS Level 1</b>.
+
+    Now you are ready to start <b>CSS Level 2</b>.
+
+    </p>
+
+    </div>
+
+    </section>
+
+    <div class="navigation">
+
+    <a href="level2.html" class="btn">Next Level ➜</a>
+
+    </div>
+
+    <footer>
+
+<p>
+
+© 2026 On Time Tech Academy. All Rights Reserved.
+
+</p>
+
+</footer>
+
+    
+
+    </div>
+
+</div>
+
+</body>
+</html>
