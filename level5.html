@@ -1,0 +1,6432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSS Level 5 | CSS Learning Path</title>
+
+<link rel="stylesheet" href="style2.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+
+
+</head>
+
+<body>
+
+<div class="main">
+
+<aside class="sidebar">
+
+<div class="top">
+
+<div class="logo">
+
+<h2>CSS3</h2>
+
+<p>Level 5</p>
+
+</div>
+
+<ul>
+
+<li><a href="#intro" class="active">Introduction to Flexbox</a></li>
+
+<li><a href="#container">Flex Container</a></li>
+
+<li><a href="#item">Flex Item</a></li>
+
+<li><a href="#displayflex">display:flex</a></li>
+
+<li><a href="#direction">Flex Direction</a></li>
+
+<li><a href="#justify">Justify Content</a></li>
+
+<li><a href="#wrap">Flex Wrap</a></li>
+
+<li><a href="#alignitems">Align Items</a></li>
+
+<li><a href="#aligncontent">Align Content</a></li>
+
+<li><a href="#alignself">Align Self</a></li>
+
+<li><a href="#basis">Flex Basis</a></li>
+
+<li><a href="#grow">Flex Grow</a></li>
+
+<li><a href="#shrink">Flex Shrink</a></li>
+
+<li><a href="#shorthand">Flex Shorthand</a></li>
+
+<li><a href="#navbar">Navigation Bar Project</a></li>
+
+<li><a href="#hero">Hero Section Project</a></li>
+
+<li><a href="#footerproject">Footer Project</a></li>
+
+</ul>
+
+</div>
+
+<div class="back">
+
+<a href="#"><i class="ri-arrow-down-line"></i>Download Cheatsheet</a>
+
+
+<a href="cssnotes.html">
+
+<i class="ri-logout-box-line"></i>
+
+Back
+
+</a>
+
+</div>
+
+</aside>
+
+<div class="content">
+
+<header class="hero">
+
+<span class="badge">
+
+LEVEL 5
+
+</span>
+
+<h1>
+
+CSS Flexbox Layout
+
+</h1>
+
+<p>
+
+Master CSS Flexbox by learning Flex Container, Flex Items, Direction, Alignment, Sizing and build responsive Navigation Bars, Hero Sections and Footers.
+
+</p>
+
+</header>
+
+<section class="card" id="intro">
+
+<h2>Introduction to Flexbox</h2>
+
+<p>
+
+<b>Flexbox</b> (Flexible Box Layout) is a one-dimensional CSS layout system used to arrange, align and distribute elements efficiently inside a container.
+
+It makes it easy to build responsive layouts without using float or complex positioning techniques.
+
+Flexbox can arrange items horizontally or vertically while automatically managing spacing and alignment.
+
+</p>
+
+<h3>Why Flexbox?</h3>
+
+<ul>
+
+<li>Create responsive layouts easily.</li>
+
+<li>Align items both horizontally and vertically.</li>
+
+<li>Reduce the use of float.</li>
+
+<li>Distribute available space automatically.</li>
+
+<li>Build modern UI layouts with less code.</li>
+
+</ul>
+
+<h3>Basic Structure</h3>
+
+<pre>
+
+Flex Container
+
+│
+
+├── Flex Item 1
+
+├── Flex Item 2
+
+├── Flex Item 3
+
+└── Flex Item 4
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Flexbox works only after applying <b>display:flex;</b> to the parent element.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>One-dimensional layout system.</li>
+
+<li>Works on rows and columns.</li>
+
+<li>Parent becomes Flex Container.</li>
+
+<li>Children become Flex Items.</li>
+
+<li>Perfect for responsive design.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Applying Flexbox to child elements instead of the parent.</li>
+
+<li>Confusing Flexbox with CSS Grid.</li>
+
+<li>Expecting Flexbox to work without display:flex.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Flexbox?</li>
+
+<li>Why was Flexbox introduced?</li>
+
+<li>What is a one-dimensional layout?</li>
+
+<li>What is the difference between Flexbox and Float?</li>
+
+<li>Where is Flexbox commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Flex Container with three items.</li>
+
+<li>Create a horizontal navigation using Flexbox.</li>
+
+<li>Create a responsive card layout.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Flexbox is a modern CSS layout system that makes arranging and aligning elements simple, responsive and efficient.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="container">
+
+<h2>Flex Container</h2>
+
+<p>
+
+A <b>Flex Container</b> is the parent element on which the <b>display:flex</b> property is applied.
+
+Once an element becomes a Flex Container, all of its direct child elements automatically become Flex Items.
+
+The Flex Container controls the alignment, spacing, direction and sizing of its child elements.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser converts the parent element into a Flex Container and manages all direct child elements according to Flexbox rules.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Only direct child elements become Flex Items.
+
+Nested child elements do not become Flex Items unless their parent is also a Flex Container.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Parent element becomes Flex Container.</li>
+
+<li>Controls all direct children.</li>
+
+<li>Required before using Flexbox properties.</li>
+
+<li>Acts as the main layout controller.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Applying display:flex to child elements.</li>
+
+<li>Expecting grandchildren to become Flex Items.</li>
+
+<li>Using justify-content before creating a Flex Container.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Flex Container?</li>
+
+<li>How do you create a Flex Container?</li>
+
+<li>Which elements become Flex Items?</li>
+
+<li>Can nested elements become Flex Items automatically?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Flex Container with four boxes.</li>
+
+<li>Apply display:flex to a div.</li>
+
+<li>Observe the behavior of child elements.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+A Flex Container is the parent element that controls the layout of all its direct child elements using Flexbox.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="item">
+
+<h2>Flex Item</h2>
+
+<p>
+
+A <b>Flex Item</b> is any direct child element inside a Flex Container.
+
+When <b>display:flex;</b> is applied to the parent element, all direct child elements automatically become Flex Items.
+
+Flex Items follow the layout rules defined by the Flex Container.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+&lt;div class="container"&gt;
+
+    &lt;div&gt;Item 1&lt;/div&gt;
+
+    &lt;div&gt;Item 2&lt;/div&gt;
+
+    &lt;div&gt;Item 3&lt;/div&gt;
+
+&lt;/div&gt;
+
+.container{
+
+display:flex;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The parent element becomes a Flex Container and every direct child automatically becomes a Flex Item.
+
+The browser arranges these items according to Flexbox rules.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Only direct child elements become Flex Items.
+
+Nested child elements remain normal HTML elements unless their parent also becomes a Flex Container.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Flex Items are direct children.</li>
+
+<li>Controlled by the Flex Container.</li>
+
+<li>Can grow, shrink and align automatically.</li>
+
+<li>Support Flexbox properties.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking all nested elements become Flex Items.</li>
+
+<li>Applying Flexbox properties to non-flex elements.</li>
+
+<li>Not creating a Flex Container first.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Flex Item?</li>
+
+<li>Which elements become Flex Items?</li>
+
+<li>Can a nested child become a Flex Item automatically?</li>
+
+<li>Who controls the Flex Items?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Flex Container with four Flex Items.</li>
+
+<li>Add different background colors to each Flex Item.</li>
+
+<li>Observe how the items are arranged.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+A Flex Item is a direct child of a Flex Container and follows all Flexbox layout rules.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="displayflex">
+
+<h2>display: flex</h2>
+
+<p>
+
+The <b>display:flex;</b> property converts a normal HTML element into a Flex Container.
+
+Once applied, all direct child elements automatically become Flex Items and are arranged in a flexible layout.
+
+By default, Flexbox places items horizontally in a row.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+display:flex;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+}
+
+</pre>
+
+<h3>HTML Example</h3>
+
+<pre>
+
+&lt;div class="container"&gt;
+
+    &lt;div&gt;HTML&lt;/div&gt;
+
+    &lt;div&gt;CSS&lt;/div&gt;
+
+    &lt;div&gt;JavaScript&lt;/div&gt;
+
+&lt;/div&gt;
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------+  +------+  +-------------+
+
+| HTML |  | CSS  |  | JavaScript |
+
++------+  +------+  +-------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Normally, div elements appear one below another because they are Block Elements.
+
+After applying <b>display:flex;</b>, all child elements automatically appear in a single horizontal row.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Every Flexbox property such as justify-content, align-items and flex-direction works only after applying <b>display:flex;</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates a Flex Container.</li>
+
+<li>Converts direct children into Flex Items.</li>
+
+<li>Default direction is row.</li>
+
+<li>Removes the need for float layouts.</li>
+
+<li>Foundation of all Flexbox properties.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using justify-content without display:flex.</li>
+
+<li>Applying display:flex to child elements instead of the parent.</li>
+
+<li>Expecting nested children to become Flex Items automatically.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does display:flex do?</li>
+
+<li>What happens after applying display:flex?</li>
+
+<li>What is the default Flex Direction?</li>
+
+<li>Can justify-content work without display:flex?</li>
+
+<li>Why is display:flex important?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a horizontal navigation using display:flex.</li>
+
+<li>Create four boxes in one row.</li>
+
+<li>Apply display:flex to a card layout.</li>
+
+<li>Compare Block Layout and Flex Layout.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>display:flex;</b> property creates a Flex Container and arranges all direct child elements in a flexible layout.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="direction">
+
+<h2>flex-direction</h2>
+
+<p>
+
+The <b>flex-direction</b> property specifies the direction in which Flex Items are arranged inside a Flex Container.
+
+By default, Flexbox places items in a horizontal row.
+
+Using this property, you can arrange items horizontally, vertically or even reverse their order.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-direction:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>row</td>
+
+<td>Items are arranged from left to right.</td>
+
+</tr>
+
+<tr>
+
+<td>row-reverse</td>
+
+<td>Items are arranged from right to left.</td>
+
+</tr>
+
+<tr>
+
+<td>column</td>
+
+<td>Items are arranged from top to bottom.</td>
+
+</tr>
+
+<tr>
+
+<td>column-reverse</td>
+
+<td>Items are arranged from bottom to top.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The <b>row</b> value is the default direction in Flexbox.
+
+</p>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-direction property changes the direction of Flex Items inside a Flex Container.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="row">
+
+<h2>row</h2>
+
+<p>
+
+The <b>row</b> value arranges all Flex Items horizontally from left to right.
+
+This is the default behavior of Flexbox.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-direction:row;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+Item 1   Item 2   Item 3   Item 4
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser places all Flex Items in a single horizontal row while maintaining their original order.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+You do not need to write <b>flex-direction:row</b> because it is the default value.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default Flex Direction.</li>
+
+<li>Items move from left to right.</li>
+
+<li>Creates horizontal layouts.</li>
+
+<li>Commonly used in navigation bars.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Writing row unnecessarily.</li>
+
+<li>Expecting vertical layout.</li>
+
+<li>Confusing row with column.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default value of flex-direction?</li>
+
+<li>What does row do?</li>
+
+<li>Is row horizontal or vertical?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a horizontal navigation bar.</li>
+
+<li>Create four cards in one row.</li>
+
+<li>Observe the default Flex Direction.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The row value arranges Flex Items horizontally from left to right.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rowreverse">
+
+<h2>row-reverse</h2>
+
+<p>
+
+The <b>row-reverse</b> value arranges Flex Items horizontally from right to left.
+
+The visual order of the items is reversed.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-direction:row-reverse;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+Item 4   Item 3   Item 2   Item 1
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser keeps the layout horizontal but displays the items in reverse order.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Only the visual order changes. The HTML source code remains unchanged.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Horizontal layout.</li>
+
+<li>Items appear from right to left.</li>
+
+<li>HTML order does not change.</li>
+
+<li>Useful for reverse layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking HTML order changes.</li>
+
+<li>Confusing row-reverse with column-reverse.</li>
+
+<li>Ignoring accessibility concerns.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is row-reverse?</li>
+
+<li>Does row-reverse change HTML order?</li>
+
+<li>How are items displayed?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a reverse navigation bar.</li>
+
+<li>Reverse four Flex Items.</li>
+
+<li>Compare row and row-reverse.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The row-reverse value displays Flex Items horizontally in reverse order.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="column">
+
+<h2>column</h2>
+
+<p>
+
+The <b>column</b> value arranges Flex Items vertically from top to bottom.
+
+Instead of creating a horizontal row, Flexbox creates a vertical column.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+Item 1
+
+Item 2
+
+Item 3
+
+Item 4
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser places all Flex Items vertically while maintaining their original order.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Column layouts are commonly used for sidebars and mobile designs.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates vertical layouts.</li>
+
+<li>Items appear from top to bottom.</li>
+
+<li>Maintains original order.</li>
+
+<li>Useful for mobile interfaces.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting horizontal alignment.</li>
+
+<li>Confusing column with row.</li>
+
+<li>Ignoring justify-content direction changes.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is column in Flexbox?</li>
+
+<li>Is column horizontal or vertical?</li>
+
+<li>Where is column commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a vertical menu.</li>
+
+<li>Arrange cards in a column.</li>
+
+<li>Compare row and column.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The column value arranges Flex Items vertically from top to bottom.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="columnreverse">
+
+<h2>column-reverse</h2>
+
+<p>
+
+The <b>column-reverse</b> value arranges Flex Items vertically from bottom to top.
+
+The visual order of the items is reversed.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-direction:column-reverse;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+Item 4
+
+Item 3
+
+Item 2
+
+Item 1
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser displays all Flex Items in a vertical column, but the visual order is reversed.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Only the display order changes. The HTML structure remains the same.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Vertical reverse layout.</li>
+
+<li>Bottom to top arrangement.</li>
+
+<li>HTML order remains unchanged.</li>
+
+<li>Useful for special UI layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting HTML order to change.</li>
+
+<li>Confusing row-reverse with column-reverse.</li>
+
+<li>Ignoring accessibility.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is column-reverse?</li>
+
+<li>How are items arranged?</li>
+
+<li>Does it modify HTML order?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a reverse vertical menu.</li>
+
+<li>Arrange five items using column-reverse.</li>
+
+<li>Compare column and column-reverse.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The column-reverse value arranges Flex Items vertically from bottom to top without changing the HTML structure.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="justify">
+
+<h2>justify-content</h2>
+
+<p>
+
+The <b>justify-content</b> property is used to align Flex Items along the <b>Main Axis</b>.
+
+By default, when <b>flex-direction:row</b> is used, the Main Axis is horizontal.
+
+This property controls how extra space is distributed between and around Flex Items.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+justify-content:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>flex-start</td>
+
+<td>Items start from the beginning.</td>
+
+</tr>
+
+<tr>
+
+<td>flex-end</td>
+
+<td>Items move to the end.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Items appear at the center.</td>
+
+</tr>
+
+<tr>
+
+<td>space-between</td>
+
+<td>Equal space between items.</td>
+
+</tr>
+
+<tr>
+
+<td>space-around</td>
+
+<td>Equal space around every item.</td>
+
+</tr>
+
+<tr>
+
+<td>space-evenly</td>
+
+<td>Equal spacing everywhere.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+justify-content always works on the <b>Main Axis</b>.
+
+</p>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The justify-content property controls the alignment and spacing of Flex Items along the Main Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="flexstart">
+
+<h2>flex-start</h2>
+
+<p>
+
+The <b>flex-start</b> value places all Flex Items at the beginning of the Main Axis.
+
+This is the default value of justify-content.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+justify-content:flex-start;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------------------------------------------------+
+
+■■ ■■ ■■ ■■
+
++------------------------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+All Flex Items are aligned at the beginning of the container while the remaining free space stays at the end.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This is the default alignment used by Flexbox.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>Items stay at the beginning.</li>
+
+<li>Extra space appears at the end.</li>
+
+<li>Used in navigation menus.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting centered alignment.</li>
+
+<li>Confusing flex-start with align-items.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is flex-start?</li>
+
+<li>Is flex-start the default value?</li>
+
+<li>Where does extra space appear?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a menu using flex-start.</li>
+
+<li>Observe the default alignment.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+flex-start places all Flex Items at the beginning of the Main Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="flexend">
+
+<h2>flex-end</h2>
+
+<p>
+
+The <b>flex-end</b> value moves all Flex Items to the end of the Main Axis.
+
+The remaining free space appears before the items.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+justify-content:flex-end;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------------------------------------------------+
+
+                         ■■ ■■ ■■ ■■
+
++------------------------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+All Flex Items move to the end of the container while the empty space remains at the beginning.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Useful for aligning buttons or menus to the right.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Items move to the end.</li>
+
+<li>Extra space appears before the items.</li>
+
+<li>Works on the Main Axis.</li>
+
+<li>Useful for right-aligned layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing flex-end with align-items:flex-end.</li>
+
+<li>Expecting vertical alignment.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is flex-end?</li>
+
+<li>Where does free space appear?</li>
+
+<li>Which axis does it affect?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a right-aligned navigation.</li>
+
+<li>Move buttons to the end.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+flex-end aligns all Flex Items at the end of the Main Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="center">
+
+<h2>center</h2>
+
+<p>
+
+The <b>center</b> value places all Flex Items in the exact center of the Main Axis.
+
+Equal free space remains on both sides.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+justify-content:center;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------------------------------------------------+
+
+            ■■ ■■ ■■ ■■
+
++------------------------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser calculates the available space and places all Flex Items exactly in the center.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The center value is commonly used in Hero Sections and Buttons.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Centers all items.</li>
+
+<li>Equal free space on both sides.</li>
+
+<li>Works on the Main Axis.</li>
+
+<li>Creates balanced layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing center with align-items:center.</li>
+
+<li>Expecting vertical centering.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does justify-content:center do?</li>
+
+<li>Which axis is affected?</li>
+
+<li>Where is it commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Center three cards.</li>
+
+<li>Create a centered navigation.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The center value aligns all Flex Items at the center of the Main Axis.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="spacebetween">
+
+<h2>space-between</h2>
+
+<p>
+
+The <b>space-between</b> value distributes the available space only <b>between</b> the Flex Items.
+
+The first item touches the beginning of the container and the last item touches the end.
+
+No extra space is added before the first item or after the last item.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------------------------------------------------+
+
+■■        ■■        ■■        ■■
+
++------------------------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser places the first item at the start and the last item at the end.
+
+The remaining space is divided equally between the items.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+space-between is commonly used in Navigation Bars.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>No space before the first item.</li>
+
+<li>No space after the last item.</li>
+
+<li>Equal spacing between items.</li>
+
+<li>Works on the Main Axis.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting equal outer spacing.</li>
+
+<li>Confusing it with space-around.</li>
+
+<li>Using it when only one item exists.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is space-between?</li>
+
+<li>Where does the first item appear?</li>
+
+<li>Is there space before the first item?</li>
+
+<li>Where is space-between commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Navigation Bar using space-between.</li>
+
+<li>Create four boxes with equal spacing.</li>
+
+<li>Compare center and space-between.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+space-between distributes the available space only between the Flex Items.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="spacearound">
+
+<h2>space-around</h2>
+
+<p>
+
+The <b>space-around</b> value gives every Flex Item equal space around it.
+
+The space on the left and right side of every item is the same.
+
+As a result, the space at the beginning and end of the container becomes half of the space between the items.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+justify-content:space-around;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------------------------------------------------+
+
+  ■■      ■■      ■■      ■■
+
++------------------------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Each Flex Item receives equal space around itself.
+
+Since adjacent items share their surrounding space, the gap between items becomes larger than the gap at the edges.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The first and last items do not touch the container edges.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Equal space around every item.</li>
+
+<li>Edge spacing is smaller.</li>
+
+<li>Items do not touch container edges.</li>
+
+<li>Works on the Main Axis.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting equal spacing everywhere.</li>
+
+<li>Confusing it with space-evenly.</li>
+
+<li>Using it without understanding edge spacing.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is space-around?</li>
+
+<li>Why is edge spacing smaller?</li>
+
+<li>Difference between space-around and space-between?</li>
+
+<li>Do items touch the container edges?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a layout using space-around.</li>
+
+<li>Compare space-between and space-around.</li>
+
+<li>Observe the edge spacing.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+space-around gives every Flex Item equal space around it, resulting in smaller spacing at the container edges.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="spaceevenly">
+
+<h2>space-evenly</h2>
+
+<p>
+
+The <b>space-evenly</b> value distributes the available space equally everywhere.
+
+The space before the first item, between the items and after the last item is exactly the same.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+justify-content:space-evenly;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------------------------------------------------+
+
+   ■■    ■■    ■■    ■■
+
++------------------------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser divides the available space into equal parts and places the same amount of space before, between and after every Flex Item.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+space-evenly creates the most balanced spacing among all justify-content values.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Equal spacing everywhere.</li>
+
+<li>Equal edge spacing.</li>
+
+<li>Balanced layout.</li>
+
+<li>Works on the Main Axis.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing it with space-around.</li>
+
+<li>Expecting different edge spacing.</li>
+
+<li>Using older browsers without checking support.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is space-evenly?</li>
+
+<li>How is space-evenly different from space-around?</li>
+
+<li>Where is the spacing equal?</li>
+
+<li>Which justify-content value creates the most balanced layout?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a layout using space-evenly.</li>
+
+<li>Compare all justify-content values.</li>
+
+<li>Create a balanced navigation layout.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+space-evenly distributes equal space before, between and after all Flex Items, creating a perfectly balanced layout.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="wrap">
+
+<h2>flex-wrap</h2>
+
+<p>
+
+The <b>flex-wrap</b> property specifies whether Flex Items should stay in a single line or move to the next line when there is not enough space.
+
+By default, Flexbox tries to keep all items in one row.
+
+Using <b>flex-wrap</b>, you can make layouts responsive.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>nowrap</td>
+
+<td>All items remain in one line.</td>
+
+</tr>
+
+<tr>
+
+<td>wrap</td>
+
+<td>Items move to the next line.</td>
+
+</tr>
+
+<tr>
+
+<td>wrap-reverse</td>
+
+<td>Items wrap in reverse order.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The default value of flex-wrap is <b>nowrap</b>.
+
+</p>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-wrap property controls whether Flex Items stay in one line or wrap onto multiple lines.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="nowrap">
+
+<h2>nowrap</h2>
+
+<p>
+
+The <b>nowrap</b> value keeps all Flex Items on a single line, even if there is not enough space inside the container.
+
+If necessary, the items may shrink to fit.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:nowrap;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++-----------------------------+
+
+■■ ■■ ■■ ■■ ■■ ■■ ■■ ■■
+
++-----------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser keeps all items in one row instead of moving them to the next line.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+nowrap is the default behavior of Flexbox.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>Single-line layout.</li>
+
+<li>Items do not wrap.</li>
+
+<li>Items may shrink if required.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting items to move to the next line.</li>
+
+<li>Using nowrap for small mobile screens.</li>
+
+<li>Ignoring overflow issues.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default value of flex-wrap?</li>
+
+<li>What does nowrap do?</li>
+
+<li>Do items move to the next line?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a single-row layout.</li>
+
+<li>Observe how items behave when the container becomes smaller.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The nowrap value keeps all Flex Items in a single row.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="wrapvalue">
+
+<h2>wrap</h2>
+
+<p>
+
+The <b>wrap</b> value allows Flex Items to move onto the next line whenever there is not enough space in the container.
+
+This makes Flexbox responsive and prevents items from overflowing.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+■■ ■■ ■■ ■■
+
+■■ ■■ ■■ ■■
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When the first row becomes full, the remaining Flex Items automatically move to the next row.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+wrap is one of the most commonly used values in responsive web design.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates multiple rows.</li>
+
+<li>Improves responsive layouts.</li>
+
+<li>Prevents overflow.</li>
+
+<li>Works on the Main Axis.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting to use wrap for responsive layouts.</li>
+
+<li>Expecting nowrap behavior.</li>
+
+<li>Ignoring available container width.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is wrap?</li>
+
+<li>Why is wrap useful?</li>
+
+<li>When do items move to the next line?</li>
+
+<li>Is wrap responsive?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a responsive card layout using wrap.</li>
+
+<li>Resize the browser window and observe the layout.</li>
+
+<li>Create two rows of Flex Items.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The wrap value allows Flex Items to move onto new lines when there is not enough space.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="wrapreverse">
+
+<h2>wrap-reverse</h2>
+
+<p>
+
+The <b>wrap-reverse</b> value behaves like wrap, but the new rows are added in the opposite direction.
+
+Instead of appearing below the first row, the next rows appear above it.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap-reverse;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+■■ ■■ ■■ ■■
+
+■■ ■■ ■■ ■■
+
+(Second row appears above the first.)
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser wraps the items when necessary, but the wrapped lines are displayed in reverse order.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+wrap-reverse is used less frequently but can be useful for special UI designs.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates multiple rows.</li>
+
+<li>Rows appear in reverse order.</li>
+
+<li>Useful for advanced layouts.</li>
+
+<li>Responsive like wrap.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing wrap-reverse with row-reverse.</li>
+
+<li>Expecting items inside each row to reverse.</li>
+
+<li>Using it unnecessarily.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is wrap-reverse?</li>
+
+<li>How is it different from wrap?</li>
+
+<li>Does it reverse the items or the rows?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a layout using wrap-reverse.</li>
+
+<li>Compare wrap and wrap-reverse.</li>
+
+<li>Observe the row order.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The wrap-reverse value wraps Flex Items onto multiple lines and displays the rows in reverse order.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="alignitems">
+
+<h2>align-items</h2>
+
+<p>
+
+The <b>align-items</b> property is used to align Flex Items along the <b>Cross Axis</b>.
+
+When <b>flex-direction:row</b> is used, the Cross Axis is vertical.
+
+It controls how all Flex Items are positioned from top to bottom inside the Flex Container.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+align-items:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>stretch</td>
+
+<td>Items stretch to fill the container height.</td>
+
+</tr>
+
+<tr>
+
+<td>flex-start</td>
+
+<td>Items align at the top.</td>
+
+</tr>
+
+<tr>
+
+<td>flex-end</td>
+
+<td>Items align at the bottom.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Items align at the vertical center.</td>
+
+</tr>
+
+<tr>
+
+<td>baseline</td>
+
+<td>Items align according to their text baseline.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Unlike <b>justify-content</b>, the <b>align-items</b> property always works on the <b>Cross Axis</b>.
+
+</p>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The align-items property controls the vertical alignment of all Flex Items inside a Flex Container.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="stretch">
+
+<h2>stretch</h2>
+
+<p>
+
+The <b>stretch</b> value automatically stretches all Flex Items to fill the available height of the Flex Container.
+
+This is the default value of the <b>align-items</b> property.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+align-items:stretch;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++-------------------------------+
+
+| █ | █ | █ | █ |
+
+| █ | █ | █ | █ |
+
+| █ | █ | █ | █ |
+
++-------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+If the Flex Items do not have a fixed height, the browser stretches them to match the height of the Flex Container.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Stretch works only when the Flex Items do not have a fixed height.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>Items stretch vertically.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Requires auto height on items.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Giving fixed height to Flex Items.</li>
+
+<li>Expecting Stretch to work horizontally.</li>
+
+<li>Confusing Stretch with Flex Grow.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default value of align-items?</li>
+
+<li>When does Stretch work?</li>
+
+<li>Which axis does Stretch affect?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create four stretched Flex Items.</li>
+
+<li>Apply fixed height and observe the result.</li>
+
+<li>Compare Stretch and Center.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The stretch value expands all Flex Items to fill the available height of the Flex Container.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="alignstart">
+
+<h2>flex-start</h2>
+
+<p>
+
+The <b>flex-start</b> value aligns all Flex Items at the beginning of the Cross Axis.
+
+When the Flex Direction is <b>row</b>, the items appear at the top of the container.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+align-items:flex-start;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++-------------------------------+
+
+■■ ■■ ■■ ■■
+
+
+
+
+
++-------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser places all Flex Items at the top of the container and leaves the remaining vertical space below them.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The position changes according to the Cross Axis.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Aligns items at the top.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Leaves empty space below.</li>
+
+<li>Useful for top-aligned layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing it with justify-content:flex-start.</li>
+
+<li>Expecting horizontal movement.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-items:flex-start?</li>
+
+<li>Which axis does it affect?</li>
+
+<li>Where are the items placed?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create top-aligned Flex Items.</li>
+
+<li>Compare Stretch and flex-start.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-start value aligns all Flex Items at the beginning of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="alignend">
+
+<h2>flex-end</h2>
+
+<p>
+
+The <b>flex-end</b> value aligns all Flex Items at the end of the Cross Axis.
+
+When the Flex Direction is <b>row</b>, the items appear at the bottom of the container.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+align-items:flex-end;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++-------------------------------+
+
+
+
+
+■■ ■■ ■■ ■■
+
++-------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser places all Flex Items at the bottom while the empty space remains above them.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Useful for bottom-aligned cards and buttons.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Aligns items at the bottom.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Leaves empty space above.</li>
+
+<li>Useful for bottom alignment.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing it with justify-content:flex-end.</li>
+
+<li>Expecting horizontal alignment.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-items:flex-end?</li>
+
+<li>Where are the items placed?</li>
+
+<li>Which axis is affected?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create bottom-aligned Flex Items.</li>
+
+<li>Compare flex-start and flex-end.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-end value aligns all Flex Items at the end of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="aligncenter">
+
+<h2>center</h2>
+
+<p>
+
+The <b>center</b> value aligns all Flex Items at the center of the <b>Cross Axis</b>.
+
+When the Flex Direction is <b>row</b>, all items are vertically centered inside the Flex Container.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+align-items:center;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++-------------------------------+
+
+
+      ■■ ■■ ■■ ■■
+
+
++-------------------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser calculates the available vertical space and places every Flex Item exactly in the middle of the Flex Container.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The <b>align-items:center</b> property is commonly used with <b>justify-content:center</b> to perfectly center content both horizontally and vertically.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Centers all Flex Items vertically.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Frequently used in Hero Sections.</li>
+
+<li>Creates balanced layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing align-items:center with justify-content:center.</li>
+
+<li>Expecting horizontal alignment.</li>
+
+<li>Forgetting to create a Flex Container.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does align-items:center do?</li>
+
+<li>Which axis does center affect?</li>
+
+<li>How do you center content both horizontally and vertically?</li>
+
+<li>Where is align-items:center commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a vertically centered card.</li>
+
+<li>Center a button inside a container.</li>
+
+<li>Combine justify-content:center and align-items:center.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The center value aligns all Flex Items at the center of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="baseline">
+
+<h2>baseline</h2>
+
+<p>
+
+The <b>baseline</b> value aligns Flex Items according to the <b>text baseline</b> instead of their top, center or bottom.
+
+It is especially useful when Flex Items contain text with different font sizes.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+align-items:baseline;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+align-items:baseline;
+
+}
+
+h1{
+
+font-size:40px;
+
+}
+
+p{
+
+font-size:18px;
+
+}
+
+small{
+
+font-size:12px;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+BIG TEXT
+
+Normal Text
+
+Small Text
+
+(All text sits on the same baseline.)
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Instead of aligning the boxes themselves, the browser aligns the text baseline of each Flex Item.
+
+Even if the font sizes are different, the text appears aligned on the same imaginary line.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The baseline is an invisible line on which most letters sit while writing text.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Aligns text baselines.</li>
+
+<li>Useful for different font sizes.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Commonly used in forms and typography layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting baseline to behave like center.</li>
+
+<li>Using baseline when items contain no text.</li>
+
+<li>Confusing baseline with flex-end.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-items:baseline?</li>
+
+<li>When should baseline be used?</li>
+
+<li>Which axis does baseline affect?</li>
+
+<li>What is a text baseline?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three text elements with different font sizes.</li>
+
+<li>Align them using baseline.</li>
+
+<li>Compare baseline with center.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The baseline value aligns Flex Items according to the baseline of their text instead of their top or bottom edges.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="aligncontent">
+
+<h2>align-content</h2>
+
+<p>
+
+The <b>align-content</b> property controls the spacing between multiple rows of Flex Items along the <b>Cross Axis</b>.
+
+It works only when the Flex Container has multiple rows created using <b>flex-wrap:wrap;</b>.
+
+If all Flex Items are in a single row, this property has no effect.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-content:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>stretch</td>
+
+<td>Rows stretch to fill the container.</td>
+
+</tr>
+
+<tr>
+
+<td>flex-start</td>
+
+<td>Rows move to the top.</td>
+
+</tr>
+
+<tr>
+
+<td>flex-end</td>
+
+<td>Rows move to the bottom.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Rows appear at the center.</td>
+
+</tr>
+
+<tr>
+
+<td>space-between</td>
+
+<td>Equal space between rows.</td>
+
+</tr>
+
+<tr>
+
+<td>space-around</td>
+
+<td>Equal space around rows.</td>
+
+</tr>
+
+<tr>
+
+<td>space-evenly</td>
+
+<td>Equal spacing everywhere.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+align-content works only when there are multiple Flex rows. It does not work with a single row.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Requires flex-wrap:wrap.</li>
+
+<li>Requires multiple Flex rows.</li>
+
+<li>Does not work with a single row.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The align-content property controls the spacing between multiple Flex rows.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="acstretch">
+
+<h2>stretch</h2>
+
+<p>
+
+The <b>stretch</b> value stretches all Flex rows to fill the available height of the Flex Container.
+
+This is the default value of the <b>align-content</b> property.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-content:stretch;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser stretches each Flex row so that all available vertical space inside the container is used.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Stretch works only when the container has extra vertical space.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>Rows stretch automatically.</li>
+
+<li>Uses available height.</li>
+
+<li>Works on the Cross Axis.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using Stretch without multiple rows.</li>
+
+<li>Confusing Stretch with align-items:stretch.</li>
+
+<li>Expecting items instead of rows to stretch.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default value of align-content?</li>
+
+<li>What does Stretch do?</li>
+
+<li>Does Stretch work with a single row?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create multiple Flex rows.</li>
+
+<li>Apply align-content:stretch.</li>
+
+<li>Observe the row height.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The stretch value expands all Flex rows to fill the available Cross Axis space.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="acstart">
+
+<h2>flex-start</h2>
+
+<p>
+
+The <b>flex-start</b> value aligns all Flex rows at the beginning of the Cross Axis.
+
+The remaining space stays below the rows.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-content:flex-start;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+All Flex rows move to the top of the container while the empty space remains below them.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This value affects rows, not individual Flex Items.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Rows move to the top.</li>
+
+<li>Works on multiple rows.</li>
+
+<li>Extra space appears below.</li>
+
+<li>Works on the Cross Axis.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing align-content with align-items.</li>
+
+<li>Using flex-start without wrapping.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-content:flex-start?</li>
+
+<li>Does it align rows or items?</li>
+
+<li>Where does extra space appear?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create wrapped rows.</li>
+
+<li>Move all rows to the top.</li>
+
+<li>Compare Stretch and flex-start.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-start value aligns all Flex rows at the beginning of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="acend">
+
+<h2>flex-end</h2>
+
+<p>
+
+The <b>flex-end</b> value aligns all Flex rows at the end of the Cross Axis.
+
+The remaining free space appears above the rows.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-content:flex-end;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser moves all Flex rows to the bottom of the container while the free space remains above them.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Only the position of the rows changes. Individual Flex Items remain unchanged.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Rows move to the bottom.</li>
+
+<li>Extra space appears above.</li>
+
+<li>Requires multiple rows.</li>
+
+<li>Works on the Cross Axis.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing flex-end with align-items:flex-end.</li>
+
+<li>Using it without flex-wrap.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-content:flex-end?</li>
+
+<li>Where do the rows appear?</li>
+
+<li>Which axis does it affect?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create wrapped rows.</li>
+
+<li>Move all rows to the bottom.</li>
+
+<li>Compare flex-start and flex-end.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-end value aligns all Flex rows at the end of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="accenter">
+
+<h2>center</h2>
+
+<p>
+
+The <b>center</b> value places all Flex rows at the center of the <b>Cross Axis</b>.
+
+Equal free space remains above and below the rows.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-content:center;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser calculates the available vertical space and places all Flex rows exactly in the center of the Flex Container.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This property aligns rows, not individual Flex Items.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Centers all Flex rows.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Requires multiple rows.</li>
+
+<li>Equal space appears above and below.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing align-content:center with align-items:center.</li>
+
+<li>Using center without flex-wrap.</li>
+
+<li>Expecting a single row to move.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does align-content:center do?</li>
+
+<li>Does it align rows or items?</li>
+
+<li>Which axis does it affect?</li>
+
+<li>Does it work on a single row?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create wrapped Flex rows.</li>
+
+<li>Center all rows vertically.</li>
+
+<li>Compare center and flex-start.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The center value aligns all Flex rows at the center of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="acspacebetween">
+
+<h2>space-between</h2>
+
+<p>
+
+The <b>space-between</b> value distributes the available space equally between Flex rows.
+
+The first row touches the top of the container and the last row touches the bottom.
+
+No extra space appears above the first row or below the last row.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-content:space-between;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser places the first row at the top and the last row at the bottom.
+
+The remaining space is divided equally between all rows.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This value is useful when multiple Flex rows should fill the container height.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>No space above the first row.</li>
+
+<li>No space below the last row.</li>
+
+<li>Equal spacing between rows.</li>
+
+<li>Works only with multiple rows.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing rows with Flex Items.</li>
+
+<li>Using it with a single row.</li>
+
+<li>Expecting equal edge spacing.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-content:space-between?</li>
+
+<li>Where are the first and last rows placed?</li>
+
+<li>Where does the free space appear?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create wrapped rows.</li>
+
+<li>Apply space-between.</li>
+
+<li>Observe the spacing between rows.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The space-between value distributes the available space equally between Flex rows.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="acspacearound">
+
+<h2>space-around</h2>
+
+<p>
+
+The <b>space-around</b> value gives every Flex row equal space around it.
+
+The space above the first row and below the last row becomes half of the space between the rows.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-content:space-around;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Every row receives equal surrounding space, resulting in smaller spacing at the top and bottom edges of the container.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The edge spacing is always smaller than the spacing between rows.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Equal space around rows.</li>
+
+<li>Smaller spacing at the edges.</li>
+
+<li>Works on wrapped rows.</li>
+
+<li>Useful for balanced layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing it with space-evenly.</li>
+
+<li>Expecting equal edge spacing.</li>
+
+<li>Using it with one row.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-content:space-around?</li>
+
+<li>Why is edge spacing smaller?</li>
+
+<li>Difference between space-around and space-evenly?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create wrapped rows.</li>
+
+<li>Apply space-around.</li>
+
+<li>Compare with space-between.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The space-around value gives every Flex row equal space around it.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="acspaceevenly">
+
+<h2>space-evenly</h2>
+
+<p>
+
+The <b>space-evenly</b> value distributes the available space equally before, between and after every Flex row.
+
+All vertical spacing remains exactly the same.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-content:space-evenly;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser divides the available space into equal parts and places identical spacing above, between and below every Flex row.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This value creates the most balanced vertical spacing among all align-content values.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Equal spacing everywhere.</li>
+
+<li>Equal edge spacing.</li>
+
+<li>Requires multiple Flex rows.</li>
+
+<li>Creates balanced layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing it with space-around.</li>
+
+<li>Using it without wrapping.</li>
+
+<li>Expecting it to align individual items.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-content:space-evenly?</li>
+
+<li>How is it different from space-around?</li>
+
+<li>Where is the spacing equal?</li>
+
+<li>Does it work with a single row?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create wrapped Flex rows.</li>
+
+<li>Apply space-evenly.</li>
+
+<li>Compare all align-content values.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The space-evenly value distributes equal space before, between and after every Flex row.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="alignself">
+
+<h2>align-self</h2>
+
+<p>
+
+The <b>align-self</b> property is used to align a <b>single Flex Item</b> along the <b>Cross Axis</b>.
+
+Unlike <b>align-items</b>, which affects all Flex Items, <b>align-self</b> changes the alignment of only one selected Flex Item.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+align-self:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>auto</td>
+
+<td>Uses the parent's align-items value.</td>
+
+</tr>
+
+<tr>
+
+<td>flex-start</td>
+
+<td>Moves the item to the start.</td>
+
+</tr>
+
+<tr>
+
+<td>flex-end</td>
+
+<td>Moves the item to the end.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Moves the item to the center.</td>
+
+</tr>
+
+<tr>
+
+<td>stretch</td>
+
+<td>Stretches the selected item.</td>
+
+</tr>
+
+<tr>
+
+<td>baseline</td>
+
+<td>Aligns the item according to its text baseline.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+align-self affects only one Flex Item instead of all Flex Items.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works on individual Flex Items.</li>
+
+<li>Overrides align-items.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Useful for custom layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The align-self property changes the alignment of a single Flex Item inside a Flex Container.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="auto">
+
+<h2>auto</h2>
+
+<p>
+
+The <b>auto</b> value tells the Flex Item to follow the <b>align-items</b> value of its parent Flex Container.
+
+It is the default value of the <b>align-self</b> property.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+align-self:auto;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The selected Flex Item behaves exactly like the other Flex Items because it inherits the alignment from the parent.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+auto does not create a new alignment. It simply inherits the parent's alignment.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>Uses parent's align-items value.</li>
+
+<li>No custom alignment.</li>
+
+<li>Works on one Flex Item.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting auto to center the item.</li>
+
+<li>Confusing auto with stretch.</li>
+
+<li>Ignoring the parent's align-items value.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default value of align-self?</li>
+
+<li>What does auto do?</li>
+
+<li>Does auto override align-items?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Flex Item using align-self:auto.</li>
+
+<li>Change the parent's align-items value and observe the result.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The auto value follows the alignment defined by the parent Flex Container.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="selfstart">
+
+<h2>flex-start</h2>
+
+<p>
+
+The <b>flex-start</b> value moves only the selected Flex Item to the beginning of the Cross Axis.
+
+All remaining Flex Items continue using the parent's alignment.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+align-self:flex-start;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Only the selected Flex Item moves to the top of the Flex Container while the other items remain unchanged.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This property affects only one Flex Item.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Moves one item to the top.</li>
+
+<li>Overrides align-items.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Other items remain unchanged.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting all items to move.</li>
+
+<li>Confusing it with align-items:flex-start.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-self:flex-start?</li>
+
+<li>Does it affect all Flex Items?</li>
+
+<li>Which axis does it affect?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Move only one Flex Item to the top.</li>
+
+<li>Compare align-items and align-self.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-start value aligns only the selected Flex Item at the beginning of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="selfend">
+
+<h2>flex-end</h2>
+
+<p>
+
+The <b>flex-end</b> value moves only the selected Flex Item to the end of the Cross Axis.
+
+The remaining Flex Items continue following the parent's alignment.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+align-self:flex-end;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Only the selected Flex Item moves to the bottom while every other Flex Item stays in its original position.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This property is useful when one item needs different alignment from the others.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Moves one item to the bottom.</li>
+
+<li>Overrides align-items.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Other items remain unchanged.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting all items to move.</li>
+
+<li>Confusing it with justify-content:flex-end.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-self:flex-end?</li>
+
+<li>Which item moves?</li>
+
+<li>Does it override align-items?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Move only one Flex Item to the bottom.</li>
+
+<li>Create a card with one bottom-aligned item.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-end value aligns only the selected Flex Item at the end of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="selfcenter">
+
+<h2>center</h2>
+
+<p>
+
+The <b>center</b> value aligns only the selected Flex Item at the center of the <b>Cross Axis</b>.
+
+All other Flex Items continue following the alignment specified by the parent Flex Container.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+align-self:center;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Only the selected Flex Item moves to the vertical center of the Flex Container.
+
+The remaining Flex Items are not affected.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+align-self:center is commonly used to highlight or emphasize a single Flex Item.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Centers only one Flex Item.</li>
+
+<li>Overrides align-items.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Other Flex Items remain unchanged.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting every Flex Item to move.</li>
+
+<li>Confusing align-self:center with align-items:center.</li>
+
+<li>Applying it to the Flex Container.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-self:center?</li>
+
+<li>Does it affect all Flex Items?</li>
+
+<li>Which axis does it work on?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Center only one Flex Item.</li>
+
+<li>Compare align-items:center and align-self:center.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The center value aligns only the selected Flex Item at the center of the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="selfstretch">
+
+<h2>stretch</h2>
+
+<p>
+
+The <b>stretch</b> value stretches only the selected Flex Item to fill the available height of the Flex Container.
+
+It overrides the alignment inherited from the parent.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+align-self:stretch;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The selected Flex Item expands to occupy the available height while the remaining Flex Items keep their original alignment.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Stretch works only when the selected Flex Item does not have a fixed height.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Stretches one Flex Item.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Overrides align-items.</li>
+
+<li>Requires auto height.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Giving the item a fixed height.</li>
+
+<li>Confusing Stretch with Flex Grow.</li>
+
+<li>Applying it to the parent container.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-self:stretch?</li>
+
+<li>When does Stretch work?</li>
+
+<li>Does it affect all Flex Items?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Stretch one Flex Item.</li>
+
+<li>Compare Stretch and Center.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The stretch value expands only the selected Flex Item along the Cross Axis.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="selfbaseline">
+
+<h2>baseline</h2>
+
+<p>
+
+The <b>baseline</b> value aligns the selected Flex Item according to the baseline of its text.
+
+This is useful when Flex Items contain text with different font sizes.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+align-self:baseline;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Only the selected Flex Item aligns its text baseline with the other Flex Items.
+
+The remaining items continue following the parent's alignment.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Baseline is mainly useful for text alignment rather than image alignment.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Aligns text baselines.</li>
+
+<li>Affects only one Flex Item.</li>
+
+<li>Works on the Cross Axis.</li>
+
+<li>Useful for typography layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using baseline with images.</li>
+
+<li>Confusing baseline with center.</li>
+
+<li>Expecting all items to align.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is align-self:baseline?</li>
+
+<li>When is Baseline useful?</li>
+
+<li>Does it affect all Flex Items?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Align one text element using Baseline.</li>
+
+<li>Compare Center and Baseline.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The baseline value aligns only the selected Flex Item according to the baseline of its text.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="basis">
+
+<h2>flex-basis</h2>
+
+<p>
+
+The <b>flex-basis</b> property specifies the initial size of a Flex Item before the remaining space is distributed by Flexbox.
+
+It works like the default width of a Flex Item when the Flex Direction is <b>row</b>.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+flex-basis:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+flex-basis:200px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser first assigns the specified size to the Flex Item and then distributes the remaining space according to other Flexbox properties.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+flex-basis is preferred over width when working with Flexbox.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Defines the initial Flex Item size.</li>
+
+<li>Works before Flex Grow and Flex Shrink.</li>
+
+<li>Can use px, %, rem and other CSS units.</li>
+
+<li>Useful for responsive layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing flex-basis with width.</li>
+
+<li>Ignoring Flex Grow and Flex Shrink.</li>
+
+<li>Using conflicting width values.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is flex-basis?</li>
+
+<li>How is flex-basis different from width?</li>
+
+<li>When is flex-basis calculated?</li>
+
+<li>Can flex-basis use percentage values?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three Flex Items using different flex-basis values.</li>
+
+<li>Compare width and flex-basis.</li>
+
+<li>Create responsive cards using flex-basis.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-basis property defines the initial size of a Flex Item before the remaining space is distributed.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="grow">
+
+<h2>flex-grow</h2>
+
+<p>
+
+The <b>flex-grow</b> property specifies how much a Flex Item should grow when extra space is available inside the Flex Container.
+
+By default, every Flex Item has a <b>flex-grow</b> value of <b>0</b>, which means it will not grow.
+
+A larger value allows the item to occupy more available space compared to other Flex Items.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+flex-grow:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item1{
+
+flex-grow:1;
+
+}
+
+.item2{
+
+flex-grow:2;
+
+}
+
+.item3{
+
+flex-grow:1;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The available free space is divided according to the flex-grow values.
+
+In this example, Item 2 receives twice as much extra space as Item 1 and Item 3.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+A higher flex-grow value means the Flex Item receives a larger share of the available space.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value is 0.</li>
+
+<li>Distributes available space.</li>
+
+<li>Larger value means larger size.</li>
+
+<li>Works only when extra space exists.</li>
+
+<li>Useful for responsive layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting flex-grow to work without free space.</li>
+
+<li>Confusing flex-grow with width.</li>
+
+<li>Ignoring flex-basis.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is flex-grow?</li>
+
+<li>What is the default value of flex-grow?</li>
+
+<li>What happens when flex-grow is 2?</li>
+
+<li>Does flex-grow work without free space?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three Flex Items using different flex-grow values.</li>
+
+<li>Compare flex-grow:1 and flex-grow:3.</li>
+
+<li>Create a responsive card layout using flex-grow.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-grow property specifies how much a Flex Item should expand when extra space is available.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="shrink">
+
+<h2>flex-shrink</h2>
+
+<p>
+
+The <b>flex-shrink</b> property specifies how much a Flex Item should shrink when there is not enough space inside the Flex Container.
+
+By default, every Flex Item has a <b>flex-shrink</b> value of <b>1</b>, allowing it to shrink when necessary.
+
+Items with larger shrink values shrink more than items with smaller values.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+flex-shrink:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item1{
+
+flex-shrink:1;
+
+}
+
+.item2{
+
+flex-shrink:2;
+
+}
+
+.item3{
+
+flex-shrink:0;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When the container becomes smaller, Item 2 shrinks faster than Item 1, while Item 3 keeps its original size because its flex-shrink value is 0.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Setting <b>flex-shrink:0</b> prevents a Flex Item from shrinking.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value is 1.</li>
+
+<li>Works when space is limited.</li>
+
+<li>0 prevents shrinking.</li>
+
+<li>Higher value means more shrinking.</li>
+
+<li>Useful for responsive layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing flex-shrink with flex-grow.</li>
+
+<li>Setting every item to flex-shrink:0.</li>
+
+<li>Ignoring container width.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is flex-shrink?</li>
+
+<li>What is the default value of flex-shrink?</li>
+
+<li>What does flex-shrink:0 do?</li>
+
+<li>When does flex-shrink work?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three Flex Items using different shrink values.</li>
+
+<li>Prevent one Flex Item from shrinking.</li>
+
+<li>Compare flex-grow and flex-shrink.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex-shrink property specifies how much a Flex Item should shrink when the container has insufficient space.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="shorthand">
+
+<h2>flex (Shorthand Property)</h2>
+
+<p>
+
+The <b>flex</b> property is a shorthand property that combines <b>flex-grow</b>, <b>flex-shrink</b> and <b>flex-basis</b> into a single declaration.
+
+Instead of writing three separate properties, you can write everything in one line.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+flex:flex-grow flex-shrink flex-basis;
+
+}
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>flex:1;</td>
+
+<td>Item grows and shrinks equally.</td>
+
+</tr>
+
+<tr>
+
+<td>flex:auto;</td>
+
+<td>Equivalent to 1 1 auto.</td>
+
+</tr>
+
+<tr>
+
+<td>flex:none;</td>
+
+<td>Equivalent to 0 0 auto.</td>
+
+</tr>
+
+<tr>
+
+<td>flex:initial;</td>
+
+<td>Equivalent to 0 1 auto.</td>
+
+</tr>
+
+<tr>
+
+<td>flex:1 1 200px;</td>
+
+<td>Grow 1, Shrink 1, Basis 200px.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+flex:1 1 250px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The Flex Item starts with a width of 250px, grows when extra space is available and shrinks when space becomes limited.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The shorthand property makes Flexbox code cleaner and easier to maintain.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Combines three Flex properties.</li>
+
+<li>Reduces CSS code.</li>
+
+<li>Improves readability.</li>
+
+<li>Commonly used in professional projects.</li>
+
+<li>Supports multiple shorthand values.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using shorthand without understanding grow, shrink and basis.</li>
+
+<li>Confusing flex:1 with width:100%.</li>
+
+<li>Ignoring the order of shorthand values.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the flex shorthand property?</li>
+
+<li>Which three properties does it combine?</li>
+
+<li>What does flex:1 mean?</li>
+
+<li>Difference between flex:auto and flex:none?</li>
+
+<li>Why is the shorthand property preferred?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three Flex Items using flex:1.</li>
+
+<li>Create a responsive layout using flex:1 1 250px.</li>
+
+<li>Compare flex:auto and flex:none.</li>
+
+<li>Rewrite grow, shrink and basis using shorthand.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The flex shorthand property combines flex-grow, flex-shrink and flex-basis into a single, concise declaration for creating responsive Flexbox layouts.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="navbar">
+
+<h2>Mini Project 1 - Responsive Navigation Bar</h2>
+
+<p>
+
+In this project, you will create a modern responsive Navigation Bar using Flexbox.
+
+You will use <b>display:flex</b>, <b>justify-content</b>, <b>align-items</b> and <b>gap</b> to arrange the logo and menu items.
+
+</p>
+
+<h3>Project Requirements</h3>
+
+<ul>
+
+<li>Create a logo on the left.</li>
+
+<li>Create navigation links on the right.</li>
+
+<li>Center items vertically.</li>
+
+<li>Add spacing using gap.</li>
+
+<li>Make the layout responsive.</li>
+
+</ul>
+
+<div class="practice">
+
+<h3>📝 Challenge</h3>
+
+<ol>
+
+<li>Create a Navigation Bar.</li>
+
+<li>Use justify-content:space-between.</li>
+
+<li>Center items vertically.</li>
+
+<li>Add five menu links.</li>
+
+<li>Make the layout responsive.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+This project helps you understand how Flexbox is used to build modern Navigation Bars.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="hero">
+
+<h2>Mini Project 2 - Hero Section</h2>
+
+<p>
+
+Create a responsive Hero Section using Flexbox.
+
+The section should contain text on one side and an image on the other side.
+
+Use Flexbox to align and distribute the content properly.
+
+</p>
+
+<h3>Project Requirements</h3>
+
+<ul>
+
+<li>Heading</li>
+
+<li>Description</li>
+
+<li>Call To Action Button</li>
+
+<li>Hero Image</li>
+
+<li>Responsive Layout</li>
+
+</ul>
+
+<div class="practice">
+
+<h3>📝 Challenge</h3>
+
+<ol>
+
+<li>Create a Hero Section.</li>
+
+<li>Align text and image using Flexbox.</li>
+
+<li>Center all content.</li>
+
+<li>Add two CTA buttons.</li>
+
+<li>Make it mobile responsive.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Hero Section project demonstrates how Flexbox creates professional landing page layouts.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="footerproject">
+
+<h2>Mini Project 3 - Responsive Footer</h2>
+
+<p>
+
+Create a responsive Footer using Flexbox.
+
+Arrange multiple sections such as About, Quick Links, Services and Social Media using Flexbox.
+
+</p>
+
+<h3>Project Requirements</h3>
+
+<ul>
+
+<li>About Section</li>
+
+<li>Quick Links</li>
+
+<li>Services</li>
+
+<li>Social Icons</li>
+
+<li>Copyright</li>
+
+</ul>
+
+<div class="practice">
+
+<h3>📝 Challenge</h3>
+
+<ol>
+
+<li>Create a four-column footer.</li>
+
+<li>Use Flexbox for alignment.</li>
+
+<li>Add social media icons.</li>
+
+<li>Create a responsive layout.</li>
+
+<li>Center the copyright text.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+This project helps you understand how Flexbox is used to build responsive website footers.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>🎉 Level 5 Completed</h2>
+
+<p>
+
+Congratulations! You have successfully completed <b>CSS Level 5</b>.
+
+In this level, you learned the complete Flexbox Layout System, including Flex Container, Flex Items, display:flex, flex-direction, justify-content, flex-wrap, align-items, align-content, align-self, flex-basis, flex-grow, flex-shrink and the flex shorthand property.
+
+You also built practical projects such as a Responsive Navigation Bar, Hero Section and Footer using Flexbox.
+
+After completing this level, you can confidently build modern, responsive and professional website layouts using CSS Flexbox.
+
+</p>
+
+</section>
+
+<div class="navigation">
+
+<a href="level4.html" class="btn">
+
+<i class="ri-arrow-left-line"></i>
+
+Previous Level
+
+</a>
+
+<a href="level6.html" class="btn">
+
+Next Level
+
+<i class="ri-arrow-right-line"></i>
+
+</a>
+
+</div>
+
+<footer>
+
+<p>
+
+© 2026 On Time Tech Academy. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

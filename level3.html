@@ -1,0 +1,2165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSS Level 3 | CSS Learning Path</title>
+
+<link rel="stylesheet" href="style2.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+
+
+</head>
+
+<body>
+
+<div class="main">
+
+<aside class="sidebar">
+
+<div class="top">
+
+<div class="logo">
+
+<h2>CSS3</h2>
+
+<p>Level 3</p>
+
+</div>
+
+<ul>
+
+<li><a href="#boxmodel" class="active">Box Model</a></li>
+
+<li><a href="#height">Height Property</a></li>
+
+<li><a href="#width">Width Property</a></li>
+
+<li><a href="#border">Border Property</a></li>
+
+<li><a href="#padding">Padding Property</a></li>
+
+<li><a href="#margin">Margin Property</a></li>
+
+<li><a href="#traffic">Traffic Light Project</a></li>
+
+<li><a href="#boxsizing">Box Sizing Property</a></li>
+
+<li><a href="#inlineblock">Inline vs Block</a></li>
+
+<li><a href="#display">Display Property</a></li>
+
+<li><a href="#percentage">Percentage Units</a></li>
+
+<li><a href="#units">EM & REM</a></li>
+
+</ul>
+
+</div>
+
+<div class="back">
+
+<a href="#"><i class="ri-arrow-down-line"></i>Download Cheatsheet</a>
+
+
+<a href="cssnotes.html">
+
+<i class="ri-logout-box-line"></i>
+
+Back
+
+</a>
+
+</div>
+
+</aside>
+
+<div class="content">
+
+<header class="hero">
+
+<span class="badge">
+
+LEVEL 3
+
+</span>
+
+<h1>
+
+CSS Box Model & Display Properties
+
+</h1>
+
+<p>
+
+Learn Box Model, Height, Width, Border, Padding, Margin, Display Property, Units and build your first CSS mini project.
+
+</p>
+
+</header>
+
+<section class="card" id="boxmodel">
+
+<h2>Box Model in CSS</h2>
+
+<p>
+
+Every HTML element is treated as a rectangular box by the browser.
+
+This box is called the <b>CSS Box Model</b>.
+
+Understanding the Box Model is essential because every webpage layout is built using it.
+
+A Box Model consists of four main parts:
+
+<b>Content, Padding, Border and Margin.</b>
+
+</p>
+
+<h3>Structure of Box Model</h3>
+
+<pre>
+
++---------------------------+
+
+        Margin
+
+   +-------------------+
+
+        Border
+
+      +-----------+
+
+        Padding
+
+        +-------+
+
+        Content
+
+        +-------+
+
+      +-----------+
+
+   +-------------------+
+
++---------------------------+
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+width:300px;
+
+padding:20px;
+
+border:5px solid red;
+
+margin:30px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser first creates the content area.
+
+Padding is added around the content.
+
+Border surrounds the padding.
+
+Margin creates spacing outside the border.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Every HTML element follows the Box Model whether CSS is applied or not.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Every HTML element is a box.</li>
+
+<li>Content is the actual data.</li>
+
+<li>Padding creates inner spacing.</li>
+
+<li>Border surrounds the padding.</li>
+
+<li>Margin creates outer spacing.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Margin with Padding.</li>
+
+<li>Ignoring Border while calculating size.</li>
+
+<li>Not using box-sizing:border-box.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the CSS Box Model?</li>
+
+<li>How many parts does the Box Model contain?</li>
+
+<li>Difference between Margin and Padding?</li>
+
+<li>Why is the Box Model important?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a box with Margin, Border and Padding.</li>
+
+<li>Draw the Box Model.</li>
+
+<li>Create a card using the Box Model.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The CSS Box Model defines how every HTML element occupies space using Content, Padding, Border and Margin.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="height">
+
+<h2>Height Property</h2>
+
+<p>
+
+The <b>height</b> property is used to define the height of an HTML element.
+
+It controls the vertical size of an element.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+height:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+height:200px;
+
+background:red;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser creates a box having a height of 200 pixels.
+
+The content will be displayed inside this height.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Height can be defined using px, %, vh, em, rem and other CSS units.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls vertical size.</li>
+
+<li>Accepts multiple CSS units.</li>
+
+<li>Works with block-level elements.</li>
+
+<li>Can be responsive using vh or %.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using fixed height everywhere.</li>
+
+<li>Content overflowing because of small height.</li>
+
+<li>Ignoring responsive units.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Height Property?</li>
+
+<li>Which units can be used with height?</li>
+
+<li>Difference between px and vh?</li>
+
+<li>Can height be responsive?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 300px high div.</li>
+
+<li>Create a full-screen section using 100vh.</li>
+
+<li>Compare px and % height.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Height Property controls the vertical size of an HTML element.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="width">
+
+<h2>Width Property</h2>
+
+<p>
+
+The <b>width</b> property defines the horizontal size of an HTML element.
+
+It controls how wide an element appears on the webpage.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+width:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+width:300px;
+
+background:#222;
+
+color:#fff;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser creates an element that is 300 pixels wide.
+
+The content automatically adjusts inside the available width.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Professional websites often use percentage or max-width instead of fixed widths for responsive layouts.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls horizontal size.</li>
+
+<li>Supports px, %, vw, rem and other units.</li>
+
+<li>Important for responsive layouts.</li>
+
+<li>Can be combined with max-width.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using fixed widths on mobile layouts.</li>
+
+<li>Ignoring max-width.</li>
+
+<li>Creating horizontal scrolling.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Width Property?</li>
+
+<li>Difference between width and max-width?</li>
+
+<li>Which unit is better for responsive design?</li>
+
+<li>Can width accept percentage values?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 500px wide card.</li>
+
+<li>Create a responsive container using width:80%.</li>
+
+<li>Compare width and max-width.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Width Property controls the horizontal size of an HTML element and is commonly used to build responsive layouts.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="border">
+
+<h2>Border Property</h2>
+
+<p>
+
+The <b>border</b> property is used to create a border around an HTML element.
+
+A border makes an element more visible and helps separate it from other elements on the webpage.
+
+A border consists of three parts:
+
+<b>Border Width, Border Style and Border Color.</b>
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+border: width style color;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+border:3px solid red;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser creates a border that is 3 pixels thick, uses a solid line style and displays it in red.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Instead of writing border-width, border-style and border-color separately, all three can be written using the shorthand <b>border</b> property.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Border surrounds the padding.</li>
+
+<li>Border has Width, Style and Color.</li>
+
+<li>Supports shorthand syntax.</li>
+
+<li>Useful for cards, buttons and containers.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting to write border-style.</li>
+
+<li>Using invalid border values.</li>
+
+<li>Confusing border with outline.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Border Property?</li>
+
+<li>How many parts does a Border have?</li>
+
+<li>What is shorthand Border syntax?</li>
+
+<li>Difference between Border and Outline?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a red solid border.</li>
+
+<li>Create a dashed blue border.</li>
+
+<li>Create a green double border.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Border Property creates a line around an HTML element using width, style and color.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="padding">
+
+<h2>Padding Property</h2>
+
+<p>
+
+The <b>padding</b> property creates space between the content and the border of an element.
+
+Padding increases the inner spacing without affecting the outer distance between elements.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+padding:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card{
+
+padding:20px;
+
+}
+
+</pre>
+
+<h3>Individual Padding</h3>
+
+<pre>
+
+padding-top:20px;
+
+padding-right:15px;
+
+padding-bottom:20px;
+
+padding-left:15px;
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The content moves away from the border, creating comfortable inner spacing and improving readability.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Padding is inside the border, while Margin is outside the border.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates inner spacing.</li>
+
+<li>Works inside the border.</li>
+
+<li>Supports shorthand syntax.</li>
+
+<li>Improves readability.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Padding with Margin.</li>
+
+<li>Using excessive padding.</li>
+
+<li>Ignoring responsive spacing.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Padding?</li>
+
+<li>Where is Padding applied?</li>
+
+<li>Difference between Padding and Margin?</li>
+
+<li>Can Padding use shorthand syntax?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a card with 30px padding.</li>
+
+<li>Apply different padding on all four sides.</li>
+
+<li>Create a button using padding.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Padding creates space between the content and the border of an HTML element.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="margin">
+
+<h2>Margin Property</h2>
+
+<p>
+
+The <b>margin</b> property creates space outside the border of an HTML element.
+
+It separates one element from another and helps maintain proper layout spacing.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+margin:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+margin:30px;
+
+}
+
+</pre>
+
+<h3>Individual Margin</h3>
+
+<pre>
+
+margin-top:20px;
+
+margin-right:15px;
+
+margin-bottom:20px;
+
+margin-left:15px;
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Margin pushes surrounding elements away, creating outer spacing between elements.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Margin is outside the border, whereas Padding is inside the border.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates outer spacing.</li>
+
+<li>Separates HTML elements.</li>
+
+<li>Supports shorthand syntax.</li>
+
+<li>Can use <b>margin:auto</b> for horizontal centering.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Margin with Padding.</li>
+
+<li>Using too much margin.</li>
+
+<li>Not understanding margin collapsing.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Margin?</li>
+
+<li>Where is Margin applied?</li>
+
+<li>Difference between Margin and Padding?</li>
+
+<li>What is margin:auto used for?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a box with 40px margin.</li>
+
+<li>Center a container using margin:auto.</li>
+
+<li>Apply different margins on all four sides.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Margin creates space outside an element and helps separate elements to build clean and organized layouts.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="traffic">
+
+<h2>Mini Project - Traffic Light</h2>
+
+<p>
+
+Now that you have learned the CSS Box Model properties, it's time to build a simple mini project.
+
+In this project, you will create a <b>Traffic Light</b> using only HTML and CSS.
+
+This project will help you practice <b>Width, Height, Border, Padding, Margin and Border Radius</b> together.
+
+</p>
+
+<h3>HTML Code</h3>
+
+<pre>
+
+&lt;div class="traffic-light"&gt;
+
+    &lt;div class="light red"&gt;&lt;/div&gt;
+
+    &lt;div class="light yellow"&gt;&lt;/div&gt;
+
+    &lt;div class="light green"&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+</pre>
+
+<h3>CSS Code</h3>
+
+<pre>
+
+.traffic-light{
+
+width:120px;
+
+background:#222;
+
+padding:15px;
+
+border-radius:12px;
+
+margin:50px auto;
+
+}
+
+.light{
+
+width:80px;
+
+height:80px;
+
+border-radius:50%;
+
+margin:15px auto;
+
+}
+
+.red{
+
+background:red;
+
+}
+
+.yellow{
+
+background:yellow;
+
+}
+
+.green{
+
+background:green;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+      ●
+
+      ●
+
+      ●
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The outer box is created using the Box Model.
+
+Each light is a div having equal width and height.
+
+The <b>border-radius:50%</b> property converts the square into a perfect circle.
+
+Margin is used to create spacing between the lights.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This is one of the best beginner CSS projects because it combines multiple Box Model properties together.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Uses Width and Height.</li>
+
+<li>Uses Padding for inner spacing.</li>
+
+<li>Uses Margin for spacing between circles.</li>
+
+<li>Uses Border Radius to create circles.</li>
+
+<li>Uses Background Color for each signal.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using different Width and Height values.</li>
+
+<li>Forgetting border-radius:50%.</li>
+
+<li>Not centering the circles.</li>
+
+<li>Using too little padding.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>Which CSS properties are used to build a Traffic Light?</li>
+
+<li>Why is border-radius:50% used?</li>
+
+<li>How do you center the Traffic Light?</li>
+
+<li>Which Box Model properties are used in this project?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create the Traffic Light without looking at the code.</li>
+
+<li>Increase the size of each light.</li>
+
+<li>Add a border around the Traffic Light.</li>
+
+<li>Create a horizontal Traffic Light.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Traffic Light project combines Width, Height, Margin, Padding, Border Radius and Background Color to build a real-world CSS component.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="boxsizing">
+
+<h2>Box Sizing Property</h2>
+
+<p>
+
+The <b>box-sizing</b> property defines how the browser calculates the total width and height of an HTML element.
+
+By default, CSS uses the <b>content-box</b> model, where padding and border are added outside the specified width and height.
+
+Using <b>border-box</b> includes the content, padding and border within the specified width and height, making layouts easier to manage.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+box-sizing:value;
+
+}
+
+</pre>
+
+<h3>Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>content-box</td>
+
+<td>Default value. Width and height include only the content.</td>
+
+</tr>
+
+<tr>
+
+<td>border-box</td>
+
+<td>Width and height include content, padding and border.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+width:300px;
+
+padding:20px;
+
+border:5px solid red;
+
+box-sizing:border-box;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+With <b>border-box</b>, the total width remains 300px because the padding and border are included inside the specified width.
+
+Without it, the final width becomes larger than 300px.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Most professional websites apply <b>box-sizing:border-box;</b> to all elements using the Universal Selector.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls how width and height are calculated.</li>
+
+<li><b>content-box</b> is the default value.</li>
+
+<li><b>border-box</b> is preferred in modern web development.</li>
+
+<li>Makes responsive layouts easier to build.</li>
+
+<li>Prevents unexpected element sizes.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting to use <b>box-sizing:border-box</b>.</li>
+
+<li>Expecting width to include padding in <b>content-box</b>.</li>
+
+<li>Ignoring border while calculating element size.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the box-sizing property?</li>
+
+<li>What is the default value of box-sizing?</li>
+
+<li>What is the difference between content-box and border-box?</li>
+
+<li>Why do developers prefer border-box?</li>
+
+<li>How is box-sizing used in responsive design?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create two boxes using content-box and border-box.</li>
+
+<li>Compare their final width after adding padding and border.</li>
+
+<li>Apply <b>box-sizing:border-box</b> to all elements using the Universal Selector.</li>
+
+<li>Create a responsive card layout using border-box.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>box-sizing</b> property controls how the browser calculates the size of an element. While <b>content-box</b> is the default behavior, <b>border-box</b> is the preferred choice because it includes padding and border inside the specified width and height, making layouts easier to build and maintain.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="inlineblock">
+
+<h2>Inline vs Block Elements</h2>
+
+<p>
+
+HTML elements are divided into two main categories:
+
+<b>Block Elements</b> and <b>Inline Elements</b>.
+
+Understanding this difference is important because it affects how elements are displayed on a webpage.
+
+</p>
+
+<h3>Block Elements</h3>
+
+<ul>
+
+<li>Always start on a new line.</li>
+
+<li>Take the full available width.</li>
+
+<li>Width and Height can be changed.</li>
+
+<li>Margin and Padding work on all sides.</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<pre>
+
+&lt;div&gt;
+
+&lt;section&gt;
+
+&lt;article&gt;
+
+&lt;h1&gt;
+
+&lt;p&gt;
+
+</pre>
+
+<h3>Inline Elements</h3>
+
+<ul>
+
+<li>Do not start on a new line.</li>
+
+<li>Take only the required width.</li>
+
+<li>Width and Height generally do not work.</li>
+
+<li>Used inside text.</li>
+
+</ul>
+
+<h3>Examples</h3>
+
+<pre>
+
+&lt;span&gt;
+
+&lt;a&gt;
+
+&lt;strong&gt;
+
+&lt;em&gt;
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+A block element occupies the entire row, while an inline element occupies only the space required by its content.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Display Property can convert Block Elements into Inline Elements and vice versa.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Block Elements start on a new line.</li>
+
+<li>Inline Elements stay in the same line.</li>
+
+<li>Block Elements take full width.</li>
+
+<li>Inline Elements take content width only.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Applying width to inline elements.</li>
+
+<li>Confusing Block and Inline behavior.</li>
+
+<li>Ignoring the Display Property.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Block Element?</li>
+
+<li>What is an Inline Element?</li>
+
+<li>Can width be applied to an Inline Element?</li>
+
+<li>Give three examples of Block Elements.</li>
+
+<li>Give three examples of Inline Elements.</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three Block Elements.</li>
+
+<li>Create three Inline Elements.</li>
+
+<li>Observe the difference in browser output.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Block Elements occupy the full width of a line, while Inline Elements occupy only the space required by their content.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="display">
+
+<h2>Display Property</h2>
+
+<p>
+
+The <b>display</b> property is used to control how an HTML element is displayed on a webpage.
+
+It can change an element from Block to Inline, Inline to Block or even hide the element completely.
+
+The Display Property is one of the most important properties in CSS.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+display:value;
+
+}
+
+</pre>
+
+<h3>Common Display Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>block</td>
+
+<td>Element starts on a new line and takes full width.</td>
+
+</tr>
+
+<tr>
+
+<td>inline</td>
+
+<td>Element stays in the same line and takes only required width.</td>
+
+</tr>
+
+<tr>
+
+<td>inline-block</td>
+
+<td>Behaves like inline but accepts width and height.</td>
+
+</tr>
+
+<tr>
+
+<td>none</td>
+
+<td>Hides the element completely.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+span{
+
+display:block;
+
+}
+
+div{
+
+display:inline;
+
+}
+
+img{
+
+display:inline-block;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser changes the default behavior of elements according to the display value you specify.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Modern CSS layouts like Flexbox and Grid are also based on the Display Property.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls element layout.</li>
+
+<li>Can change Inline to Block.</li>
+
+<li>Can change Block to Inline.</li>
+
+<li>display:none completely removes the element from the page layout.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing display:none with visibility:hidden.</li>
+
+<li>Using inline when width is required.</li>
+
+<li>Ignoring inline-block.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Display Property?</li>
+
+<li>Difference between Block and Inline?</li>
+
+<li>What is inline-block?</li>
+
+<li>Difference between display:none and visibility:hidden?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Convert a span into a Block Element.</li>
+
+<li>Convert a div into an Inline Element.</li>
+
+<li>Create an example using inline-block.</li>
+
+<li>Hide an element using display:none.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Display Property controls how HTML elements are displayed and is the foundation of modern CSS layouts.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="percentage">
+
+<h2>Percentage (%) Unit</h2>
+
+<p>
+
+The <b>Percentage (%)</b> unit is a relative unit.
+
+It calculates its value based on the size of its parent element.
+
+Percentage values are widely used to build responsive websites.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+width:80%;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+width:1000px;
+
+}
+
+.box{
+
+width:50%;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+If the parent container is 1000px wide, then the child element with a width of 50% becomes 500px wide.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Percentage values change automatically when the parent size changes.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Relative Unit.</li>
+
+<li>Depends on parent size.</li>
+
+<li>Useful for Responsive Design.</li>
+
+<li>Commonly used for Width.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using percentage without understanding the parent size.</li>
+
+<li>Confusing percentage with viewport units.</li>
+
+<li>Using percentage where fixed values are required.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Percentage Unit?</li>
+
+<li>Percentage is based on which element?</li>
+
+<li>Why is Percentage useful?</li>
+
+<li>Is Percentage a Relative Unit?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a container with width:80%.</li>
+
+<li>Create two equal columns using 50% width.</li>
+
+<li>Compare 300px and 50%.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Percentage Unit is a relative unit that calculates its value according to the parent element.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="units">
+
+<h2>EM & REM Units</h2>
+
+<p>
+
+<b>EM</b> and <b>REM</b> are relative CSS units.
+
+They are commonly used to create responsive typography and scalable layouts.
+
+</p>
+
+<h3>Difference Between EM & REM</h3>
+
+<table>
+
+<tr>
+
+<th>EM</th>
+
+<th>REM</th>
+
+</tr>
+
+<tr>
+
+<td>Depends on Parent Element.</td>
+
+<td>Depends on Root (html) Element.</td>
+
+</tr>
+
+<tr>
+
+<td>Can change at every nesting level.</td>
+
+<td>Remains consistent throughout the webpage.</td>
+
+</tr>
+
+<tr>
+
+<td>Less predictable.</td>
+
+<td>More predictable.</td>
+
+</tr>
+
+</table>
+
+<h3>EM Example</h3>
+
+<pre>
+
+.parent{
+
+font-size:20px;
+
+}
+
+.child{
+
+font-size:2em;
+
+}
+
+</pre>
+
+<h3>REM Example</h3>
+
+<pre>
+
+html{
+
+font-size:16px;
+
+}
+
+h1{
+
+font-size:2rem;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+EM is calculated according to the parent element's font size, while REM is always calculated according to the root (html) element.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Professional developers usually prefer REM for font sizes because it keeps typography consistent.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Both are Relative Units.</li>
+
+<li>EM depends on the parent element.</li>
+
+<li>REM depends on the root element.</li>
+
+<li>REM is preferred for responsive typography.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing EM with REM.</li>
+
+<li>Ignoring nested EM calculations.</li>
+
+<li>Using too many different font sizes.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is EM?</li>
+
+<li>What is REM?</li>
+
+<li>Difference between EM and REM?</li>
+
+<li>Which unit is preferred for typography?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a heading using REM.</li>
+
+<li>Create a paragraph using EM.</li>
+
+<li>Compare EM and REM outputs.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+EM depends on the parent element, whereas REM depends on the root element, making REM the preferred choice for consistent responsive typography.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>🎉 Level 3 Completed</h2>
+
+<p>
+
+Congratulations! You have successfully completed <b>CSS Level 3</b>.
+
+In this level, you learned the <b>CSS Box Model</b>, Height, Width, Border, Padding, Margin, Box Sizing, Inline vs Block Elements, Display Property, Percentage Units, EM, REM and created your first CSS Mini Project.
+
+These concepts are the foundation of responsive layouts and professional web design.
+
+You are now ready to move to <b>CSS Level 4</b>, where you will learn animations, transitions, transforms, shadows, filters, backgrounds and positioning.
+
+</p>
+
+</section>
+
+<div class="navigation">
+
+<a href="level2.html" class="btn">
+
+<i class="ri-arrow-left-line"></i>
+
+Previous Level
+
+</a>
+
+<a href="level4.html" class="btn">
+
+Next Level
+
+<i class="ri-arrow-right-line"></i>
+
+</a>
+
+</div>
+
+<footer>
+
+<p>
+
+© 2026 On Time Tech Academy. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,6197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advance CSS | CSS Learning Path</title>
+
+<link rel="stylesheet" href="style2.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+
+
+</head>
+<body>
+
+<div class="main">
+
+    <aside class="sidebar">
+
+    <div class="top">
+
+        <div class="logo">
+
+            <h2>CSS3</h2>
+
+            <p>Advance CSS</p>
+
+        </div>
+
+        <ul>
+
+            <li><a href="#advancedcss" class="active">Introduction to Advanced CSS</a></li>
+
+            <li><a href="#cssvariables">CSS Variables</a></li>
+
+            <li><a href="#rootselector">:root Selector</a></li>
+
+            <li><a href="#varfunction">var() Function</a></li>
+
+            <li><a href="#globalvariables">Global Variables</a></li>
+
+            <li><a href="#localvariables">Local Variables</a></li>
+
+            <li><a href="#fallbackvalue">Fallback Value</a></li>
+
+            <li><a href="#before">::before</a></li>
+
+            <li><a href="#contentproperty">content Property</a></li>
+
+            <li><a href="#after">::after</a></li>
+
+            <li><a href="#calcfunction">calc()</a></li>
+
+            <li><a href="#minfunction">min()</a></li>
+
+            <li><a href="#maxfunction">max()</a></li>
+
+            <li><a href="#clampfunction">clamp()</a></li>
+
+            <li><a href="#aspectratio">aspect-ratio</a></li>
+
+            <li><a href="#backdropfilter">backdrop-filter</a></li>
+
+            <li><a href="#accentcolor">accent-color</a></li>
+
+            <li><a href="#pointerevents">pointer-events</a></li>
+
+            <li><a href="#userselect">user-select</a></li>
+
+            <li><a href="#scrollbehavior">scroll-behavior</a></li>
+
+            <li><a href="#scrollsnaptype">scroll-snap-type</a></li>
+
+            <li><a href="#scrollsnapalign">scroll-snap-align</a></li>
+
+            <li><a href="#scrollsnapstop">scroll-snap-stop</a></li>
+
+            <li><a href="#customscrollbar">CSS Custom Scrollbar</a></li>
+
+            <li><a href="#webkitscrollbar">::-webkit-scrollbar</a></li>
+
+            <li><a href="#webkitscrollbartrack">::-webkit-scrollbar-track</a></li>
+
+            <li><a href="#webkitscrollbarthumb">::-webkit-scrollbar-thumb</a></li>
+
+            <li><a href="#webkitscrollbarcorner">::-webkit-scrollbar-corner</a></li>
+
+            <li><a href="#mixblendmode">mix-blend-mode</a></li>
+
+            <li><a href="#clippath">clip-path</a></li>
+
+            <li><a href="#cssnesting">CSS Nesting</a></li>
+
+            <li><a href="#parentselector">& Parent Selector</a></li>
+
+            <li><a href="#browsersupport">Browser Support</a></li>
+
+            <li><a href="#level7projects">Mini Projects</a></li>
+
+
+        </ul>
+
+    </div>
+
+    <div class="back">
+        <a href="#"><i class="ri-arrow-down-line"></i>Download Cheatsheet</a>
+
+
+        <a href="cssnotes.html">
+
+            <i class="ri-logout-box-line"></i>
+
+            Back
+
+        </a>
+
+    </div>
+
+</aside>
+
+<div class="content">
+
+    <header class="hero">
+
+    <span class="badge">
+
+        Advance CSS
+
+    </span>
+
+    <h1>
+
+        Advanced CSS
+
+    </h1>
+
+    <p>
+
+        Master Advanced CSS by learning CSS Variables, Modern Functions, Pseudo Elements, Glassmorphism, Scroll Effects, Custom Scrollbars, CSS Nesting and other powerful techniques used to build modern, responsive and professional websites.
+
+    </p>
+
+</header>
+    
+<section class="card" id="advancedcss">
+
+<h2>Advanced CSS</h2>
+
+<p>
+
+<b>Advanced CSS</b> is the next stage after learning basic and intermediate CSS.
+
+It introduces modern CSS features that help developers write cleaner, reusable, responsive and professional code.
+
+Most modern websites use Advanced CSS to improve performance, maintainability and user experience.
+
+</p>
+
+<h3>Topics Covered in Advance CSS</h3>
+
+<table>
+
+<tr>
+
+<th>Topic</th>
+
+<th>Purpose</th>
+
+</tr>
+
+<tr>
+
+<td>CSS Variables</td>
+
+<td>Create reusable values.</td>
+
+</tr>
+
+<tr>
+
+<td>Pseudo Elements</td>
+
+<td>Create extra elements using CSS.</td>
+
+</tr>
+
+<tr>
+
+<td>CSS Math Functions</td>
+
+<td>Responsive calculations.</td>
+
+</tr>
+
+<tr>
+
+<td>Modern CSS Properties</td>
+
+<td>Advanced layouts and effects.</td>
+
+</tr>
+
+<tr>
+
+<td>Scroll Features</td>
+
+<td>Create better scrolling experience.</td>
+
+</tr>
+
+<tr>
+
+<td>Modern CSS Effects</td>
+
+<td>Professional UI effects.</td>
+
+</tr>
+
+<tr>
+
+<td>CSS Nesting</td>
+
+<td>Cleaner CSS structure.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Advanced CSS builds upon everything you learned in previous levels.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Uses modern CSS features.</li>
+
+<li>Reduces repeated code.</li>
+
+<li>Improves responsiveness.</li>
+
+<li>Makes CSS easier to maintain.</li>
+
+<li>Widely used in professional projects.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Skipping CSS fundamentals.</li>
+
+<li>Using advanced features without understanding basics.</li>
+
+<li>Ignoring browser compatibility.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Advanced CSS?</li>
+
+<li>Why is Advanced CSS important?</li>
+
+<li>Name some Advanced CSS features.</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>List five Advanced CSS features.</li>
+
+<li>Explain why Advanced CSS is useful.</li>
+
+<li>Compare Basic CSS and Advanced CSS.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Advanced CSS introduces modern techniques that help developers build responsive, reusable and professional websites.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="cssvariables">
+
+<h2>CSS Variables</h2>
+
+<p>
+
+<b>CSS Variables</b> are custom values created by developers that can be reused throughout a stylesheet.
+
+Instead of writing the same value multiple times, you can store it in a variable and use it wherever needed.
+
+This makes CSS cleaner, easier to update and more maintainable.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+--variable-name:value;
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+--primary-color:#2563eb;
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Create Variable
+
+↓
+
+Store Value
+
+↓
+
+Use Variable Anywhere
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+CSS Variables always begin with two hyphens (--).
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Reusable values.</li>
+
+<li>Reduce duplicate code.</li>
+
+<li>Easy to update.</li>
+
+<li>Improve code readability.</li>
+
+<li>Supported in all modern browsers.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting the two hyphens (--).</li>
+
+<li>Using variables before creating them.</li>
+
+<li>Misspelling variable names.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What are CSS Variables?</li>
+
+<li>Why are CSS Variables used?</li>
+
+<li>How do you declare a CSS Variable?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a primary color variable.</li>
+
+<li>Create a font-size variable.</li>
+
+<li>Create a spacing variable.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+CSS Variables allow developers to store reusable values and write cleaner CSS.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rootselector">
+
+<h2>:root Selector</h2>
+
+<p>
+
+The <b>:root</b> selector represents the highest-level element of the document.
+
+In an HTML document, the <b>:root</b> selector refers to the <b>&lt;html&gt;</b> element.
+
+It is commonly used to store <b>global CSS Variables</b> that can be accessed anywhere in the stylesheet.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+:root{
+
+--variable-name:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+:root{
+
+--primary-color:#2563eb;
+
+--font-size:18px;
+
+--border-radius:10px;
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+:root
+
+↓
+
+Create Variables
+
+↓
+
+Available Everywhere
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Variables declared inside <b>:root</b> become global variables.
+
+These variables can be used anywhere in the CSS file using the <b>var()</b> function.
+
+If the variable value changes inside <b>:root</b>, every place where it is used updates automatically.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Although <b>:root</b> points to the HTML element, it has a higher specificity than the <b>html</b> selector.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Represents the HTML element.</li>
+
+<li>Creates global variables.</li>
+
+<li>Variables are accessible throughout the stylesheet.</li>
+
+<li>Improves maintainability.</li>
+
+<li>Commonly used in modern websites.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using root instead of :root.</li>
+
+<li>Forgetting the colon (:).</li>
+
+<li>Creating duplicate variable names.</li>
+
+<li>Using variables without var().</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the :root selector?</li>
+
+<li>Which HTML element does :root represent?</li>
+
+<li>Why are CSS Variables usually declared inside :root?</li>
+
+<li>What is the advantage of using :root over html?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three variables inside :root.</li>
+
+<li>Create a global font-size variable.</li>
+
+<li>Create variables for colors and spacing.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>:root</b> selector is used to define global CSS Variables that can be accessed anywhere in the stylesheet.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="varfunction">
+
+<h2>var() Function</h2>
+
+<p>
+
+The <b>var()</b> function is used to access the value of a CSS Variable.
+
+Instead of writing the actual value repeatedly, you can reference the variable using <b>var()</b>.
+
+This makes the CSS cleaner, reusable and easier to update.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+property:var(--variable-name);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+:root{
+
+--primary-color:#2563eb;
+
+}
+
+button{
+
+background:var(--primary-color);
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Variable Created
+
+↓
+
+var()
+
+↓
+
+Actual Value Applied
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser looks for the variable name inside <b>var()</b>.
+
+If the variable exists, its value is inserted into the property.
+
+For example, <b>var(--primary-color)</b> becomes <b>#2563eb</b>.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The variable name inside <b>var()</b> must exactly match the declared variable name.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Reads CSS Variables.</li>
+
+<li>Reduces duplicate values.</li>
+
+<li>Improves code readability.</li>
+
+<li>Works with all CSS properties.</li>
+
+<li>Easy to maintain.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting var().</li>
+
+<li>Typing the wrong variable name.</li>
+
+<li>Leaving out the two hyphens (--).</li>
+
+<li>Using undeclared variables.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is var()?</li>
+
+<li>Why is var() used?</li>
+
+<li>Can var() be used with any CSS property?</li>
+
+<li>What happens if the variable does not exist?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a primary color variable and use it with var().</li>
+
+<li>Create a font-size variable.</li>
+
+<li>Create a border-radius variable.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>var()</b> function retrieves the value of a CSS Variable and applies it to a CSS property.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="globalvariables">
+
+<h2>Global Variables</h2>
+
+<p>
+
+<b>Global Variables</b> are CSS Variables that can be used anywhere in the stylesheet.
+
+They are usually declared inside the <b>:root</b> selector so that every element on the page can access them.
+
+Global Variables help maintain consistency and make large projects easier to manage.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+:root{
+
+--primary-color:#2563eb;
+
+--secondary-color:#f97316;
+
+--font-size:18px;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+:root{
+
+--primary-color:#2563eb;
+
+}
+
+h1{
+
+color:var(--primary-color);
+
+}
+
+button{
+
+background:var(--primary-color);
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+:root
+
+↓
+
+Global Variable Created
+
+↓
+
+Accessible Everywhere
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Once a variable is declared inside <b>:root</b>, every selector in the stylesheet can use it through the <b>var()</b> function.
+
+Changing the variable value automatically updates every element using that variable.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Global Variables are commonly used for colors, spacing, fonts and border radius.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Available throughout the stylesheet.</li>
+
+<li>Declared inside :root.</li>
+
+<li>Reduce duplicate code.</li>
+
+<li>Easy to maintain.</li>
+
+<li>Perfect for design systems.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Creating Global Variables outside :root.</li>
+
+<li>Using different variable names for the same value.</li>
+
+<li>Misspelling variable names.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What are Global Variables?</li>
+
+<li>Where are Global Variables usually declared?</li>
+
+<li>Why should colors be stored as Global Variables?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three Global Variables.</li>
+
+<li>Use one variable in multiple elements.</li>
+
+<li>Create a complete website color palette.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Global Variables are reusable CSS Variables declared inside <b>:root</b> and are accessible throughout the stylesheet.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="localvariables">
+
+<h2>Local Variables</h2>
+
+<p>
+
+<b>Local Variables</b> are CSS Variables that are declared inside a specific selector.
+
+Unlike Global Variables, they are only available within that selector and its child elements.
+
+They are useful when a value is needed only in a particular section of the webpage.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.card{
+
+--card-color:#22c55e;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card{
+
+--card-color:#22c55e;
+
+background:var(--card-color);
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Selector
+
+↓
+
+Local Variable Created
+
+↓
+
+Available Only Inside That Selector
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The variable exists only inside the selector where it is declared.
+
+Other selectors cannot access it unless they are child elements that inherit the variable.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Use Local Variables when a value is needed only for one component.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Limited scope.</li>
+
+<li>Accessible only inside the selector.</li>
+
+<li>Useful for component styling.</li>
+
+<li>Can override Global Variables.</li>
+
+<li>Improves code organization.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Trying to use Local Variables globally.</li>
+
+<li>Confusing Local and Global Variables.</li>
+
+<li>Using the wrong selector scope.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Local Variable?</li>
+
+<li>Where can a Local Variable be accessed?</li>
+
+<li>Can a Local Variable override a Global Variable?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Local Variable inside a card.</li>
+
+<li>Create different button colors using Local Variables.</li>
+
+<li>Compare Local and Global Variables.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Local Variables are CSS Variables that are available only within the selector where they are declared.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="fallbackvalue">
+
+<h2>Fallback Value</h2>
+
+<p>
+
+A <b>Fallback Value</b> is an alternative value that the browser uses when a CSS Variable is missing or not defined.
+
+The fallback value is written as the second argument inside the <b>var()</b> function.
+
+This prevents styling issues if the variable cannot be found.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+property:var(--variable-name,fallback-value);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+h1{
+
+color:var(--primary-color,blue);
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Variable Found?
+
+↓
+
+Yes → Use Variable
+
+↓
+
+No → Use Fallback Value
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser first searches for <b>--primary-color</b>.
+
+If the variable exists, its value is applied.
+
+If the variable does not exist, the browser automatically uses the fallback value <b>blue</b>.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Fallback values improve reliability by preventing missing variable errors.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Used inside var().</li>
+
+<li>Acts as a backup value.</li>
+
+<li>Improves browser compatibility.</li>
+
+<li>Prevents broken styles.</li>
+
+<li>Works with any CSS value.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting the comma before the fallback value.</li>
+
+<li>Using invalid fallback values.</li>
+
+<li>Expecting fallback to replace existing variables.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Fallback Value?</li>
+
+<li>Why is a fallback value used?</li>
+
+<li>Write the syntax of var() with a fallback value.</li>
+
+<li>When is the fallback value applied?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a variable with a fallback color.</li>
+
+<li>Create a fallback font size.</li>
+
+<li>Remove a variable and observe the fallback behavior.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+A Fallback Value is a backup value used by the browser when a CSS Variable is not available.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="before">
+
+<h2>::before</h2>
+
+<p>
+
+The <b>::before</b> pseudo-element is used to insert content before the actual content of an HTML element.
+
+The inserted content is created using CSS only, without modifying the HTML.
+
+It is commonly used for icons, labels, decorative shapes, quotation marks and design effects.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector::before{
+
+content:"";
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+h2::before{
+
+content:"★ ";
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+::before
+
+↓
+
+Creates New Element
+
+↓
+
+Appears Before Content
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser creates an invisible pseudo-element before the actual content of the selected element.
+
+The value written inside the <b>content</b> property becomes visible before the original content.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The <b>::before</b> pseudo-element will not appear unless the <b>content</b> property is provided.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates content before an element.</li>
+
+<li>Requires the content property.</li>
+
+<li>No HTML changes required.</li>
+
+<li>Useful for decorative elements.</li>
+
+<li>Supports text, icons and shapes.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting the content property.</li>
+
+<li>Using :before instead of ::before in modern CSS.</li>
+
+<li>Expecting it to modify HTML.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is ::before?</li>
+
+<li>Why is the content property required?</li>
+
+<li>Can ::before change the HTML document?</li>
+
+<li>Where is ::before commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Add a star before every heading.</li>
+
+<li>Add an icon before menu items.</li>
+
+<li>Create a ribbon using ::before.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>::before</b> pseudo-element inserts content before an element using CSS.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="contentproperty">
+
+<h2>content Property</h2>
+
+<p>
+
+The <b>content</b> property specifies what should be displayed inside the <b>::before</b> and <b>::after</b> pseudo-elements.
+
+Without this property, pseudo-elements are not displayed.
+
+The content can be text, Unicode characters, images, counters or an empty string.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+content:value;
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+p::before{
+
+content:"✔ ";
+
+}
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>"Hello"</td>
+
+<td>Displays text.</td>
+
+</tr>
+
+<tr>
+
+<td>""</td>
+
+<td>Creates an empty pseudo-element.</td>
+
+</tr>
+
+<tr>
+
+<td>url(image.png)</td>
+
+<td>Displays an image.</td>
+
+</tr>
+
+<tr>
+
+<td>counter(item)</td>
+
+<td>Displays a counter value.</td>
+
+</tr>
+
+<tr>
+
+<td>attr(title)</td>
+
+<td>Displays an attribute value.</td>
+
+</tr>
+
+</table>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser inserts the specified value into the pseudo-element.
+
+This allows developers to add extra content without editing the HTML.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The content property only works with pseudo-elements like <b>::before</b> and <b>::after</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Required for pseudo-elements.</li>
+
+<li>Can display text.</li>
+
+<li>Can display images.</li>
+
+<li>Supports counters and attributes.</li>
+
+<li>Supports empty values.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using content on normal elements.</li>
+
+<li>Forgetting quotation marks for text.</li>
+
+<li>Expecting content to change HTML.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the content property?</li>
+
+<li>Where can content be used?</li>
+
+<li>Can content display images?</li>
+
+<li>Why is content important?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Add a check mark before every paragraph.</li>
+
+<li>Display an image using content.</li>
+
+<li>Create an empty decorative box.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>content</b> property defines what is displayed inside pseudo-elements.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="after">
+
+<h2>::after</h2>
+
+<p>
+
+The <b>::after</b> pseudo-element is used to insert content after the actual content of an HTML element.
+
+Like <b>::before</b>, it creates content using CSS without changing the HTML.
+
+It is widely used for badges, labels, decorative lines, buttons and visual effects.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector::after{
+
+content:"";
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+button::after{
+
+content:" →";
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Element Content
+
+↓
+
+::after
+
+↓
+
+New Content Appears
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser creates a pseudo-element after the original content of the selected element.
+
+The value of the <b>content</b> property is displayed after the element's existing content.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Like <b>::before</b>, the <b>::after</b> pseudo-element also requires the <b>content</b> property.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates content after an element.</li>
+
+<li>Requires the content property.</li>
+
+<li>Does not modify HTML.</li>
+
+<li>Useful for UI decorations.</li>
+
+<li>Supports text, icons and images.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting the content property.</li>
+
+<li>Confusing ::after with ::before.</li>
+
+<li>Using pseudo-elements to replace HTML content.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is ::after?</li>
+
+<li>How is ::after different from ::before?</li>
+
+<li>Can ::after work without the content property?</li>
+
+<li>Where is ::after commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Add an arrow after every button.</li>
+
+<li>Add a "New" badge after a heading.</li>
+
+<li>Create decorative lines using ::after.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>::after</b> pseudo-element inserts content after an element using CSS.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="calcfunction">
+
+<h2>calc()</h2>
+
+<p>
+
+The <b>calc()</b> function is used to perform mathematical calculations directly in CSS.
+
+It allows developers to combine different units such as <b>px</b>, <b>%</b>, <b>rem</b>, <b>vw</b> and many more.
+
+This makes layouts more flexible and responsive.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+property:calc(expression);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+width:calc(100% - 40px);
+
+}
+
+</pre>
+
+<h3>Supported Operators</h3>
+
+<table>
+
+<tr>
+
+<th>Operator</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>+</td>
+
+<td>Addition</td>
+
+</tr>
+
+<tr>
+
+<td>-</td>
+
+<td>Subtraction</td>
+
+</tr>
+
+<tr>
+
+<td>*</td>
+
+<td>Multiplication</td>
+
+</tr>
+
+<tr>
+
+<td>/</td>
+
+<td>Division</td>
+
+</tr>
+
+</table>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Values
+
+↓
+
+Mathematical Calculation
+
+↓
+
+Browser Calculates Result
+
+↓
+
+Final CSS Value
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser evaluates the mathematical expression inside the <b>calc()</b> function and applies the final calculated value to the property.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Spaces around mathematical operators are required.
+
+Correct: <b>calc(100% - 20px)</b>
+
+Incorrect: <b>calc(100%-20px)</b>
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Performs mathematical calculations.</li>
+
+<li>Supports multiple CSS units.</li>
+
+<li>Makes responsive layouts easier.</li>
+
+<li>Works with most CSS properties.</li>
+
+<li>Calculated by the browser.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Removing spaces around operators.</li>
+
+<li>Using invalid expressions.</li>
+
+<li>Using unsupported values.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is calc()?</li>
+
+<li>Why is calc() used?</li>
+
+<li>Which operators are supported in calc()?</li>
+
+<li>Can calc() combine different CSS units?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a responsive container using calc().</li>
+
+<li>Subtract sidebar width from the page width.</li>
+
+<li>Combine percentage and pixels using calc().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>calc()</b> function performs mathematical calculations in CSS to create flexible and responsive layouts.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="minfunction">
+
+<h2>min()</h2>
+
+<p>
+
+The <b>min()</b> function returns the smallest value from the provided list.
+
+It is commonly used to prevent elements from becoming larger than a specific size.
+
+This function is useful for responsive layouts.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+property:min(value1,value2);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+width:min(100%,900px);
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+100%
+
+↓
+
+900px
+
+↓
+
+Smaller Value Selected
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser compares all values and automatically chooses the smallest one.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The values may use different CSS units.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Selects the smallest value.</li>
+
+<li>Supports multiple values.</li>
+
+<li>Useful for responsive layouts.</li>
+
+<li>Works with different CSS units.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing min() with minimum width.</li>
+
+<li>Using invalid values.</li>
+
+<li>Expecting the largest value.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does min() do?</li>
+
+<li>When should min() be used?</li>
+
+<li>Can min() compare different units?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a responsive image using min().</li>
+
+<li>Limit a container width using min().</li>
+
+<li>Compare min() and max().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>min()</b> function returns the smallest value from the given list.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="maxfunction">
+
+<h2>max()</h2>
+
+<p>
+
+The <b>max()</b> function returns the largest value from the provided list.
+
+It is useful when an element should never become smaller than a certain size.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+property:max(value1,value2);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+width:max(300px,50%);
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+300px
+
+↓
+
+50%
+
+↓
+
+Largest Value Selected
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser compares all values and applies whichever value is the largest.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Different CSS units can be compared inside max().
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Selects the largest value.</li>
+
+<li>Supports multiple values.</li>
+
+<li>Useful for minimum sizing.</li>
+
+<li>Responsive friendly.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing max() with max-width.</li>
+
+<li>Expecting the smallest value.</li>
+
+<li>Using invalid values.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is max()?</li>
+
+<li>Difference between max() and max-width?</li>
+
+<li>Can max() compare different units?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a responsive width using max().</li>
+
+<li>Compare max() and min().</li>
+
+<li>Create a flexible button size.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>max()</b> function returns the largest value from the given list.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="clampfunction">
+
+<h2>clamp()</h2>
+
+<p>
+
+The <b>clamp()</b> function limits a value between a minimum and a maximum value.
+
+It accepts three values:
+
+<b>Minimum</b>, <b>Preferred</b> and <b>Maximum</b>.
+
+It is one of the most useful functions for creating responsive typography and layouts.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+property:clamp(minimum,preferred,maximum);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+h1{
+
+font-size:clamp(24px,5vw,60px);
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Minimum
+
+↓
+
+Preferred
+
+↓
+
+Maximum
+
+↓
+
+Final Responsive Value
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser first checks the preferred value.
+
+If it becomes smaller than the minimum, the minimum is used.
+
+If it becomes larger than the maximum, the maximum is used.
+
+Otherwise, the preferred value is applied.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+clamp() is commonly used for responsive font sizes.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Uses three values.</li>
+
+<li>Creates responsive layouts.</li>
+
+<li>Prevents values from becoming too small.</li>
+
+<li>Prevents values from becoming too large.</li>
+
+<li>Modern CSS feature.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Writing values in the wrong order.</li>
+
+<li>Confusing clamp() with calc().</li>
+
+<li>Using invalid units.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is clamp()?</li>
+
+<li>How many values does clamp() accept?</li>
+
+<li>Why is clamp() used for responsive typography?</li>
+
+<li>Difference between clamp() and calc()?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a responsive heading using clamp().</li>
+
+<li>Create responsive padding using clamp().</li>
+
+<li>Compare calc() and clamp().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>clamp()</b> function creates responsive values by limiting them between a minimum and a maximum value.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="aspectratio">
+
+<h2>aspect-ratio</h2>
+
+<p>
+
+The <b>aspect-ratio</b> property defines the preferred width-to-height ratio of an element.
+
+It helps maintain the same proportion even when the element resizes.
+
+This property is commonly used for images, videos, cards and responsive layouts.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+aspect-ratio:value;
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card{
+
+aspect-ratio:16/9;
+
+}
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>1 / 1</td>
+
+<td>Square</td>
+
+</tr>
+
+<tr>
+
+<td>16 / 9</td>
+
+<td>Widescreen</td>
+
+</tr>
+
+<tr>
+
+<td>4 / 3</td>
+
+<td>Standard Screen</td>
+
+</tr>
+
+<tr>
+
+<td>3 / 2</td>
+
+<td>Photo Ratio</td>
+
+</tr>
+
+<tr>
+
+<td>21 / 9</td>
+
+<td>Ultra Wide</td>
+
+</tr>
+
+</table>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Width
+
+↓
+
+Aspect Ratio
+
+↓
+
+Height Calculated
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When one dimension changes, the browser automatically calculates the other dimension according to the specified ratio.
+
+This prevents images and containers from becoming stretched or distorted.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+aspect-ratio works best when either the width or height is allowed to adjust automatically.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Maintains element proportions.</li>
+
+<li>Useful for responsive layouts.</li>
+
+<li>Prevents image distortion.</li>
+
+<li>Works with Grid and Flexbox.</li>
+
+<li>Reduces extra CSS code.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Setting fixed width and fixed height together.</li>
+
+<li>Using an incorrect ratio.</li>
+
+<li>Expecting aspect-ratio to resize images automatically without available space.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is aspect-ratio?</li>
+
+<li>Why is aspect-ratio useful?</li>
+
+<li>Can aspect-ratio prevent image distortion?</li>
+
+<li>Name some common aspect ratios.</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a square card using aspect-ratio.</li>
+
+<li>Create a 16:9 video container.</li>
+
+<li>Create a responsive image gallery.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>aspect-ratio</b> property maintains the width-to-height proportion of an element.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="backdropfilter">
+
+<h2>backdrop-filter</h2>
+
+<p>
+
+The <b>backdrop-filter</b> property applies visual effects to the area behind an element.
+
+Unlike the <b>filter</b> property, it does not affect the element itself. Instead, it modifies the background visible through transparent or semi-transparent elements.
+
+It is widely used for Glassmorphism designs.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+backdrop-filter:value;
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card{
+
+backdrop-filter:blur(15px);
+
+}
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>blur()</td>
+
+<td>Blurs the background.</td>
+
+</tr>
+
+<tr>
+
+<td>brightness()</td>
+
+<td>Changes brightness.</td>
+
+</tr>
+
+<tr>
+
+<td>contrast()</td>
+
+<td>Changes contrast.</td>
+
+</tr>
+
+<tr>
+
+<td>grayscale()</td>
+
+<td>Converts background to grayscale.</td>
+
+</tr>
+
+<tr>
+
+<td>saturate()</td>
+
+<td>Changes color saturation.</td>
+
+</tr>
+
+<tr>
+
+<td>sepia()</td>
+
+<td>Applies sepia effect.</td>
+
+</tr>
+
+<tr>
+
+<td>invert()</td>
+
+<td>Inverts colors.</td>
+
+</tr>
+
+</table>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Background
+
+↓
+
+Transparent Element
+
+↓
+
+backdrop-filter Applied
+
+↓
+
+Blurred Background
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser first renders the background behind the element.
+
+It then applies the selected filter effect only to the visible background through that element.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+For best results, the element should have a transparent or semi-transparent background.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates Glassmorphism effects.</li>
+
+<li>Works behind the element.</li>
+
+<li>Requires transparency.</li>
+
+<li>Supports multiple filter functions.</li>
+
+<li>Popular in modern UI design.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing backdrop-filter with filter.</li>
+
+<li>Using an opaque background.</li>
+
+<li>Applying excessive blur values.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is backdrop-filter?</li>
+
+<li>Difference between filter and backdrop-filter?</li>
+
+<li>Why is transparency important?</li>
+
+<li>Where is backdrop-filter commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Glassmorphism card.</li>
+
+<li>Create a blurred navigation bar.</li>
+
+<li>Compare filter and backdrop-filter.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>backdrop-filter</b> property applies visual effects to the background behind an element.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="accentcolor">
+
+<h2>accent-color</h2>
+
+<p>
+
+The <b>accent-color</b> property changes the default accent color of form controls such as checkboxes, radio buttons, range sliders and progress bars.
+
+It allows developers to match form controls with the website's color theme.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+accent-color:value;
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+input{
+
+accent-color:#2563eb;
+
+}
+
+</pre>
+
+<h3>Supported Elements</h3>
+
+<table>
+
+<tr>
+
+<th>Element</th>
+
+<th>Supported</th>
+
+</tr>
+
+<tr>
+
+<td>Checkbox</td>
+
+<td>✔</td>
+
+</tr>
+
+<tr>
+
+<td>Radio Button</td>
+
+<td>✔</td>
+
+</tr>
+
+<tr>
+
+<td>Range Slider</td>
+
+<td>✔</td>
+
+</tr>
+
+<tr>
+
+<td>Progress</td>
+
+<td>✔</td>
+
+</tr>
+
+</table>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Browser Default Color
+
+↓
+
+accent-color Applied
+
+↓
+
+Custom Theme Color
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser replaces the default accent color of supported form controls with the specified color.
+
+This improves UI consistency without complex CSS.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+accent-color only affects supported form controls.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Changes default control color.</li>
+
+<li>Easy to use.</li>
+
+<li>Improves UI consistency.</li>
+
+<li>Supports modern browsers.</li>
+
+<li>Works with form elements.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting it to style every HTML element.</li>
+
+<li>Using unsupported elements.</li>
+
+<li>Ignoring browser compatibility.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is accent-color?</li>
+
+<li>Which HTML elements support accent-color?</li>
+
+<li>Why is accent-color useful?</li>
+
+<li>Can accent-color style normal div elements?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Change the color of a checkbox.</li>
+
+<li>Create a custom radio button theme.</li>
+
+<li>Style a range slider using accent-color.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>accent-color</b> property customizes the default color of supported form controls.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="pointerevents">
+
+<h2>pointer-events</h2>
+
+<p>
+
+The <b>pointer-events</b> property controls whether an element can respond to mouse, touch and pointer interactions.
+
+It determines if an element should receive events such as clicking, hovering or dragging.
+
+This property is commonly used to disable user interaction temporarily without hiding the element.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+pointer-events:value;
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>auto</td>
+
+<td>Default. The element responds to pointer events.</td>
+
+</tr>
+
+<tr>
+
+<td>none</td>
+
+<td>The element ignores all pointer events.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+button{
+
+pointer-events:none;
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+User Click
+
+↓
+
+pointer-events:auto
+
+↓
+
+Element Responds
+
+</pre>
+
+<br>
+
+<pre>
+
+User Click
+
+↓
+
+pointer-events:none
+
+↓
+
+Click Ignored
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When <b>pointer-events:auto</b> is used, the browser allows the element to receive pointer interactions.
+
+When <b>pointer-events:none</b> is applied, the browser ignores all mouse and touch events on that element, allowing clicks to pass through to elements behind it.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+pointer-events only disables interaction. The element remains visible on the page.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls mouse and touch interactions.</li>
+
+<li>Does not hide the element.</li>
+
+<li>Useful for disabled buttons.</li>
+
+<li>Allows click-through effects.</li>
+
+<li>Commonly used in overlays.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking pointer-events hides the element.</li>
+
+<li>Using pointer-events:none on clickable buttons unintentionally.</li>
+
+<li>Forgetting to restore pointer-events:auto.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is pointer-events?</li>
+
+<li>What is the difference between auto and none?</li>
+
+<li>Does pointer-events hide an element?</li>
+
+<li>Where is pointer-events commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Disable a button using pointer-events.</li>
+
+<li>Create a click-through overlay.</li>
+
+<li>Compare pointer-events:auto and pointer-events:none.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>pointer-events</b> property controls whether an element can receive mouse and touch interactions.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="userselect">
+
+<h2>user-select</h2>
+
+<p>
+
+The <b>user-select</b> property controls whether the user can select text inside an element.
+
+By default, text on a webpage can be selected.
+
+Using <b>user-select</b>, you can allow, prevent or customize text selection.
+
+It is commonly used for buttons, navigation menus and interactive UI elements.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+user-select:value;
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>auto</td>
+
+<td>Default browser behavior.</td>
+
+</tr>
+
+<tr>
+
+<td>none</td>
+
+<td>Prevents text selection.</td>
+
+</tr>
+
+<tr>
+
+<td>text</td>
+
+<td>Allows text selection.</td>
+
+</tr>
+
+<tr>
+
+<td>all</td>
+
+<td>Selects the entire content with one selection.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+button{
+
+user-select:none;
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Drag Mouse
+
+↓
+
+user-select:text
+
+↓
+
+Text Selected
+
+</pre>
+
+<br>
+
+<pre>
+
+Drag Mouse
+
+↓
+
+user-select:none
+
+↓
+
+Selection Blocked
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser checks the value of <b>user-select</b> before allowing text selection.
+
+If the value is <b>none</b>, the user cannot highlight the text.
+
+If the value is <b>all</b>, selecting any part of the content automatically selects the entire content.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The <b>all</b> value is useful for automatically selecting code snippets, commands and shareable text.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls text selection.</li>
+
+<li>Improves user experience.</li>
+
+<li>Useful for buttons and menus.</li>
+
+<li>Supports multiple selection modes.</li>
+
+<li>Common in modern web applications.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Disabling text selection everywhere.</li>
+
+<li>Using user-select:none on articles or blogs.</li>
+
+<li>Confusing user-select with pointer-events.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is user-select?</li>
+
+<li>What is the difference between none and all?</li>
+
+<li>Where is user-select commonly used?</li>
+
+<li>Can user-select prevent text highlighting?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Prevent text selection on a button.</li>
+
+<li>Create a code block using user-select:all.</li>
+
+<li>Compare user-select:text and user-select:none.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>user-select</b> property controls whether users can select text inside an element.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="scrollbehavior">
+
+<h2>scroll-behavior</h2>
+
+<p>
+
+The <b>scroll-behavior</b> property controls how scrolling happens when the user clicks an anchor link or when JavaScript scrolls the page.
+
+It can make scrolling either instant or smooth.
+
+This property is commonly used for one-page websites and navigation menus.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+scroll-behavior:value;
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>auto</td>
+
+<td>Default. Instantly jumps to the target.</td>
+
+</tr>
+
+<tr>
+
+<td>smooth</td>
+
+<td>Scrolls smoothly to the target.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Click Link
+
+↓
+
+Target Found
+
+↓
+
+Smooth Scroll
+
+↓
+
+Destination
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When <b>scroll-behavior:smooth</b> is applied, the browser animates the scrolling movement instead of jumping directly to the destination.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Apply <b>scroll-behavior:smooth</b> to the <b>html</b> element for smooth page navigation.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates smooth scrolling.</li>
+
+<li>Improves user experience.</li>
+
+<li>Works with anchor links.</li>
+
+<li>Works with JavaScript scrolling.</li>
+
+<li>Easy to implement.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Applying it to the wrong element.</li>
+
+<li>Expecting it to animate every scroll.</li>
+
+<li>Confusing it with scroll-snap.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is scroll-behavior?</li>
+
+<li>What is the difference between auto and smooth?</li>
+
+<li>Where should scroll-behavior usually be applied?</li>
+
+<li>Can it work with anchor links?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create smooth scrolling for a webpage.</li>
+
+<li>Create a navigation menu using anchor links.</li>
+
+<li>Compare auto and smooth scrolling.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>scroll-behavior</b> property controls whether page scrolling is instant or smooth.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="scrollsnaptype">
+
+<h2>scroll-snap-type</h2>
+
+<p>
+
+The <b>scroll-snap-type</b> property enables scroll snapping inside a scrollable container.
+
+It automatically snaps the scrolling position to child elements, creating a smoother browsing experience.
+
+It is commonly used for sliders, galleries and full-page scrolling websites.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+scroll-snap-type:axis strictness;
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>x mandatory</td>
+
+<td>Snap horizontally.</td>
+
+</tr>
+
+<tr>
+
+<td>y mandatory</td>
+
+<td>Snap vertically.</td>
+
+</tr>
+
+<tr>
+
+<td>both mandatory</td>
+
+<td>Snap in both directions.</td>
+
+</tr>
+
+<tr>
+
+<td>proximity</td>
+
+<td>Snap only when close.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+scroll-snap-type:x mandatory;
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+User Scrolls
+
+↓
+
+Browser Detects Snap Point
+
+↓
+
+Nearest Element
+
+↓
+
+Automatically Snaps
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser checks the scrolling direction and automatically aligns the nearest child element according to the defined snap points.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+scroll-snap-type works together with <b>scroll-snap-align</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates snap scrolling.</li>
+
+<li>Works on scroll containers.</li>
+
+<li>Supports horizontal and vertical scrolling.</li>
+
+<li>Perfect for sliders.</li>
+
+<li>Improves user experience.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting overflow:auto or overflow:scroll.</li>
+
+<li>Not using scroll-snap-align.</li>
+
+<li>Applying it to child elements.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is scroll-snap-type?</li>
+
+<li>What is mandatory snapping?</li>
+
+<li>Difference between mandatory and proximity?</li>
+
+<li>Where is scroll-snap-type commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a horizontal image slider.</li>
+
+<li>Create a vertical full-page website.</li>
+
+<li>Compare mandatory and proximity.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>scroll-snap-type</b> property enables automatic snapping inside scrollable containers.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="scrollsnapalign">
+
+<h2>scroll-snap-align</h2>
+
+<p>
+
+The <b>scroll-snap-align</b> property specifies where a child element should snap inside a scroll container.
+
+It works together with <b>scroll-snap-type</b>.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+scroll-snap-align:value;
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>start</td>
+
+<td>Snap to the beginning.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Snap to the center.</td>
+
+</tr>
+
+<tr>
+
+<td>end</td>
+
+<td>Snap to the end.</td>
+
+</tr>
+
+<tr>
+
+<td>none</td>
+
+<td>Default. No snapping.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+scroll-snap-align:center;
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Scroll Stops
+
+↓
+
+Browser Finds Snap Position
+
+↓
+
+Element Aligns
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser positions each child element according to the specified alignment point whenever snapping occurs.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Every child element inside the snapping container should usually have a <b>scroll-snap-align</b> value.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Applied to child elements.</li>
+
+<li>Works with scroll-snap-type.</li>
+
+<li>Supports start, center and end.</li>
+
+<li>Improves scrolling accuracy.</li>
+
+<li>Useful for sliders.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Applying it to the container.</li>
+
+<li>Using it without scroll-snap-type.</li>
+
+<li>Expecting snapping without overflow.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is scroll-snap-align?</li>
+
+<li>Which values does it support?</li>
+
+<li>Where should it be applied?</li>
+
+<li>Does it work alone?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a center snapping gallery.</li>
+
+<li>Create a vertical snapping page.</li>
+
+<li>Compare start and center alignment.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>scroll-snap-align</b> property defines where each child element should snap inside a scrolling container.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="scrollsnapstop">
+
+<h2>scroll-snap-stop</h2>
+
+<p>
+
+The <b>scroll-snap-stop</b> property controls whether the browser must stop at every snap point or can skip some while scrolling.
+
+It provides better control over scroll snapping behavior.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+scroll-snap-stop:value;
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>normal</td>
+
+<td>Default. Browser may skip snap points.</td>
+
+</tr>
+
+<tr>
+
+<td>always</td>
+
+<td>Browser must stop at every snap point.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+scroll-snap-stop:always;
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+User Scrolls Fast
+
+↓
+
+scroll-snap-stop:always
+
+↓
+
+Every Snap Point Stops
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When <b>always</b> is used, the browser pauses at each snapping element even during fast scrolling.
+
+With <b>normal</b>, some snap points may be skipped.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This property is most useful for presentations, tutorials and full-screen page sliders.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls snapping behavior.</li>
+
+<li>Works with scroll-snap-type.</li>
+
+<li>Supports normal and always.</li>
+
+<li>Improves navigation.</li>
+
+<li>Useful for full-page scrolling.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using it without scroll snapping.</li>
+
+<li>Applying it to the container.</li>
+
+<li>Expecting it to work without scroll-snap-align.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is scroll-snap-stop?</li>
+
+<li>Difference between normal and always?</li>
+
+<li>Where is scroll-snap-stop used?</li>
+
+<li>Does it work without scroll-snap-type?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a presentation slider.</li>
+
+<li>Use scroll-snap-stop:always.</li>
+
+<li>Compare normal and always.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>scroll-snap-stop</b> property controls whether the browser stops at every scroll snap point or skips some during scrolling.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="customscrollbar">
+
+<h2>CSS Custom Scrollbar</h2>
+
+<p>
+
+A <b>Custom Scrollbar</b> allows developers to change the appearance of the browser's default scrollbar.
+
+Instead of using the standard scrollbar, you can customize its width, colors, borders and hover effects to match your website's design.
+
+Custom Scrollbars are commonly used in dashboards, portfolios and modern web applications.
+
+</p>
+
+<h3>Scrollbar Parts</h3>
+
+<table>
+
+<tr>
+
+<th>Pseudo Element</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>::-webkit-scrollbar</td>
+
+<td>Entire scrollbar.</td>
+
+</tr>
+
+<tr>
+
+<td>::-webkit-scrollbar-track</td>
+
+<td>Scrollbar background.</td>
+
+</tr>
+
+<tr>
+
+<td>::-webkit-scrollbar-thumb</td>
+
+<td>Draggable scrollbar handle.</td>
+
+</tr>
+
+<tr>
+
+<td>::-webkit-scrollbar-corner</td>
+
+<td>Bottom-right corner.</td>
+
+</tr>
+
+</table>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Scrollbar
+
+↓
+
+Track
+
+↓
+
+Thumb
+
+↓
+
+Corner
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Custom Scrollbars currently work mainly in WebKit-based browsers such as Chrome, Edge and Opera.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Customizes browser scrollbars.</li>
+
+<li>Improves UI appearance.</li>
+
+<li>Uses WebKit pseudo-elements.</li>
+
+<li>Popular in modern websites.</li>
+
+<li>Easy to style.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting it to work the same in every browser.</li>
+
+<li>Making the scrollbar too thin.</li>
+
+<li>Using low contrast colors.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Custom Scrollbar?</li>
+
+<li>Which browsers support WebKit scrollbars?</li>
+
+<li>Name the scrollbar pseudo-elements.</li>
+
+<li>Why are Custom Scrollbars used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a blue custom scrollbar.</li>
+
+<li>Create a dark theme scrollbar.</li>
+
+<li>Create a rounded scrollbar.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+CSS Custom Scrollbars allow developers to customize the appearance of the browser's default scrollbar.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="webkitscrollbar">
+
+<h2>::-webkit-scrollbar</h2>
+
+<p>
+
+The <b>::-webkit-scrollbar</b> pseudo-element styles the entire scrollbar.
+
+It is mainly used to control the scrollbar's width and height.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+::-webkit-scrollbar{
+
+property:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+::-webkit-scrollbar{
+
+width:10px;
+
+height:10px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies the specified width to the vertical scrollbar and the height to the horizontal scrollbar.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+A larger scrollbar is easier to use on touch devices.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Styles the complete scrollbar.</li>
+
+<li>Controls width and height.</li>
+
+<li>Works with other scrollbar pseudo-elements.</li>
+
+<li>Supports vertical and horizontal scrollbars.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using extremely small widths.</li>
+
+<li>Expecting background colors to appear here.</li>
+
+<li>Ignoring accessibility.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does ::-webkit-scrollbar style?</li>
+
+<li>Which properties are commonly used here?</li>
+
+<li>Can it style horizontal scrollbars?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 12px scrollbar.</li>
+
+<li>Create a thin scrollbar.</li>
+
+<li>Compare default and custom widths.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>::-webkit-scrollbar</b> pseudo-element styles the entire scrollbar.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="webkitscrollbartrack">
+
+<h2>::-webkit-scrollbar-track</h2>
+
+<p>
+
+The <b>::-webkit-scrollbar-track</b> pseudo-element styles the background area of the scrollbar.
+
+It is the path on which the scrollbar thumb moves.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+::-webkit-scrollbar-track{
+
+property:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+::-webkit-scrollbar-track{
+
+background:#e5e7eb;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies the specified styles to the scrollbar track without affecting the thumb.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The track should have enough contrast to make the thumb visible.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Styles the scrollbar background.</li>
+
+<li>Independent of the thumb.</li>
+
+<li>Supports colors and borders.</li>
+
+<li>Can use border-radius.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using the same color as the thumb.</li>
+
+<li>Ignoring contrast.</li>
+
+<li>Applying thumb styles to the track.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is ::-webkit-scrollbar-track?</li>
+
+<li>What part of the scrollbar does it style?</li>
+
+<li>Can border-radius be applied?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a light gray scrollbar track.</li>
+
+<li>Create a dark scrollbar track.</li>
+
+<li>Create a rounded scrollbar track.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>::-webkit-scrollbar-track</b> pseudo-element styles the background area of the scrollbar.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="webkitscrollbarthumb">
+
+<h2>::-webkit-scrollbar-thumb</h2>
+
+<p>
+
+The <b>::-webkit-scrollbar-thumb</b> pseudo-element styles the draggable handle of the scrollbar.
+
+This is the part that users drag to scroll through the page.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+::-webkit-scrollbar-thumb{
+
+property:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+::-webkit-scrollbar-thumb{
+
+background:#3b82f6;
+
+border-radius:20px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies the specified styles to the scrollbar thumb, making it easier to match the website's design.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Rounded scrollbar thumbs are commonly used in modern UI designs.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Styles the draggable handle.</li>
+
+<li>Supports colors.</li>
+
+<li>Supports border-radius.</li>
+
+<li>Can include hover effects.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using colors with poor contrast.</li>
+
+<li>Making the thumb too small.</li>
+
+<li>Ignoring hover states.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is ::-webkit-scrollbar-thumb?</li>
+
+<li>Which scrollbar part does it style?</li>
+
+<li>Can border-radius be applied?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a rounded blue thumb.</li>
+
+<li>Create a hover effect for the thumb.</li>
+
+<li>Create a dark theme thumb.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>::-webkit-scrollbar-thumb</b> pseudo-element styles the draggable scrollbar handle.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="webkitscrollbarcorner">
+
+<h2>::-webkit-scrollbar-corner</h2>
+
+<p>
+
+The <b>::-webkit-scrollbar-corner</b> pseudo-element styles the bottom-right corner where horizontal and vertical scrollbars meet.
+
+It is only visible when both scrollbars appear at the same time.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+::-webkit-scrollbar-corner{
+
+property:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+::-webkit-scrollbar-corner{
+
+background:#d1d5db;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies the specified styles to the intersection area between the horizontal and vertical scrollbars.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This pseudo-element is only visible when both scrollbars are present.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Styles the scrollbar corner.</li>
+
+<li>Visible only with two scrollbars.</li>
+
+<li>Supports background colors.</li>
+
+<li>Completes the scrollbar design.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting it to appear with one scrollbar.</li>
+
+<li>Ignoring its browser support.</li>
+
+<li>Confusing it with the scrollbar track.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is ::-webkit-scrollbar-corner?</li>
+
+<li>When does it become visible?</li>
+
+<li>Why is it used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Style the scrollbar corner.</li>
+
+<li>Create a matching scrollbar theme.</li>
+
+<li>Test a page with both scrollbars.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>::-webkit-scrollbar-corner</b> pseudo-element styles the intersection area where horizontal and vertical scrollbars meet.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="mixblendmode">
+
+<h2>mix-blend-mode</h2>
+
+<p>
+
+The <b>mix-blend-mode</b> property controls how an element blends with the content behind it.
+
+Instead of displaying its normal color, the element mixes its colors with the background according to the selected blending mode.
+
+This property is commonly used in creative designs, image effects, banners and modern UI animations.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+mix-blend-mode:value;
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>normal</td>
+
+<td>Default. No blending.</td>
+
+</tr>
+
+<tr>
+
+<td>multiply</td>
+
+<td>Darkens colors by multiplying them.</td>
+
+</tr>
+
+<tr>
+
+<td>screen</td>
+
+<td>Lightens colors.</td>
+
+</tr>
+
+<tr>
+
+<td>overlay</td>
+
+<td>Combines multiply and screen.</td>
+
+</tr>
+
+<tr>
+
+<td>darken</td>
+
+<td>Keeps darker colors.</td>
+
+</tr>
+
+<tr>
+
+<td>lighten</td>
+
+<td>Keeps lighter colors.</td>
+
+</tr>
+
+<tr>
+
+<td>difference</td>
+
+<td>Shows color differences.</td>
+
+</tr>
+
+<tr>
+
+<td>exclusion</td>
+
+<td>Creates a softer difference effect.</td>
+
+</tr>
+
+<tr>
+
+<td>color</td>
+
+<td>Applies the source color while preserving brightness.</td>
+
+</tr>
+
+<tr>
+
+<td>luminosity</td>
+
+<td>Uses the brightness of the source element.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+.logo{
+
+mix-blend-mode:screen;
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Element
+
+↓
+
+Background
+
+↓
+
+Blend Mode
+
+↓
+
+Final Mixed Result
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser compares the colors of the selected element with the colors behind it and combines them according to the selected blend mode.
+
+Each blend mode produces a different visual effect.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The effect becomes more noticeable when the element overlaps another element or image.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Blends colors with the background.</li>
+
+<li>Creates creative visual effects.</li>
+
+<li>Works best with overlapping elements.</li>
+
+<li>Supports multiple blend modes.</li>
+
+<li>Popular in modern UI design.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using it without overlapping content.</li>
+
+<li>Expecting it to work like opacity.</li>
+
+<li>Choosing an unsuitable blend mode.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is mix-blend-mode?</li>
+
+<li>How is it different from opacity?</li>
+
+<li>When should mix-blend-mode be used?</li>
+
+<li>Name any four blend modes.</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a text blending effect.</li>
+
+<li>Compare multiply and screen.</li>
+
+<li>Create an image overlay using mix-blend-mode.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>mix-blend-mode</b> property blends an element with the content behind it to create unique visual effects.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="clippath">
+
+<h2>clip-path</h2>
+
+<p>
+
+The <b>clip-path</b> property clips an element into a custom shape.
+
+Instead of displaying the complete element, only the selected area remains visible while the rest is hidden.
+
+It is commonly used to create circles, polygons, stars, triangles and modern UI designs.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+clip-path:shape();
+
+</pre>
+
+<h3>Common Shapes</h3>
+
+<table>
+
+<tr>
+
+<th>Shape</th>
+
+<th>Example</th>
+
+</tr>
+
+<tr>
+
+<td>circle()</td>
+
+<td>Circular shape.</td>
+
+</tr>
+
+<tr>
+
+<td>ellipse()</td>
+
+<td>Oval shape.</td>
+
+</tr>
+
+<tr>
+
+<td>inset()</td>
+
+<td>Rectangle with optional rounded corners.</td>
+
+</tr>
+
+<tr>
+
+<td>polygon()</td>
+
+<td>Custom polygon shape.</td>
+
+</tr>
+
+<tr>
+
+<td>path()</td>
+
+<td>SVG path clipping.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+.image{
+
+clip-path:circle(50%);
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Original Element
+
+↓
+
+clip-path
+
+↓
+
+Required Shape
+
+↓
+
+Visible Area Only
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser displays only the area inside the specified shape and hides everything outside it.
+
+The original HTML element remains unchanged.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The <b>polygon()</b> function is the most powerful option because it allows you to create almost any custom shape.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates custom shapes.</li>
+
+<li>Does not modify HTML.</li>
+
+<li>Supports circles, polygons and ellipses.</li>
+
+<li>Useful for modern UI design.</li>
+
+<li>Works with images and containers.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using incorrect polygon coordinates.</li>
+
+<li>Expecting clip-path to resize the element.</li>
+
+<li>Using unsupported shape syntax.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is clip-path?</li>
+
+<li>Name the common clip-path shapes.</li>
+
+<li>Which clip-path function is most flexible?</li>
+
+<li>Does clip-path change the HTML element?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a circular profile image.</li>
+
+<li>Create a triangular banner.</li>
+
+<li>Create a hexagon using polygon().</li>
+
+<li>Create a custom image mask.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>clip-path</b> property clips an element into custom shapes without changing the original HTML.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="cssnesting">
+
+<h2>CSS Nesting</h2>
+
+<p>
+
+<b>CSS Nesting</b> is a modern CSS feature that allows developers to write nested CSS rules inside another selector.
+
+Instead of repeating the parent selector multiple times, child selectors can be written inside the parent block.
+
+This makes CSS cleaner, shorter and easier to maintain.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.parent{
+
+property:value;
+
+& .child{
+
+property:value;
+
+}
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card{
+
+padding:20px;
+
+& h2{
+
+color:blue;
+
+}
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Parent Selector
+
+↓
+
+Nested Selector
+
+↓
+
+Browser Expands CSS
+
+↓
+
+Final Styles Applied
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser automatically combines the parent selector with the nested selector.
+
+This reduces repetition and makes large stylesheets easier to read.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+CSS Nesting is a modern CSS feature and is supported in the latest versions of modern browsers.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Reduces repeated selectors.</li>
+
+<li>Creates cleaner CSS.</li>
+
+<li>Improves readability.</li>
+
+<li>Works without preprocessors.</li>
+
+<li>Modern browser feature.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking CSS Nesting is only available in Sass.</li>
+
+<li>Writing invalid nested syntax.</li>
+
+<li>Ignoring browser compatibility.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is CSS Nesting?</li>
+
+<li>Why is CSS Nesting useful?</li>
+
+<li>Does CSS Nesting require Sass?</li>
+
+<li>Is CSS Nesting supported in modern browsers?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create nested styles for a card.</li>
+
+<li>Create nested navigation styles.</li>
+
+<li>Compare nested CSS with normal CSS.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+CSS Nesting allows child selectors to be written inside parent selectors, making CSS cleaner and easier to maintain.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="parentselector">
+
+<h2>& Parent Selector</h2>
+
+<p>
+
+The <b>&</b> symbol represents the current parent selector in CSS Nesting.
+
+Instead of writing the complete parent selector again, the <b>&</b> automatically refers to it.
+
+It is commonly used for pseudo-classes, pseudo-elements and modifier classes.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.parent{
+
+&:hover{
+
+...
+
+}
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.button{
+
+background:blue;
+
+&:hover{
+
+background:red;
+
+}
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+&
+
+↓
+
+Current Parent
+
+↓
+
+Browser Replaces
+
+↓
+
+.button:hover
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser replaces the <b>&</b> symbol with the complete parent selector.
+
+The above example becomes <b>.button:hover</b> automatically.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The <b>&</b> symbol is especially useful when working with pseudo-classes like <b>:hover</b>, <b>:focus</b> and pseudo-elements like <b>::before</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Represents the parent selector.</li>
+
+<li>Reduces repeated code.</li>
+
+<li>Works with pseudo-classes.</li>
+
+<li>Works with pseudo-elements.</li>
+
+<li>Improves readability.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using & outside nested CSS.</li>
+
+<li>Forgetting that & represents the parent selector.</li>
+
+<li>Using incorrect nesting syntax.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does the & symbol represent?</li>
+
+<li>Why is & used?</li>
+
+<li>Can & be used with :hover?</li>
+
+<li>Can & be used with ::before?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a hover effect using &.</li>
+
+<li>Create a focus effect using &.</li>
+
+<li>Create a ::before pseudo-element using &.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The <b>&</b> symbol represents the current parent selector in CSS Nesting.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="browsersupport">
+
+<h2>Browser Support</h2>
+
+<p>
+
+Most modern browsers support CSS Nesting.
+
+However, very old browser versions may not support this feature.
+
+Always check browser compatibility before using the latest CSS features in production projects.
+
+</p>
+
+<h3>Modern Browser Support</h3>
+
+<table>
+
+<tr>
+
+<th>Browser</th>
+
+<th>Support</th>
+
+</tr>
+
+<tr>
+
+<td>Google Chrome</td>
+
+<td>✔ Supported</td>
+
+</tr>
+
+<tr>
+
+<td>Microsoft Edge</td>
+
+<td>✔ Supported</td>
+
+</tr>
+
+<tr>
+
+<td>Mozilla Firefox</td>
+
+<td>✔ Supported</td>
+
+</tr>
+
+<tr>
+
+<td>Safari</td>
+
+<td>✔ Supported</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+For older browsers, test your project carefully or provide alternative CSS if necessary.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Supported by modern browsers.</li>
+
+<li>Always test browser compatibility.</li>
+
+<li>Useful for modern projects.</li>
+
+<li>Improves developer productivity.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+CSS Nesting is supported in current versions of major browsers, making it suitable for modern web development.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="level7projects">
+
+<h2>Advance CSS Mini Projects</h2>
+
+<p>
+
+Apply all the Advanced CSS concepts by building real-world projects.
+
+These projects will strengthen your understanding of modern CSS features.
+
+</p>
+
+<h3>Projects List</h3>
+
+<table>
+
+<tr>
+
+<th>No.</th>
+
+<th>Project</th>
+
+<th>Skills Used</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>Glassmorphism Login Form</td>
+
+<td>backdrop-filter, Variables</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Responsive Pricing Cards</td>
+
+<td>clamp(), min(), max()</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>Custom Scrollbar Portfolio</td>
+
+<td>Custom Scrollbar</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>Scroll Snap Gallery</td>
+
+<td>scroll-snap</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+
+<td>Modern Dashboard UI</td>
+
+<td>Variables, Nesting, Blend Modes</td>
+
+</tr>
+
+</table>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+These projects combine Advanced CSS concepts into practical, real-world applications.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>🎉 Advanced CSS Completed</h2>
+
+<p>
+
+Congratulations! You have successfully completed <b>Advanced CSS</b>.
+
+You have learned CSS Variables, Modern CSS Functions, Advanced Pseudo Elements, Custom Scrollbars, Scroll Snapping, Glassmorphism, CSS Nesting and many other professional techniques.
+
+You are now capable of building modern, responsive and production-ready user interfaces using pure CSS.
+
+</p>
+
+<h3>Skills Mastered</h3>
+
+<ul>
+
+<li>CSS Variables</li>
+
+<li>:root Selector</li>
+
+<li>var() Function</li>
+
+<li>CSS Math Functions</li>
+
+<li>Pseudo Elements</li>
+
+<li>aspect-ratio</li>
+
+<li>backdrop-filter</li>
+
+<li>pointer-events</li>
+
+<li>user-select</li>
+
+<li>scroll-behavior</li>
+
+<li>scroll-snap</li>
+
+<li>Custom Scrollbars</li>
+
+<li>mix-blend-mode</li>
+
+<li>clip-path</li>
+
+<li>CSS Nesting</li>
+
+</ul>
+
+<div class="note">
+
+<h3>⭐ Achievement Unlocked</h3>
+
+<p>
+
+You have completed a professional-level CSS course and are ready to build modern web interfaces.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>🚀 What's Next?</h3>
+
+<ul>
+
+<li>Start JavaScript.</li>
+
+<li>Learn DOM Manipulation.</li>
+
+<li>Understand Events.</li>
+
+<li>Build Interactive Websites.</li>
+
+<li>Move towards React.js.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💼 Final Challenge</h3>
+
+<ol>
+
+<li>Create a SaaS Landing Page.</li>
+
+<li>Create an Animated Portfolio.</li>
+
+<li>Create a Responsive Dashboard.</li>
+
+<li>Create a Modern Admin Panel.</li>
+
+<li>Create a Complete Business Website.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Course Summary</h3>
+
+<p>
+
+You have now completed the complete CSS journey—from basic styling to advanced layouts, animations, responsive design and modern CSS features. You are fully prepared to begin JavaScript and create interactive web applications.
+
+</p>
+
+</div>
+
+</section>
+
+<div class="navigation">
+
+<a href="level6.html" class="btn">
+
+<i class="ri-arrow-left-line"></i>
+
+Previous Level
+
+</a>
+
+</div>
+
+<footer>
+
+<p>
+
+© 2026 On Time Tech Academy. All Rights Reserved.
+
+</p>
+
+</footer>
+</div>
+</div>
+</body>
+</html>

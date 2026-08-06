@@ -1,0 +1,11313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSS Level 6 | CSS Learning Path</title>
+
+<link rel="stylesheet" href="style2.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+
+
+</head>
+
+<body>
+
+<div class="main">
+
+    <aside class="sidebar">
+
+    <div class="top">
+
+    <div class="logo">
+
+    <h2>CSS3</h2>
+
+    <p>Level 6</p>
+
+    </div>
+
+    <ul>
+
+    <li><a href="#intro" class="active">Introduction to Grid</a></li>
+
+    <li><a href="#container">Grid Container</a></li>
+
+    <li><a href="#item">Grid Item</a></li>
+
+    <li><a href="#displaygrid">display:grid</a></li>
+
+    <li><a href="#gridmodel">Grid Model</a></li>
+
+    <li><a href="#columns">Column Lines</a></li>
+
+    <li><a href="#rows">Row Lines</a></li>
+
+    <li><a href="#gridlines">Grid Lines</a></li>
+
+    <li><a href="#cell">Grid Cell</a></li>
+
+    <li><a href="#track">Grid Track</a></li>
+
+    <li><a href="#template">Grid Template</a></li>
+
+    <li><a href="#gap">Grid Gap</a></li>
+
+    <li><a href="#gridcolumn">Grid Column</a></li>
+
+    <li><a href="#gridrow">Grid Row</a></li>
+
+    <li><a href="#gridproperties">Grid Properties</a></li>
+
+    <li><a href="#animation">Animation</a></li>
+
+    <li><a href="#keyframes">Keyframes</a></li>
+
+    <li><a href="#mediaqueries">Media Queries</a></li>
+
+    </ul>
+
+    </div>
+
+    <div class="back">
+      <a href="#"><i class="ri-arrow-down-line"></i>Download Cheatsheet</a>
+
+
+    <a href="cssnotes.html">
+
+    <i class="ri-logout-box-line"></i>
+
+    Back
+
+    </a>
+
+    </div>
+
+    </aside>
+
+<div class="content">
+
+<header class="hero">
+
+<span class="badge">
+
+LEVEL 6
+
+</span>
+
+<h1>
+
+CSS Grid & Animation
+
+</h1>
+
+<p>
+
+Learn CSS Grid Layout, Grid Properties, Animations, Keyframes, Media Queries and build responsive layouts like a professional Front-End Developer.
+
+</p>
+
+</header>
+
+<section class="card" id="intro">
+
+<h2>Introduction to CSS Grid</h2>
+
+<p>
+
+<b>CSS Grid</b> (Grid Layout) is a two-dimensional layout system in CSS used to arrange elements into rows and columns.
+
+Unlike Flexbox, which works in only one direction at a time (row or column), CSS Grid can control both rows and columns simultaneously.
+
+It makes creating complex layouts much easier with less code.
+
+</p>
+
+<h3>Why CSS Grid?</h3>
+
+<ul>
+
+<li>Create complex layouts easily.</li>
+
+<li>Control both rows and columns.</li>
+
+<li>Reduce the need for floats and positioning.</li>
+
+<li>Build responsive websites with less code.</li>
+
+<li>Create professional dashboard layouts.</li>
+
+<li>Perfect for galleries and card layouts.</li>
+
+</ul>
+
+<h3>Basic Structure</h3>
+
+<pre>
+
+Grid Container
+
+│
+
+├── Grid Item 1
+
+├── Grid Item 2
+
+├── Grid Item 3
+
+└── Grid Item 4
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+CSS Grid works only after applying <b>display:grid;</b> to the parent element.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Two-dimensional layout system.</li>
+
+<li>Works with rows and columns together.</li>
+
+<li>Parent becomes Grid Container.</li>
+
+<li>Children become Grid Items.</li>
+
+<li>Ideal for responsive layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Grid with Flexbox.</li>
+
+<li>Applying Grid properties to child elements.</li>
+
+<li>Forgetting display:grid.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is CSS Grid?</li>
+
+<li>Why is Grid called a two-dimensional layout?</li>
+
+<li>Difference between Grid and Flexbox?</li>
+
+<li>When should CSS Grid be used?</li>
+
+<li>What are Grid Container and Grid Items?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid Container.</li>
+
+<li>Add six Grid Items.</li>
+
+<li>Create a simple gallery using Grid.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+CSS Grid is a modern two-dimensional layout system that makes creating responsive and complex website layouts simple and efficient.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="container">
+
+<h2>Grid Container</h2>
+
+<p>
+
+A <b>Grid Container</b> is the parent element on which the <b>display:grid;</b> property is applied.
+
+After applying this property, all direct child elements automatically become <b>Grid Items</b>.
+
+The Grid Container controls the number of rows, columns, spacing and alignment of all Grid Items.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr 1fr;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser converts the parent element into a Grid Container and arranges all direct child elements according to the Grid rules.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Only direct child elements become Grid Items.
+
+Nested child elements do not become Grid Items unless their parent is also a Grid Container.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Parent becomes Grid Container.</li>
+
+<li>Controls all Grid Items.</li>
+
+<li>Required before using Grid properties.</li>
+
+<li>Defines rows and columns.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Applying display:grid to child elements.</li>
+
+<li>Using grid-template-columns before creating a Grid Container.</li>
+
+<li>Expecting nested children to become Grid Items automatically.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Grid Container?</li>
+
+<li>How do you create a Grid Container?</li>
+
+<li>Which elements become Grid Items?</li>
+
+<li>Can nested elements become Grid Items automatically?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid Container with six items.</li>
+
+<li>Create a 3-column Grid.</li>
+
+<li>Observe the Grid layout.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+A Grid Container is the parent element that controls the complete Grid Layout of its direct child elements.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="item">
+
+<h2>Grid Item</h2>
+
+<p>
+
+A <b>Grid Item</b> is any direct child element inside a Grid Container.
+
+When <b>display:grid;</b> is applied to the parent element, all direct child elements automatically become Grid Items.
+
+These Grid Items are arranged according to the Grid properties defined on the parent.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+&lt;div class="container"&gt;
+
+    &lt;div&gt;Item 1&lt;/div&gt;
+
+    &lt;div&gt;Item 2&lt;/div&gt;
+
+    &lt;div&gt;Item 3&lt;/div&gt;
+
+&lt;/div&gt;
+
+.container{
+
+display:grid;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The parent becomes a Grid Container and every direct child becomes a Grid Item.
+
+The Grid Container controls the position and size of every Grid Item.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Only direct child elements become Grid Items.
+
+Nested child elements behave like normal HTML elements unless their parent also becomes a Grid Container.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Grid Items are direct child elements.</li>
+
+<li>Controlled by the Grid Container.</li>
+
+<li>Can span multiple rows and columns.</li>
+
+<li>Support Grid positioning properties.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting nested elements to become Grid Items.</li>
+
+<li>Applying Grid Item properties to normal elements.</li>
+
+<li>Not creating a Grid Container first.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Grid Item?</li>
+
+<li>Which elements become Grid Items?</li>
+
+<li>Who controls Grid Items?</li>
+
+<li>Can nested elements become Grid Items automatically?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid Container with six Grid Items.</li>
+
+<li>Change the background color of each Grid Item.</li>
+
+<li>Observe how the Grid Container arranges them.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+A Grid Item is a direct child of a Grid Container and follows all Grid Layout rules.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="displaygrid">
+
+<h2>display:grid</h2>
+
+<p>
+
+The <b>display:grid;</b> property converts a normal HTML element into a <b>Grid Container</b>.
+
+After applying this property, all direct child elements automatically become Grid Items and are arranged in rows and columns.
+
+Without <b>display:grid;</b>, Grid properties such as <b>grid-template-columns</b> and <b>gap</b> do not work.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+display:grid;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr 1fr;
+
+}
+
+</pre>
+
+<h3>HTML Example</h3>
+
+<pre>
+
+&lt;div class="container"&gt;
+
+    &lt;div&gt;HTML&lt;/div&gt;
+
+    &lt;div&gt;CSS&lt;/div&gt;
+
+    &lt;div&gt;JavaScript&lt;/div&gt;
+
+&lt;/div&gt;
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++-------------+-------------+-------------+
+
+|    HTML     |     CSS     | JavaScript  |
+
++-------------+-------------+-------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser converts the parent into a Grid Container and places every child into Grid Cells according to the Grid Layout.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+display:grid is the foundation of every CSS Grid Layout.
+
+Without it, no Grid property will work.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates a Grid Container.</li>
+
+<li>Converts direct children into Grid Items.</li>
+
+<li>Required before using Grid properties.</li>
+
+<li>Supports rows and columns.</li>
+
+<li>Foundation of CSS Grid.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using Grid properties without display:grid.</li>
+
+<li>Applying display:grid to child elements.</li>
+
+<li>Expecting nested children to become Grid Items automatically.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does display:grid do?</li>
+
+<li>What happens after applying display:grid?</li>
+
+<li>Can Grid properties work without display:grid?</li>
+
+<li>Why is display:grid important?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 3-column Grid Layout.</li>
+
+<li>Create a photo gallery using display:grid.</li>
+
+<li>Compare display:block and display:grid.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The display:grid property creates a Grid Container and allows child elements to be arranged in rows and columns.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="gridmodel">
+
+<h2>Grid Model</h2>
+
+<p>
+
+Before learning Grid Properties, you should understand the basic parts of the CSS Grid Model.
+
+Every Grid Layout is made up of <b>Column Lines</b>, <b>Row Lines</b>, <b>Grid Lines</b>, <b>Grid Cells</b> and <b>Grid Tracks</b>.
+
+Understanding these concepts makes Grid properties much easier to learn.
+
+</p>
+
+<h3>Grid Structure</h3>
+
+<pre>
+
+Column Line      Column Line      Column Line
+
+      │                 │                │
+
+      ▼                 ▼                ▼
+
++---------------+---------------+
+
+|               |               |
+
+|     Cell      |     Cell      | ← Row 1
+
+|               |               |
+
++---------------+---------------+
+
+|               |               |
+
+|     Cell      |     Cell      | ← Row 2
+
+|               |               |
+
++---------------+---------------+
+
+      ▲                 ▲                ▲
+
+    Row Line        Row Line       Row Line
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The Grid Model is the foundation of every CSS Grid Layout.
+
+</p>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Grid Model consists of Lines, Cells and Tracks which together form a complete Grid Layout.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="columns">
+
+<h2>Column Lines</h2>
+
+<p>
+
+<b>Column Lines</b> are the vertical lines that divide the Grid into multiple columns.
+
+These lines are numbered automatically starting from <b>1</b>.
+
+They are commonly used with properties like <b>grid-column-start</b> and <b>grid-column-end</b>.
+
+</p>
+
+<h3>Diagram</h3>
+
+<pre>
+
+1          2          3          4
+
+│          │          │          │
+
++----------+----------+----------+
+
+|          |          |          |
+
++----------+----------+----------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+In the diagram above, there are three columns but four Column Lines.
+
+Every column starts and ends with a line.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+If there are 3 columns, there will always be 4 Column Lines.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Vertical Grid Lines.</li>
+
+<li>Automatically numbered.</li>
+
+<li>Used for Grid positioning.</li>
+
+<li>Required by grid-column properties.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Columns with Column Lines.</li>
+
+<li>Thinking Columns and Lines are the same.</li>
+
+<li>Using incorrect line numbers.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What are Column Lines?</li>
+
+<li>How are Column Lines numbered?</li>
+
+<li>How many Column Lines exist in a 3-column Grid?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid with four columns.</li>
+
+<li>Count the Column Lines.</li>
+
+<li>Draw a Grid on paper and number the lines.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Column Lines are the vertical numbered lines used to position Grid Items.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rows">
+
+<h2>Row Lines</h2>
+
+<p>
+
+<b>Row Lines</b> are the horizontal lines that divide the Grid into multiple rows.
+
+Like Column Lines, Row Lines are also numbered automatically starting from <b>1</b>.
+
+They are mainly used with <b>grid-row-start</b> and <b>grid-row-end</b>.
+
+</p>
+
+<h3>Diagram</h3>
+
+<pre>
+
+1  +-----------+-----------+
+
+   |           |           |
+
+2  +-----------+-----------+
+
+   |           |           |
+
+3  +-----------+-----------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The Grid contains two rows but three Row Lines.
+
+Each row begins and ends with a Row Line.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+If there are 2 rows, there will always be 3 Row Lines.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Horizontal Grid Lines.</li>
+
+<li>Automatically numbered.</li>
+
+<li>Used to position Grid Items vertically.</li>
+
+<li>Required by grid-row properties.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Rows with Row Lines.</li>
+
+<li>Using wrong Row Line numbers.</li>
+
+<li>Thinking rows are the same as lines.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What are Row Lines?</li>
+
+<li>How many Row Lines exist in a two-row Grid?</li>
+
+<li>Which properties use Row Lines?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three Grid Rows.</li>
+
+<li>Count the Row Lines.</li>
+
+<li>Draw and number the Row Lines.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Row Lines are the horizontal numbered lines that divide the Grid into rows.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="gridlines">
+
+<h2>Grid Lines</h2>
+
+<p>
+
+<b>Grid Lines</b> is the collective name for both <b>Column Lines</b> and <b>Row Lines</b>.
+
+These intersect to create the Grid structure.
+
+Every Grid Item is positioned using these numbered Grid Lines.
+
+</p>
+
+<h3>Diagram</h3>
+
+<pre>
+
+      Column Lines
+
+        │     │
+
++-------+-----+-------+
+
+|       |     |       |
+
++-------+-----+-------+
+
+|       |     |       |
+
++-------+-----+-------+
+
+        ▲
+
+     Row Lines
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Where Column Lines and Row Lines intersect, they create Grid Cells.
+
+These Grid Lines are used for placing and spanning Grid Items.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Grid Lines are invisible. They are only used by the browser for layout calculations.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Include both Row and Column Lines.</li>
+
+<li>Invisible by default.</li>
+
+<li>Used for positioning.</li>
+
+<li>Essential for Grid Layout.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Grid Lines with Grid Cells.</li>
+
+<li>Thinking Grid Lines are visible.</li>
+
+<li>Ignoring line numbering.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What are Grid Lines?</li>
+
+<li>What do Grid Lines consist of?</li>
+
+<li>Why are Grid Lines important?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Identify the Grid Lines in a Grid.</li>
+
+<li>Count all Grid Lines.</li>
+
+<li>Draw a Grid showing Row and Column Lines.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Grid Lines are the vertical and horizontal numbered lines that define the structure of a Grid Layout.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="cell">
+
+<h2>Grid Cell</h2>
+
+<p>
+
+A <b>Grid Cell</b> is the smallest unit of a CSS Grid Layout.
+
+It is the space created where one <b>Row</b> and one <b>Column</b> intersect.
+
+Every Grid Item is placed inside one or more Grid Cells.
+
+You can think of a Grid Cell like a single box in a table.
+
+</p>
+
+<h3>Diagram</h3>
+
+<pre>
+
+        Column 1      Column 2
+
+      +-------------+-------------+
+
+Row 1 |    Cell 1   |    Cell 2   |
+
+      +-------------+-------------+
+
+Row 2 |    Cell 3   |    Cell 4   |
+
+      +-------------+-------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Each rectangle shown above is called a <b>Grid Cell</b>.
+
+A Grid Cell is created automatically wherever a Row and a Column meet.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Every Grid Layout is made up of multiple Grid Cells.
+
+A Grid Item can occupy one cell or span across multiple cells.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Smallest unit of CSS Grid.</li>
+
+<li>Created by the intersection of one Row and one Column.</li>
+
+<li>Stores one or more Grid Items.</li>
+
+<li>Similar to a table cell.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Grid Cell with Grid Item.</li>
+
+<li>Thinking every Grid Item occupies only one cell.</li>
+
+<li>Confusing Grid Cell with Grid Track.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Grid Cell?</li>
+
+<li>How is a Grid Cell created?</li>
+
+<li>Can one Grid Item occupy multiple Grid Cells?</li>
+
+<li>What is the smallest unit of a CSS Grid?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 3×3 Grid and count the Grid Cells.</li>
+
+<li>Create a Grid Item that occupies only one Grid Cell.</li>
+
+<li>Draw a Grid showing all Grid Cells.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+A Grid Cell is the smallest part of a CSS Grid and is created where a Row and a Column intersect.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="track">
+
+<h2>Grid Track</h2>
+
+<p>
+
+A <b>Grid Track</b> is the space between two adjacent Grid Lines.
+
+It can be either a <b>Row Track</b> (horizontal) or a <b>Column Track</b> (vertical).
+
+Whenever you create rows or columns using properties like <b>grid-template-columns</b> or <b>grid-template-rows</b>, you are actually creating Grid Tracks.
+
+</p>
+
+<h3>Diagram</h3>
+
+<pre>
+
+Column Line   Column Track   Column Line
+
+      │<------------------->│
+
+      │                     │
+
++------+---------------------+------+
+
+|                             |
+
+|         Grid Track          |
+
+|                             |
+
++------+---------------------+------+
+
+</pre>
+
+<h3>Types of Grid Track</h3>
+
+<table>
+
+<tr>
+
+<th>Type</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>Column Track</td>
+
+<td>Space between two Column Lines.</td>
+
+</tr>
+
+<tr>
+
+<td>Row Track</td>
+
+<td>Space between two Row Lines.</td>
+
+</tr>
+
+</table>
+
+<h3>Explanation</h3>
+
+<p>
+
+Suppose you create three columns using <b>grid-template-columns</b>.
+
+Each column is called a <b>Column Track</b>.
+
+Similarly, every row created using <b>grid-template-rows</b> becomes a <b>Row Track</b>.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+A Track is the actual usable space where Grid Cells are formed.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Track is the space between two Grid Lines.</li>
+
+<li>Can be a Row Track or Column Track.</li>
+
+<li>Created using grid-template-columns and grid-template-rows.</li>
+
+<li>Contains one or more Grid Cells.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Track with Grid Line.</li>
+
+<li>Thinking Track and Cell are the same.</li>
+
+<li>Ignoring the difference between Row Track and Column Track.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Grid Track?</li>
+
+<li>How many types of Grid Tracks are there?</li>
+
+<li>What creates a Grid Track?</li>
+
+<li>What is the difference between a Track and a Grid Line?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create four Column Tracks.</li>
+
+<li>Create three Row Tracks.</li>
+
+<li>Identify the Row Tracks and Column Tracks in a Grid.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+A Grid Track is the space between two adjacent Grid Lines. It can be a Row Track or a Column Track and forms the basic structure of a CSS Grid Layout.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="template">
+
+<h2>grid-template-columns</h2>
+
+<p>
+
+The <b>grid-template-columns</b> property defines the number and width of columns inside a Grid Container.
+
+Each value represents one column.
+
+You can specify fixed sizes, flexible sizes, percentages or use special Grid functions.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+grid-template-columns:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>px</td>
+
+<td>Fixed width columns.</td>
+
+</tr>
+
+<tr>
+
+<td>%</td>
+
+<td>Percentage based columns.</td>
+
+</tr>
+
+<tr>
+
+<td>auto</td>
+
+<td>Automatic column width.</td>
+
+</tr>
+
+<tr>
+
+<td>fr</td>
+
+<td>Flexible fraction unit.</td>
+
+</tr>
+
+<tr>
+
+<td>repeat()</td>
+
+<td>Repeats column values.</td>
+
+</tr>
+
+<tr>
+
+<td>minmax()</td>
+
+<td>Minimum and maximum width.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Every value you write creates one Grid Column.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates Grid Columns.</li>
+
+<li>Can use multiple value types.</li>
+
+<li>Supports responsive layouts.</li>
+
+<li>One of the most important Grid properties.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The grid-template-columns property controls the number and width of Grid Columns.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="px">
+
+<h2>px (Pixel Value)</h2>
+
+<p>
+
+The <b>px</b> value creates columns with a fixed width.
+
+Every column keeps the exact width you specify regardless of the screen size.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+grid-template-columns:200px 150px 250px;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++---------+------+-----------+
+
+| 200px   |150px |  250px    |
+
++---------+------+-----------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser creates three columns.
+
+The first column is 200px wide, the second is 150px and the third is 250px.
+
+These widths remain fixed.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Pixel values never stretch automatically.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Fixed width.</li>
+
+<li>Easy to understand.</li>
+
+<li>Does not resize automatically.</li>
+
+<li>Useful for fixed layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using large pixel values on mobile devices.</li>
+
+<li>Expecting responsive behavior.</li>
+
+<li>Ignoring screen width.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a pixel value?</li>
+
+<li>Is px responsive?</li>
+
+<li>When should px be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three columns using px.</li>
+
+<li>Create a 250px sidebar.</li>
+
+<li>Compare px and fr.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Pixel values create fixed-width Grid Columns.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="percentage">
+
+<h2>% (Percentage Value)</h2>
+
+<p>
+
+The <b>%</b> value creates Grid Columns based on the width of the parent container.
+
+As the container size changes, the column width also changes.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+grid-template-columns:25% 50% 25%;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++-------+---------------+-------+
+
+| 25%   |      50%      | 25%   |
+
++-------+---------------+-------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The first column occupies 25% of the container width, the second occupies 50% and the third occupies 25%.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Percentage values automatically adjust according to the container width.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Responsive width.</li>
+
+<li>Based on parent width.</li>
+
+<li>Automatically resizes.</li>
+
+<li>Useful for fluid layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Total percentage exceeding 100%.</li>
+
+<li>Mixing incorrect percentage values.</li>
+
+<li>Ignoring parent width.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>How do percentage columns work?</li>
+
+<li>Are percentage columns responsive?</li>
+
+<li>What happens if percentages exceed 100%?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 20%-60%-20% Grid.</li>
+
+<li>Create a two-column responsive layout.</li>
+
+<li>Compare px and %.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Percentage values create responsive Grid Columns based on the parent container.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="auto">
+
+<h2>auto</h2>
+
+<p>
+
+The <b>auto</b> value automatically calculates the width of a Grid Column based on the available space and content.
+
+The browser decides the most suitable width.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+grid-template-columns:auto auto auto;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++---------+-----------+----------+
+
+|  Auto   |   Auto    |   Auto   |
+
++---------+-----------+----------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Each column automatically adjusts its width according to the available space and its content.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The auto value is useful when the content size is unknown.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Automatic sizing.</li>
+
+<li>Content-based width.</li>
+
+<li>Flexible layout.</li>
+
+<li>Simple to use.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting equal column widths.</li>
+
+<li>Ignoring content size.</li>
+
+<li>Confusing auto with fr.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is auto in Grid?</li>
+
+<li>Who decides the width?</li>
+
+<li>Difference between auto and fr?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three auto columns.</li>
+
+<li>Observe how different text affects the width.</li>
+
+<li>Compare auto and px.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The auto value automatically determines the width of Grid Columns based on content and available space.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="fr">
+
+<h2>fr (Fraction Unit)</h2>
+
+<p>
+
+The <b>fr (Fraction)</b> unit is a special CSS Grid unit used to divide the available space into equal or proportional parts.
+
+Instead of specifying fixed widths, the browser automatically distributes the remaining space according to the <b>fr</b> values.
+
+It is the most commonly used unit in CSS Grid because it creates responsive layouts.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+grid-template-columns:1fr 1fr 1fr;
+
+}
+
+</pre>
+
+<h3>Example 1</h3>
+
+<pre>
+
+grid-template-columns:1fr 1fr 1fr;
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++-------------+-------------+-------------+
+
+|    1fr      |    1fr      |    1fr      |
+
++-------------+-------------+-------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The available width is divided into three equal parts.
+
+Each column receives one fraction of the available space.
+
+</p>
+
+<h3>Example 2</h3>
+
+<pre>
+
+grid-template-columns:1fr 2fr 1fr;
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++---------+-------------------+---------+
+
+|  1fr    |       2fr         |  1fr    |
+
++---------+-------------------+---------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The second column receives twice as much space as the first and third columns.
+
+The ratio becomes <b>1 : 2 : 1</b>.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The fr unit automatically uses the remaining free space after fixed-size columns are calculated.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Most commonly used Grid unit.</li>
+
+<li>Creates responsive layouts.</li>
+
+<li>Distributes remaining space.</li>
+
+<li>Supports proportional sizing.</li>
+
+<li>Works better than percentages in many layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing fr with percentage.</li>
+
+<li>Thinking 2fr means 200%.</li>
+
+<li>Ignoring fixed-width columns.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the fr unit?</li>
+
+<li>What is the difference between fr and %?</li>
+
+<li>What does 1fr 2fr 1fr mean?</li>
+
+<li>Why is fr preferred in Grid?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 1fr 1fr 1fr Grid.</li>
+
+<li>Create a 1fr 2fr 1fr layout.</li>
+
+<li>Create a dashboard using fr units.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The fr unit divides the available space proportionally and is the most popular sizing unit in CSS Grid.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="repeat">
+
+<h2>repeat()</h2>
+
+<p>
+
+The <b>repeat()</b> function is used to repeat the same column or row values multiple times.
+
+Instead of writing the same value repeatedly, repeat() makes the code shorter, cleaner and easier to maintain.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+grid-template-columns:repeat(count,value);
+
+</pre>
+
+<h3>Example 1</h3>
+
+<pre>
+
+grid-template-columns:repeat(3,1fr);
+
+</pre>
+
+<h3>Equivalent Code</h3>
+
+<pre>
+
+grid-template-columns:1fr 1fr 1fr;
+
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+
+grid-template-columns:repeat(4,150px);
+
+</pre>
+
+<h3>Equivalent Code</h3>
+
+<pre>
+
+grid-template-columns:150px 150px 150px 150px;
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser repeats the specified value the required number of times automatically.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+repeat() makes Grid code much shorter and easier to read.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Reduces repetitive code.</li>
+
+<li>Easy to maintain.</li>
+
+<li>Supports any Grid unit.</li>
+
+<li>Commonly used with fr.</li>
+
+<li>Improves code readability.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using incorrect repeat syntax.</li>
+
+<li>Forgetting the comma.</li>
+
+<li>Confusing repeat() with loops.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is repeat()?</li>
+
+<li>Why should repeat() be used?</li>
+
+<li>Can repeat() work with fr?</li>
+
+<li>Write the syntax of repeat().</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create four equal Grid Columns using repeat().</li>
+
+<li>Create six 100px columns using repeat().</li>
+
+<li>Compare repeat() with manual values.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The repeat() function repeats Grid values automatically and makes Grid layouts cleaner and easier to maintain.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="minmax">
+
+<h2>minmax()</h2>
+
+<p>
+
+The <b>minmax()</b> function specifies the minimum and maximum size of a Grid Column or Row.
+
+It allows the browser to create responsive layouts by preventing columns from becoming too small or too large.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+grid-template-columns:minmax(minimum,maximum);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+grid-template-columns:
+
+repeat(3,minmax(200px,1fr));
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Each column will always be at least <b>200px</b> wide.
+
+If extra space is available, the columns expand up to <b>1fr</b>.
+
+This creates a responsive Grid without breaking the layout.
+
+</p>
+
+<h3>Output</h3>
+
+<pre>
+
+Minimum Width → 200px
+
+Maximum Width → 1fr
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+minmax() is widely used for responsive card layouts and photo galleries.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Defines minimum and maximum size.</li>
+
+<li>Creates responsive layouts.</li>
+
+<li>Commonly used with repeat().</li>
+
+<li>Prevents columns from becoming too small.</li>
+
+<li>One of the most useful Grid functions.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using the maximum value smaller than the minimum.</li>
+
+<li>Confusing minmax() with media queries.</li>
+
+<li>Ignoring responsive behavior.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is minmax()?</li>
+
+<li>Why is minmax() useful?</li>
+
+<li>Can minmax() be used with repeat()?</li>
+
+<li>What happens when extra space is available?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create responsive cards using minmax().</li>
+
+<li>Combine repeat() and minmax().</li>
+
+<li>Create a responsive photo gallery.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The minmax() function defines the minimum and maximum size of Grid Tracks, making layouts responsive and flexible.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="rows">
+
+<h2>grid-template-rows</h2>
+
+<p>
+
+The <b>grid-template-rows</b> property defines the number and height of rows inside a Grid Container.
+
+Each value represents one Grid Row.
+
+You can create fixed-height rows, flexible rows, percentage-based rows or responsive rows using special Grid functions.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+grid-template-rows:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>px</td>
+
+<td>Creates fixed-height rows.</td>
+
+</tr>
+
+<tr>
+
+<td>%</td>
+
+<td>Creates percentage-based rows.</td>
+
+</tr>
+
+<tr>
+
+<td>auto</td>
+
+<td>Automatically calculates row height.</td>
+
+</tr>
+
+<tr>
+
+<td>fr</td>
+
+<td>Creates flexible rows.</td>
+
+</tr>
+
+<tr>
+
+<td>repeat()</td>
+
+<td>Repeats row values.</td>
+
+</tr>
+
+<tr>
+
+<td>minmax()</td>
+
+<td>Creates responsive row heights.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Every value creates one Grid Row.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates Grid Rows.</li>
+
+<li>Supports fixed and responsive heights.</li>
+
+<li>Works exactly like grid-template-columns.</li>
+
+<li>One of the core Grid properties.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The grid-template-rows property controls the number and height of Grid Rows.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rowpx">
+
+<h2>px (Pixel Value)</h2>
+
+<p>
+
+The <b>px</b> value creates rows with a fixed height.
+
+Every row keeps the exact height you specify.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+grid-template-rows:120px 180px 100px;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++----------------------+
+
+|      120px Row       |
+
++----------------------+
+
+|      180px Row       |
+
++----------------------+
+
+|      100px Row       |
+
++----------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser creates three rows.
+
+The first row is 120px high, the second row is 180px high and the third row is 100px high.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Pixel values always create fixed-height rows.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Fixed row height.</li>
+
+<li>Easy to control.</li>
+
+<li>Not responsive.</li>
+
+<li>Useful for dashboards.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using large fixed heights on small screens.</li>
+
+<li>Expecting automatic resizing.</li>
+
+<li>Ignoring responsive design.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does px do in grid-template-rows?</li>
+
+<li>Are pixel rows responsive?</li>
+
+<li>When should pixel values be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three rows using px values.</li>
+
+<li>Create a fixed-height dashboard layout.</li>
+
+<li>Compare px and fr rows.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Pixel values create Grid Rows with fixed heights.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rowpercentage">
+
+<h2>% (Percentage Value)</h2>
+
+<p>
+
+The <b>%</b> value creates rows whose height depends on the height of the Grid Container.
+
+As the container height changes, the row height also changes.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+height:600px;
+
+grid-template-rows:20% 60% 20%;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++----------------------+
+
+|        20%           |
+
++----------------------+
+
+|        60%           |
+
++----------------------+
+
+|        20%           |
+
++----------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The first row occupies 20% of the container height, the second occupies 60% and the third occupies the remaining 20%.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Percentage values work correctly only when the container has a defined height.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Responsive row height.</li>
+
+<li>Depends on parent height.</li>
+
+<li>Automatically adjusts.</li>
+
+<li>Useful for full-screen layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using percentages without setting container height.</li>
+
+<li>Total percentage exceeding 100%.</li>
+
+<li>Confusing percentage with fr.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>How do percentage rows work?</li>
+
+<li>Do percentage rows require a fixed container height?</li>
+
+<li>Are percentage rows responsive?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 20%-60%-20% Grid.</li>
+
+<li>Create a full-screen Grid Layout.</li>
+
+<li>Compare percentage rows with pixel rows.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Percentage values create responsive Grid Rows based on the height of the parent container.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rowauto">
+
+<h2>auto</h2>
+
+<p>
+
+The <b>auto</b> value automatically calculates the height of each row based on its content.
+
+The browser decides the most suitable row height.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+grid-template-rows:auto auto auto;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++----------------------+
+
+|      Auto Row        |
+
++----------------------+
+
+|   Taller Auto Row    |
+
+|   More Content       |
+
++----------------------+
+
+|      Auto Row        |
+
++----------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Each row automatically adjusts according to the amount of content inside it.
+
+Rows with more content become taller.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The auto value is useful when the amount of content is unknown.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Automatic row height.</li>
+
+<li>Content-based sizing.</li>
+
+<li>No fixed height required.</li>
+
+<li>Simple and flexible.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting equal row heights.</li>
+
+<li>Confusing auto with fr.</li>
+
+<li>Ignoring content size.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does auto do in grid-template-rows?</li>
+
+<li>Who decides the row height?</li>
+
+<li>Difference between auto and px?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three auto rows.</li>
+
+<li>Add different amounts of content.</li>
+
+<li>Observe how row heights change.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The auto value automatically adjusts Grid Row height according to the content.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="rowfr">
+
+<h2>fr (Fraction Unit)</h2>
+
+<p>
+
+The <b>fr (Fraction)</b> unit divides the available height of the Grid Container into equal or proportional parts.
+
+Instead of specifying fixed heights, the browser automatically distributes the remaining height among the rows according to their <b>fr</b> values.
+
+It is one of the most useful units for creating responsive Grid layouts.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+grid-template-rows:1fr 1fr 1fr;
+
+}
+
+</pre>
+
+<h3>Example 1</h3>
+
+<pre>
+
+grid-template-rows:1fr 1fr 1fr;
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++----------------------+
+
+|        1fr           |
+
++----------------------+
+
+|        1fr           |
+
++----------------------+
+
+|        1fr           |
+
++----------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The available height is divided equally into three rows.
+
+Each row receives one equal fraction of the available height.
+
+</p>
+
+<h3>Example 2</h3>
+
+<pre>
+
+grid-template-rows:1fr 2fr 1fr;
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++----------------------+
+
+|        1fr           |
+
++----------------------+
+
+|        2fr           |
+
+|                      |
+
++----------------------+
+
+|        1fr           |
+
++----------------------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The second row receives twice as much height as the first and third rows.
+
+The height ratio becomes <b>1 : 2 : 1</b>.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The fr unit distributes only the remaining available space after fixed-size rows are calculated.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates flexible row heights.</li>
+
+<li>Automatically distributes remaining height.</li>
+
+<li>Supports proportional sizing.</li>
+
+<li>Ideal for responsive layouts.</li>
+
+<li>Most commonly used Grid unit.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking 2fr means 200%.</li>
+
+<li>Confusing fr with percentage values.</li>
+
+<li>Ignoring fixed-height rows.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the fr unit?</li>
+
+<li>What does 1fr 2fr 1fr mean?</li>
+
+<li>Why is fr preferred over percentage?</li>
+
+<li>Does fr use remaining space?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create three equal rows using fr.</li>
+
+<li>Create a 1fr 3fr 1fr layout.</li>
+
+<li>Compare fr and %.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The fr unit divides the available height proportionally and is the most flexible sizing unit in CSS Grid.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rowrepeat">
+
+<h2>repeat()</h2>
+
+<p>
+
+The <b>repeat()</b> function repeats the same row value multiple times.
+
+Instead of writing identical values repeatedly, you can use repeat() to make your Grid code shorter and easier to maintain.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+grid-template-rows:repeat(count,value);
+
+</pre>
+
+<h3>Example 1</h3>
+
+<pre>
+
+grid-template-rows:repeat(3,150px);
+
+</pre>
+
+<h3>Equivalent Code</h3>
+
+<pre>
+
+grid-template-rows:150px 150px 150px;
+
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+
+grid-template-rows:repeat(4,1fr);
+
+</pre>
+
+<h3>Equivalent Code</h3>
+
+<pre>
+
+grid-template-rows:1fr 1fr 1fr 1fr;
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser automatically repeats the specified value the required number of times.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+repeat() makes Grid code cleaner and reduces repetition.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Shortens Grid code.</li>
+
+<li>Supports any Grid unit.</li>
+
+<li>Easy to maintain.</li>
+
+<li>Commonly used with fr.</li>
+
+<li>Improves readability.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting the comma.</li>
+
+<li>Using incorrect syntax.</li>
+
+<li>Thinking repeat() is a programming loop.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is repeat()?</li>
+
+<li>Why should repeat() be used?</li>
+
+<li>Can repeat() be used with fr?</li>
+
+<li>Write the syntax of repeat().</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create five equal rows using repeat().</li>
+
+<li>Create four 120px rows.</li>
+
+<li>Compare repeat() with manual values.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The repeat() function automatically repeats Grid Row values and keeps the code clean.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rowminmax">
+
+<h2>minmax()</h2>
+
+<p>
+
+The <b>minmax()</b> function defines the minimum and maximum height of a Grid Row.
+
+It prevents rows from becoming too small or too large and is widely used in responsive Grid layouts.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+grid-template-rows:minmax(minimum,maximum);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+grid-template-rows:
+
+repeat(3,minmax(100px,1fr));
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Each row will always have a minimum height of <b>100px</b>.
+
+If extra space is available, the rows expand up to <b>1fr</b>.
+
+</p>
+
+<h3>Output</h3>
+
+<pre>
+
+Minimum Height → 100px
+
+Maximum Height → 1fr
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+minmax() is commonly used in responsive dashboards and card layouts.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Defines minimum and maximum row height.</li>
+
+<li>Creates responsive layouts.</li>
+
+<li>Works well with repeat().</li>
+
+<li>Prevents rows from collapsing.</li>
+
+<li>Supports all CSS length units.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using a maximum value smaller than the minimum.</li>
+
+<li>Confusing minmax() with media queries.</li>
+
+<li>Ignoring responsive behavior.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is minmax()?</li>
+
+<li>Why is minmax() useful?</li>
+
+<li>Can minmax() be used with repeat()?</li>
+
+<li>What happens when extra space is available?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create responsive rows using minmax().</li>
+
+<li>Combine repeat() and minmax().</li>
+
+<li>Create a dashboard layout using minmax().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The minmax() function defines the minimum and maximum height of Grid Rows, making layouts responsive and flexible.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="gap">
+
+<h2>gap</h2>
+
+<p>
+
+The <b>gap</b> property is used to create spacing between Grid Rows and Grid Columns at the same time.
+
+Instead of adding margins to individual Grid Items, the gap property creates equal spacing automatically.
+
+It is the recommended way to create space in CSS Grid Layouts.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+gap:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr 1fr;
+
+gap:20px;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------+     +------+     +------+
+
+|      |     |      |     |      |
+
++------+     +------+     +------+
+
+      20px Gap
+
++------+     +------+     +------+
+
+|      |     |      |     |      |
+
++------+     +------+     +------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser automatically creates <b>20px</b> spacing between every Grid Row and Grid Column.
+
+No margin is required on individual Grid Items.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The gap property replaces the older <b>grid-gap</b> property.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates spacing between rows and columns.</li>
+
+<li>Works only inside Grid and Flex layouts.</li>
+
+<li>No need to use margins.</li>
+
+<li>Creates equal spacing automatically.</li>
+
+<li>Cleaner than using margin.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using margin instead of gap.</li>
+
+<li>Thinking gap adds outer spacing.</li>
+
+<li>Using gap without display:grid.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is gap?</li>
+
+<li>What is the difference between gap and margin?</li>
+
+<li>Can gap work in Flexbox?</li>
+
+<li>What replaced grid-gap?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid using gap:20px.</li>
+
+<li>Create a photo gallery with equal spacing.</li>
+
+<li>Compare margin and gap.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The gap property creates equal spacing between Grid Rows and Grid Columns automatically.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rowgap">
+
+<h2>row-gap</h2>
+
+<p>
+
+The <b>row-gap</b> property creates spacing only between Grid Rows.
+
+It does not affect the spacing between Grid Columns.
+
+Use this property when you need vertical spacing only.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+row-gap:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+row-gap:30px;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------+  +------+
+
+|      |  |      |
+
++------+  +------+
+
+      ↑
+
+    30px
+
+      ↓
+
++------+  +------+
+
+|      |  |      |
+
++------+  +------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Only the vertical spacing between Grid Rows becomes <b>30px</b>.
+
+The horizontal spacing between columns remains unchanged.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Use row-gap when you only need vertical spacing.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works only between rows.</li>
+
+<li>Creates vertical spacing.</li>
+
+<li>Does not affect columns.</li>
+
+<li>Works in Grid and Flex layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting horizontal spacing.</li>
+
+<li>Confusing row-gap with gap.</li>
+
+<li>Using margin instead.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is row-gap?</li>
+
+<li>Does row-gap affect columns?</li>
+
+<li>When should row-gap be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid with row-gap:40px.</li>
+
+<li>Compare row-gap and gap.</li>
+
+<li>Create a card layout with vertical spacing.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The row-gap property creates spacing only between Grid Rows.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="columngap">
+
+<h2>column-gap</h2>
+
+<p>
+
+The <b>column-gap</b> property creates spacing only between Grid Columns.
+
+It does not affect the spacing between Grid Rows.
+
+Use this property when you need horizontal spacing only.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+column-gap:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr 1fr;
+
+column-gap:25px;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
++------+     +------+     +------+
+
+|      |     |      |     |      |
+
++------+     +------+     +------+
+
+      25px      25px
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Only the horizontal spacing between Grid Columns becomes <b>25px</b>.
+
+The spacing between rows remains unchanged.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Use column-gap when you only need horizontal spacing.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works only between columns.</li>
+
+<li>Creates horizontal spacing.</li>
+
+<li>Does not affect rows.</li>
+
+<li>Works in Grid and Flex layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting vertical spacing.</li>
+
+<li>Confusing column-gap with gap.</li>
+
+<li>Using margin unnecessarily.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is column-gap?</li>
+
+<li>Does column-gap affect rows?</li>
+
+<li>Difference between gap and column-gap?</li>
+
+<li>When should column-gap be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid with column-gap:30px.</li>
+
+<li>Compare gap, row-gap and column-gap.</li>
+
+<li>Create a gallery with horizontal spacing.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The column-gap property creates spacing only between Grid Columns.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="gridcolumn">
+
+<h2>grid-column-start</h2>
+
+<p>
+
+The <b>grid-column-start</b> property specifies the Grid Line from which a Grid Item should start.
+
+Every Column Line has a number, and the Grid Item begins from the specified line.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+grid-column-start:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+grid-column-start:2;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+Column Lines
+
+1      2      3      4
+
+|------|------|------|
+
+       ↑
+
+ Item Starts Here
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The Grid Item starts from Column Line <b>2</b> and occupies the next available Grid Cell.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Column numbering always starts from <b>1</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Defines the starting Column Line.</li>
+
+<li>Works with Grid Line numbers.</li>
+
+<li>Used for Grid Item positioning.</li>
+
+<li>Often combined with grid-column-end.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Column numbers with Column Lines.</li>
+
+<li>Using invalid Grid Line numbers.</li>
+
+<li>Using it without a Grid Container.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is grid-column-start?</li>
+
+<li>Where does Column Line numbering begin?</li>
+
+<li>Can grid-column-start work alone?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Start a Grid Item from Column Line 3.</li>
+
+<li>Create three Grid Items with different starting positions.</li>
+
+<li>Observe how the Grid Item moves.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+grid-column-start defines the starting Column Line of a Grid Item.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="gridcolumnend">
+
+<h2>grid-column-end</h2>
+
+<p>
+
+The <b>grid-column-end</b> property specifies the Grid Line where a Grid Item should end.
+
+It determines how many Grid Columns the item will occupy.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+grid-column-end:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+grid-column-start:1;
+
+grid-column-end:3;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+1      2      3      4
+
+|------|------|------|
+
+|====== Grid Item ====|
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The Grid Item starts from Column Line <b>1</b> and ends at Column Line <b>3</b>, so it occupies two Grid Columns.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The ending Grid Line itself is not occupied. The Grid Item stops just before it.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Defines the ending Column Line.</li>
+
+<li>Controls column spanning.</li>
+
+<li>Works with Grid Line numbers.</li>
+
+<li>Usually used with grid-column-start.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking the ending line is included.</li>
+
+<li>Using an end value smaller than the start value.</li>
+
+<li>Confusing Grid Lines with Columns.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is grid-column-end?</li>
+
+<li>How many columns are occupied from line 1 to line 3?</li>
+
+<li>Does the ending line get occupied?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Span a Grid Item across two columns.</li>
+
+<li>Create a banner using grid-column-end.</li>
+
+<li>Compare start and end properties.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+grid-column-end defines where a Grid Item should stop horizontally.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="gridcolumnshorthand">
+
+<h2>grid-column (Shorthand)</h2>
+
+<p>
+
+The <b>grid-column</b> property is a shorthand property that combines <b>grid-column-start</b> and <b>grid-column-end</b> into a single declaration.
+
+Instead of writing two separate properties, you can write both values together.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+grid-column:start / end;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+grid-column:1 / 4;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+1      2      3      4
+
+|------|------|------|
+
+|======= Grid Item =======|
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The Grid Item starts from Column Line <b>1</b> and ends at Column Line <b>4</b>.
+
+It spans across three Grid Columns.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The slash ( <b>/</b> ) separates the starting and ending Grid Lines.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Shorthand property.</li>
+
+<li>Combines start and end values.</li>
+
+<li>Makes the code shorter.</li>
+
+<li>Commonly used in real projects.</li>
+
+<li>Easy to read and maintain.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting the slash (/).</li>
+
+<li>Using invalid Grid Line numbers.</li>
+
+<li>Confusing line numbers with column numbers.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is grid-column?</li>
+
+<li>Why is it called a shorthand property?</li>
+
+<li>What does grid-column:2 / 5 mean?</li>
+
+<li>Why is shorthand preferred?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid Item spanning three columns.</li>
+
+<li>Rewrite grid-column-start and grid-column-end using shorthand.</li>
+
+<li>Create a full-width banner using grid-column.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The grid-column property combines grid-column-start and grid-column-end into a single, clean declaration.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="gridrow">
+
+<h2>grid-row-start</h2>
+
+<p>
+
+The <b>grid-row-start</b> property specifies the Grid Line from which a Grid Item should start vertically.
+
+The browser places the Grid Item starting from the specified Row Line.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+grid-row-start:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+grid-row-start:2;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+1  +-----------+
+
+   |           |
+
+2  +-----------+
+
+      ▲
+
+ Item Starts Here
+
+3  +-----------+
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The Grid Item starts from <b>Row Line 2</b> and occupies the next available Grid Row.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Row numbering always starts from <b>1</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Defines the starting Row Line.</li>
+
+<li>Uses Grid Line numbers.</li>
+
+<li>Controls vertical placement.</li>
+
+<li>Usually combined with grid-row-end.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Row numbers with Row Lines.</li>
+
+<li>Using invalid Row Line numbers.</li>
+
+<li>Using it without a Grid Container.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is grid-row-start?</li>
+
+<li>Where does Row Line numbering begin?</li>
+
+<li>Can grid-row-start work alone?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Start a Grid Item from Row Line 3.</li>
+
+<li>Create three Grid Items with different starting rows.</li>
+
+<li>Observe how the Grid Item moves.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+grid-row-start defines the starting Row Line of a Grid Item.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="gridrowend">
+
+<h2>grid-row-end</h2>
+
+<p>
+
+The <b>grid-row-end</b> property specifies the Grid Line where a Grid Item should end vertically.
+
+It determines how many Grid Rows the item will occupy.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+grid-row-end:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+grid-row-start:1;
+
+grid-row-end:3;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+1  +-----------+
+
+   |           |
+
+   | Grid Item |
+
+2  |           |
+
+   +-----------+
+
+3
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The Grid Item starts from <b>Row Line 1</b> and ends at <b>Row Line 3</b>, so it occupies two Grid Rows.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The ending Row Line itself is not occupied.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Defines the ending Row Line.</li>
+
+<li>Controls row spanning.</li>
+
+<li>Uses Grid Line numbers.</li>
+
+<li>Works with grid-row-start.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking the ending line is included.</li>
+
+<li>Using an end value smaller than the start value.</li>
+
+<li>Confusing Row Lines with Grid Rows.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is grid-row-end?</li>
+
+<li>How many rows are occupied from line 1 to line 3?</li>
+
+<li>Does the ending line get occupied?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Span a Grid Item across two rows.</li>
+
+<li>Create a sidebar using grid-row-end.</li>
+
+<li>Compare start and end properties.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+grid-row-end defines where a Grid Item should stop vertically.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="gridrowshorthand">
+
+<h2>grid-row (Shorthand)</h2>
+
+<p>
+
+The <b>grid-row</b> property is a shorthand property that combines <b>grid-row-start</b> and <b>grid-row-end</b> into a single declaration.
+
+Instead of writing two separate properties, you can write both values together.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+grid-row:start / end;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.item{
+
+grid-row:1 / 4;
+
+}
+
+</pre>
+
+<h3>Output</h3>
+
+<pre>
+
+1  +-----------+
+
+   |           |
+
+   |           |
+
+2  |           |
+
+   | Grid Item |
+
+3  |           |
+
+   |           |
+
+4
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The Grid Item starts from <b>Row Line 1</b> and ends at <b>Row Line 4</b>, occupying three Grid Rows.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The slash (<b>/</b>) separates the starting and ending Row Lines.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Shorthand property.</li>
+
+<li>Combines start and end values.</li>
+
+<li>Reduces CSS code.</li>
+
+<li>Easy to read.</li>
+
+<li>Commonly used in real projects.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting the slash (/).</li>
+
+<li>Using invalid Row Line numbers.</li>
+
+<li>Confusing Row Lines with Grid Rows.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is grid-row?</li>
+
+<li>Why is it called a shorthand property?</li>
+
+<li>What does grid-row:2 / 5 mean?</li>
+
+<li>Why should shorthand be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Grid Item spanning three rows.</li>
+
+<li>Rewrite grid-row-start and grid-row-end using shorthand.</li>
+
+<li>Create a full-height sidebar using grid-row.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The grid-row property combines grid-row-start and grid-row-end into a single, clean declaration.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="gridproperties">
+
+<h2>Grid Alignment Properties</h2>
+
+<p>
+
+CSS Grid provides special alignment properties to control the position of Grid Items.
+
+Some properties align <b>all Grid Items</b>, while others align <b>only one Grid Item</b>.
+
+</p>
+
+<h3>Grid Alignment Properties</h3>
+
+<table>
+
+<tr>
+
+<th>Property</th>
+
+<th>Works On</th>
+
+</tr>
+
+<tr>
+
+<td>justify-items</td>
+
+<td>All Grid Items (Horizontal)</td>
+
+</tr>
+
+<tr>
+
+<td>justify-self</td>
+
+<td>Single Grid Item (Horizontal)</td>
+
+</tr>
+
+<tr>
+
+<td>align-items</td>
+
+<td>All Grid Items (Vertical)</td>
+
+</tr>
+
+<tr>
+
+<td>align-self</td>
+
+<td>Single Grid Item (Vertical)</td>
+
+</tr>
+
+<tr>
+
+<td>place-items</td>
+
+<td>All Grid Items (Horizontal + Vertical)</td>
+
+</tr>
+
+<tr>
+
+<td>place-self</td>
+
+<td>Single Grid Item (Horizontal + Vertical)</td>
+
+</tr>
+
+</table>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Grid Alignment Properties control the horizontal and vertical alignment of Grid Items.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="justifyitems">
+
+<h2>justify-items</h2>
+
+<p>
+
+The <b>justify-items</b> property aligns <b>all Grid Items horizontally</b> inside their Grid Cells.
+
+It affects every Grid Item at once.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+justify-items:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>start</td>
+
+<td>Aligns items to the left.</td>
+
+</tr>
+
+<tr>
+
+<td>end</td>
+
+<td>Aligns items to the right.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Centers all Grid Items horizontally.</td>
+
+</tr>
+
+<tr>
+
+<td>stretch</td>
+
+<td>Stretches Grid Items horizontally.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+justify-items affects every Grid Item inside the Grid Container.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works horizontally.</li>
+
+<li>Affects all Grid Items.</li>
+
+<li>Works inside Grid Cells.</li>
+
+<li>Default value is stretch.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+justify-items aligns all Grid Items horizontally.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="justifyself">
+
+<h2>justify-self</h2>
+
+<p>
+
+The <b>justify-self</b> property aligns <b>only one Grid Item horizontally</b> inside its Grid Cell.
+
+Unlike justify-items, it affects only the selected Grid Item.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+justify-self:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>start</td>
+
+<td>Aligns the item to the left.</td>
+
+</tr>
+
+<tr>
+
+<td>end</td>
+
+<td>Aligns the item to the right.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Centers the item horizontally.</td>
+
+</tr>
+
+<tr>
+
+<td>stretch</td>
+
+<td>Stretches the item horizontally.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+justify-self overrides justify-items for the selected Grid Item.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works horizontally.</li>
+
+<li>Affects only one Grid Item.</li>
+
+<li>Overrides justify-items.</li>
+
+<li>Works inside a Grid Cell.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+justify-self aligns only one Grid Item horizontally.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="alignitemsgrid">
+
+<h2>align-items</h2>
+
+<p>
+
+The <b>align-items</b> property aligns <b>all Grid Items vertically</b> inside their Grid Cells.
+
+It affects every Grid Item in the Grid Container.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+display:grid;
+
+align-items:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>start</td>
+
+<td>Aligns items at the top.</td>
+
+</tr>
+
+<tr>
+
+<td>end</td>
+
+<td>Aligns items at the bottom.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Centers items vertically.</td>
+
+</tr>
+
+<tr>
+
+<td>stretch</td>
+
+<td>Stretches items vertically.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The default value is stretch.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works vertically.</li>
+
+<li>Affects all Grid Items.</li>
+
+<li>Default value is stretch.</li>
+
+<li>Works inside Grid Cells.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+align-items aligns all Grid Items vertically.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="alignselfgrid">
+
+<h2>align-self</h2>
+
+<p>
+
+The <b>align-self</b> property aligns only one Grid Item vertically inside its Grid Cell.
+
+It overrides the align-items value for the selected Grid Item.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+align-self:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>start</td>
+
+<td>Aligns the item at the top.</td>
+
+</tr>
+
+<tr>
+
+<td>end</td>
+
+<td>Aligns the item at the bottom.</td>
+
+</tr>
+
+<tr>
+
+<td>center</td>
+
+<td>Centers the item vertically.</td>
+
+</tr>
+
+<tr>
+
+<td>stretch</td>
+
+<td>Stretches the item vertically.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+align-self affects only one Grid Item.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works vertically.</li>
+
+<li>Affects only one Grid Item.</li>
+
+<li>Overrides align-items.</li>
+
+<li>Works inside Grid Cells.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+align-self aligns only one Grid Item vertically.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="placeitems">
+
+<h2>place-items</h2>
+
+<p>
+
+The <b>place-items</b> property is a shorthand property for <b>align-items</b> and <b>justify-items</b>.
+
+It aligns all Grid Items both horizontally and vertically.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.container{
+
+place-items:center;
+
+}
+
+</pre>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Shorthand property.</li>
+
+<li>Aligns all Grid Items.</li>
+
+<li>Works horizontally and vertically.</li>
+
+<li>Reduces CSS code.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+place-items combines justify-items and align-items into one property.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="placeself">
+
+<h2>place-self</h2>
+
+<p>
+
+The <b>place-self</b> property is a shorthand property for <b>align-self</b> and <b>justify-self</b>.
+
+It aligns only one Grid Item both horizontally and vertically.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.item{
+
+place-self:center;
+
+}
+
+</pre>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Shorthand property.</li>
+
+<li>Affects one Grid Item.</li>
+
+<li>Works horizontally and vertically.</li>
+
+<li>Overrides parent alignment.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+place-self combines justify-self and align-self into one property.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="animation">
+
+<h2>Animation</h2>
+
+<p>
+
+The <b>animation</b> property is used to create movement and visual effects without using JavaScript.
+
+Animations can change the position, size, color, opacity, rotation and many other CSS properties over a period of time.
+
+CSS Animations work together with the <b>@keyframes</b> rule.
+
+</p>
+
+<h3>How Animation Works?</h3>
+
+<pre>
+
+Step 1 → Create @keyframes
+
+↓
+
+Step 2 → Apply animation properties
+
+↓
+
+Step 3 → Browser plays animation
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+An animation will not work unless an <b>@keyframes</b> rule is created.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>No JavaScript required.</li>
+
+<li>Works with @keyframes.</li>
+
+<li>Can animate multiple CSS properties.</li>
+
+<li>Improves user experience.</li>
+
+<li>Widely used in modern websites.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting to create @keyframes.</li>
+
+<li>Using an incorrect animation-name.</li>
+
+<li>Expecting animation without duration.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is CSS Animation?</li>
+
+<li>Which rule is required for animation?</li>
+
+<li>Can CSS Animation work without JavaScript?</li>
+
+<li>What can CSS Animation change?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a simple moving box.</li>
+
+<li>Create a color changing animation.</li>
+
+<li>Create a rotating square.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+CSS Animation creates movement and visual effects using CSS and @keyframes.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="animationname">
+
+<h2>animation-name</h2>
+
+<p>
+
+The <b>animation-name</b> property specifies which <b>@keyframes</b> animation should run.
+
+The value must exactly match the name used inside the <b>@keyframes</b> rule.
+
+Without <b>animation-name</b>, no animation will be played.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-name:move;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+@keyframes move{
+
+from{}
+
+to{}
+
+}
+
+.box{
+
+animation-name:move;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser searches for the <b>@keyframes move</b> rule and applies it to the selected element.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The animation name is case-sensitive.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Connects animation with @keyframes.</li>
+
+<li>Must match the keyframe name.</li>
+
+<li>Required for animation.</li>
+
+<li>Case-sensitive.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using the wrong keyframe name.</li>
+
+<li>Different spelling in @keyframes.</li>
+
+<li>Forgetting animation-name.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is animation-name?</li>
+
+<li>Can animation work without animation-name?</li>
+
+<li>Does animation-name match @keyframes?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an animation called slide.</li>
+
+<li>Apply animation-name to a box.</li>
+
+<li>Rename the animation and observe the result.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+animation-name specifies which @keyframes animation should run.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="animationduration">
+
+<h2>animation-duration</h2>
+
+<p>
+
+The <b>animation-duration</b> property specifies how long an animation takes to complete one cycle.
+
+The duration can be written in <b>seconds (s)</b> or <b>milliseconds (ms)</b>.
+
+Without a duration, the animation will not be visible because the default value is <b>0s</b>.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-duration:2s;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+animation-name:move;
+
+animation-duration:3s;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The animation completes one full cycle in <b>3 seconds</b>.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The default value of animation-duration is <b>0s</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Defines animation speed.</li>
+
+<li>Supports s and ms units.</li>
+
+<li>Default value is 0s.</li>
+
+<li>Required for visible animation.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting animation-duration.</li>
+
+<li>Using invalid time units.</li>
+
+<li>Confusing seconds and milliseconds.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is animation-duration?</li>
+
+<li>What is the default value?</li>
+
+<li>Which units are supported?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 5-second animation.</li>
+
+<li>Create a 500ms animation.</li>
+
+<li>Compare 1s and 3s animations.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+animation-duration defines how long an animation takes to complete one cycle.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="animationdelay">
+
+<h2>animation-delay</h2>
+
+<p>
+
+The <b>animation-delay</b> property specifies how long the browser should wait before starting an animation.
+
+During the delay period, the animation does not play.
+
+After the delay ends, the animation begins automatically.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-delay:2s;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+animation-name:move;
+
+animation-duration:3s;
+
+animation-delay:2s;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser waits for <b>2 seconds</b> before starting the animation.
+
+Once the waiting time is over, the animation runs normally.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+animation-delay accepts both positive and negative values.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Delays the animation start.</li>
+
+<li>Supports seconds and milliseconds.</li>
+
+<li>Accepts negative values.</li>
+
+<li>Useful for sequencing animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing delay with duration.</li>
+
+<li>Using invalid time values.</li>
+
+<li>Expecting delay to slow the animation.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is animation-delay?</li>
+
+<li>Can animation-delay be negative?</li>
+
+<li>Does delay change animation speed?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a 2-second delay.</li>
+
+<li>Create multiple animations with different delays.</li>
+
+<li>Observe the delayed animation start.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+animation-delay specifies how long the browser waits before starting an animation.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="timingfunction">
+
+<h2>animation-timing-function</h2>
+
+<p>
+
+The <b>animation-timing-function</b> property controls the speed curve of an animation.
+
+Instead of changing the total duration, it changes <b>how the speed varies</b> during the animation.
+
+Some animations start slowly, some end slowly, while others move at a constant speed.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-timing-function:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>ease</td>
+
+<td>Slow start, fast middle, slow end.</td>
+
+</tr>
+
+<tr>
+
+<td>linear</td>
+
+<td>Constant speed from start to end.</td>
+
+</tr>
+
+<tr>
+
+<td>ease-in</td>
+
+<td>Slow start, fast end.</td>
+
+</tr>
+
+<tr>
+
+<td>ease-out</td>
+
+<td>Fast start, slow end.</td>
+
+</tr>
+
+<tr>
+
+<td>ease-in-out</td>
+
+<td>Slow start, fast middle, slow end.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+animation-timing-function changes the speed curve, not the animation duration.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls animation speed.</li>
+
+<li>Does not change duration.</li>
+
+<li>Makes animations look natural.</li>
+
+<li>Works with every animation.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+animation-timing-function controls how fast or slow an animation moves during its execution.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="ease">
+
+<h2>ease</h2>
+
+<p>
+
+The <b>ease</b> value starts the animation slowly, speeds up in the middle and slows down again before finishing.
+
+It is the <b>default timing function</b> for CSS animations.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-timing-function:ease;
+
+}
+
+</pre>
+
+<h3>Speed Graph</h3>
+
+<pre>
+
+Slow
+
+↓
+
+████████████████
+
+      Fast
+
+████████████████
+
+↓
+
+Slow
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The animation begins gently, becomes faster during the middle part and finally slows down before reaching the end.
+
+This creates smooth and natural-looking movement.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Most website animations use the ease timing function.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default timing function.</li>
+
+<li>Natural movement.</li>
+
+<li>Smooth beginning and ending.</li>
+
+<li>Most commonly used.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing ease with ease-in-out.</li>
+
+<li>Expecting constant speed.</li>
+
+<li>Using ease for loading animations.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default animation timing function?</li>
+
+<li>How does ease work?</li>
+
+<li>When should ease be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a moving box using ease.</li>
+
+<li>Compare ease and linear.</li>
+
+<li>Observe the speed changes.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The ease value creates a smooth animation by slowing the beginning and ending while speeding up the middle.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="linear">
+
+<h2>linear</h2>
+
+<p>
+
+The <b>linear</b> value keeps the animation speed constant from the beginning to the end.
+
+The animation never speeds up or slows down.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-timing-function:linear;
+
+}
+
+</pre>
+
+<h3>Speed Graph</h3>
+
+<pre>
+
+████████████████████████
+
+Constant Speed
+
+████████████████████████
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Every part of the animation moves at the same speed.
+
+There is no acceleration or deceleration.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Linear is commonly used for infinite rotations and loading spinners.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Constant speed.</li>
+
+<li>No acceleration.</li>
+
+<li>No deceleration.</li>
+
+<li>Best for continuous animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using linear for button hover animations.</li>
+
+<li>Expecting smooth acceleration.</li>
+
+<li>Confusing linear with ease.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is linear?</li>
+
+<li>Does linear change speed?</li>
+
+<li>Where is linear commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a rotating loader using linear.</li>
+
+<li>Compare linear and ease.</li>
+
+<li>Create an infinite animation.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The linear value keeps the animation speed constant from start to finish.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="easein">
+
+<h2>ease-in</h2>
+
+<p>
+
+The <b>ease-in</b> value starts the animation slowly and gradually increases its speed.
+
+The animation finishes at its fastest speed.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-timing-function:ease-in;
+
+}
+
+</pre>
+
+<h3>Speed Graph</h3>
+
+<pre>
+
+Slow
+
+↓
+
+██████
+
+████████████████████
+
+Fast
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The animation begins gently and accelerates until it reaches the end.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+ease-in is useful when an object appears to gain momentum.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Slow start.</li>
+
+<li>Fast ending.</li>
+
+<li>Natural acceleration.</li>
+
+<li>Good for entering animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting a slow ending.</li>
+
+<li>Confusing ease-in with ease-out.</li>
+
+<li>Using it for exit animations.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>How does ease-in work?</li>
+
+<li>Where is ease-in commonly used?</li>
+
+<li>Difference between ease and ease-in?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an entering animation using ease-in.</li>
+
+<li>Compare ease-in and ease-out.</li>
+
+<li>Observe the acceleration.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The ease-in value starts slowly and accelerates towards the end.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="easeout">
+
+<h2>ease-out</h2>
+
+<p>
+
+The <b>ease-out</b> value starts the animation quickly and gradually slows it down before reaching the end.
+
+This creates the effect of an object losing speed naturally.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-timing-function:ease-out;
+
+}
+
+</pre>
+
+<h3>Speed Graph</h3>
+
+<pre>
+
+Fast
+
+████████████████████
+
+██████
+
+↓
+
+Slow
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The animation begins with a high speed and gradually slows down until it stops smoothly at the end.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+ease-out is commonly used for exit animations, modal closing effects and dropdown menus.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Fast start.</li>
+
+<li>Slow ending.</li>
+
+<li>Natural deceleration.</li>
+
+<li>Ideal for exit animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing ease-out with ease-in.</li>
+
+<li>Expecting acceleration.</li>
+
+<li>Using it for loading animations.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is ease-out?</li>
+
+<li>How does ease-out work?</li>
+
+<li>When should ease-out be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an exit animation using ease-out.</li>
+
+<li>Compare ease-in and ease-out.</li>
+
+<li>Observe the speed reduction.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The ease-out value starts the animation quickly and slows it down smoothly before finishing.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="easeinout">
+
+<h2>ease-in-out</h2>
+
+<p>
+
+The <b>ease-in-out</b> value starts the animation slowly, speeds up in the middle and slows down again before reaching the end.
+
+It produces one of the smoothest animation effects and is widely used in modern websites.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-timing-function:ease-in-out;
+
+}
+
+</pre>
+
+<h3>Speed Graph</h3>
+
+<pre>
+
+Slow
+
+↓
+
+██████
+
+████████████████
+
+██████
+
+↓
+
+Slow
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The animation accelerates after a slow start, reaches maximum speed in the middle and gradually slows down before ending.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+ease-in-out provides the most natural movement for UI animations.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Slow beginning.</li>
+
+<li>Fast middle.</li>
+
+<li>Slow ending.</li>
+
+<li>Very smooth animation.</li>
+
+<li>Perfect for UI interactions.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing it with ease.</li>
+
+<li>Using it when constant speed is required.</li>
+
+<li>Expecting linear motion.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>How does ease-in-out work?</li>
+
+<li>Difference between ease and ease-in-out?</li>
+
+<li>When should ease-in-out be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a button animation using ease-in-out.</li>
+
+<li>Compare ease and ease-in-out.</li>
+
+<li>Create a popup animation.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The ease-in-out value creates a smooth animation by slowing the beginning and ending while keeping the middle fast.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="iterationcount">
+
+<h2>animation-iteration-count</h2>
+
+<p>
+
+The <b>animation-iteration-count</b> property specifies how many times an animation should repeat.
+
+You can provide a specific number or use the <b>infinite</b> keyword to repeat the animation forever.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-iteration-count:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>Animation plays only once.</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Animation repeats two times.</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+
+<td>Animation repeats five times.</td>
+
+</tr>
+
+<tr>
+
+<td>infinite</td>
+
+<td>Animation repeats forever.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The default value is <b>1</b>, meaning the animation plays only once.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls repetition.</li>
+
+<li>Default value is 1.</li>
+
+<li>Supports numeric values.</li>
+
+<li>Supports infinite.</li>
+
+<li>Works with every animation.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+animation-iteration-count specifies how many times an animation should run.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="iterationnumber">
+
+<h2>Number Value</h2>
+
+<p>
+
+A numeric value tells the browser exactly how many times the animation should repeat.
+
+After completing the specified number of iterations, the animation stops automatically.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-iteration-count:3;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The animation plays three complete cycles and then stops.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Decimal values such as <b>2.5</b> are also allowed.
+
+The animation stops halfway through the final iteration.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Repeats a fixed number of times.</li>
+
+<li>Supports decimal values.</li>
+
+<li>Stops automatically.</li>
+
+<li>Useful for controlled animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using negative values.</li>
+
+<li>Expecting endless repetition.</li>
+
+<li>Confusing iteration count with duration.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>Can animation-iteration-count accept decimal values?</li>
+
+<li>What happens when the value is 3?</li>
+
+<li>Can negative values be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an animation that repeats five times.</li>
+
+<li>Create an animation that repeats 2.5 times.</li>
+
+<li>Observe when the animation stops.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+A numeric value repeats the animation the specified number of times before stopping.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="iterationinfinite">
+
+<h2>infinite</h2>
+
+<p>
+
+The <b>infinite</b> value makes the animation repeat forever until it is stopped by CSS or JavaScript.
+
+It is commonly used for loaders, rotating icons, scrolling text and background animations.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-iteration-count:infinite;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser continuously repeats the animation without stopping.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Infinite animations should be used carefully because too many continuous animations may affect performance.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Repeats forever.</li>
+
+<li>Never stops automatically.</li>
+
+<li>Perfect for loaders.</li>
+
+<li>Commonly used in modern UI.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using too many infinite animations.</li>
+
+<li>Ignoring performance.</li>
+
+<li>Using infinite when a fixed repetition is required.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does animation-iteration-count:infinite do?</li>
+
+<li>Where is infinite commonly used?</li>
+
+<li>Can infinite animations affect performance?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a rotating loader using infinite.</li>
+
+<li>Create an endlessly moving banner.</li>
+
+<li>Compare infinite and 3 iterations.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The infinite value repeats an animation continuously until it is stopped.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="animationdirection">
+
+<h2>animation-direction</h2>
+
+<p>
+
+The <b>animation-direction</b> property specifies the direction in which an animation should play.
+
+It controls whether the animation moves from beginning to end, end to beginning or alternates between both directions.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-direction:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>normal</td>
+
+<td>Plays from start to end.</td>
+
+</tr>
+
+<tr>
+
+<td>reverse</td>
+
+<td>Plays from end to start.</td>
+
+</tr>
+
+<tr>
+
+<td>alternate</td>
+
+<td>Plays forward then backward.</td>
+
+</tr>
+
+<tr>
+
+<td>alternate-reverse</td>
+
+<td>Starts backward then forward.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+animation-direction changes only the playing direction, not the speed or duration.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls animation direction.</li>
+
+<li>Supports four values.</li>
+
+<li>Works with iteration-count.</li>
+
+<li>Useful for smooth looping animations.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+animation-direction controls the direction in which an animation is played.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="normal">
+
+<h2>normal</h2>
+
+<p>
+
+The <b>normal</b> value plays the animation from the beginning to the end.
+
+This is the default value of the <b>animation-direction</b> property.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-direction:normal;
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+Start
+
+↓
+
+████████████
+
+↓
+
+End
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The animation always starts from the first keyframe and finishes at the last keyframe.
+
+If the animation repeats, it starts again from the beginning.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+normal is the default direction used by CSS animations.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>Starts from beginning.</li>
+
+<li>Ends at the last keyframe.</li>
+
+<li>Repeats from the beginning.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting reverse playback.</li>
+
+<li>Confusing normal with alternate.</li>
+
+<li>Ignoring repeated iterations.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default value of animation-direction?</li>
+
+<li>How does normal work?</li>
+
+<li>Where does the animation begin?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an animation using normal.</li>
+
+<li>Compare normal and reverse.</li>
+
+<li>Observe repeated iterations.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The normal value plays the animation from the first keyframe to the last keyframe.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="reverse">
+
+<h2>reverse</h2>
+
+<p>
+
+The <b>reverse</b> value plays the animation from the last keyframe to the first keyframe.
+
+Every iteration starts from the end and moves towards the beginning.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-direction:reverse;
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+End
+
+↓
+
+████████████
+
+↓
+
+Start
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser starts the animation from the final keyframe and plays it backwards until it reaches the first keyframe.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The keyframes are not changed. Only the playback direction changes.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Starts from the last keyframe.</li>
+
+<li>Ends at the first keyframe.</li>
+
+<li>Useful for reverse animations.</li>
+
+<li>Works with infinite iterations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking keyframes are reversed.</li>
+
+<li>Confusing reverse with alternate.</li>
+
+<li>Ignoring the playback direction.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is animation-direction:reverse?</li>
+
+<li>Where does the animation start?</li>
+
+<li>Does reverse modify keyframes?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a reverse animation.</li>
+
+<li>Compare reverse and normal.</li>
+
+<li>Create a reverse loading effect.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The reverse value plays the animation from the last keyframe to the first keyframe.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="alternate">
+
+<h2>alternate</h2>
+
+<p>
+
+The <b>alternate</b> value plays the animation forward during the first iteration and backward during the next iteration.
+
+The direction keeps alternating with every repetition.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-direction:alternate;
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+Iteration 1
+
+Start → End
+
+Iteration 2
+
+End → Start
+
+Iteration 3
+
+Start → End
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser automatically changes the animation direction after every iteration, creating a smooth back-and-forth effect.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+alternate is commonly used for floating, bouncing and swinging animations.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Alternates direction automatically.</li>
+
+<li>No sudden jump.</li>
+
+<li>Ideal for looping effects.</li>
+
+<li>Works best with infinite iterations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting the animation to restart every time.</li>
+
+<li>Confusing alternate with reverse.</li>
+
+<li>Using it without iteration-count.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>How does alternate work?</li>
+
+<li>Why is alternate useful?</li>
+
+<li>Which animations commonly use alternate?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a bouncing ball animation.</li>
+
+<li>Create a floating icon animation.</li>
+
+<li>Observe the alternating direction.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The alternate value plays the animation forward and backward in alternate iterations.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="alternatereverse">
+
+<h2>alternate-reverse</h2>
+
+<p>
+
+The <b>alternate-reverse</b> value is similar to alternate, but it starts by playing the animation in reverse.
+
+The next iteration plays forward, then backward again, and so on.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-direction:alternate-reverse;
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+Iteration 1
+
+End → Start
+
+Iteration 2
+
+Start → End
+
+Iteration 3
+
+End → Start
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser begins with reverse playback and automatically alternates the direction after every iteration.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+alternate-reverse is useful when the animation should begin from the final state.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Starts in reverse.</li>
+
+<li>Alternates every iteration.</li>
+
+<li>Creates smooth looping effects.</li>
+
+<li>Works well with infinite animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing alternate-reverse with reverse.</li>
+
+<li>Ignoring the first iteration direction.</li>
+
+<li>Expecting a fixed reverse animation.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>How does alternate-reverse work?</li>
+
+<li>Difference between alternate and alternate-reverse?</li>
+
+<li>Which direction is played first?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an animation using alternate-reverse.</li>
+
+<li>Compare alternate and alternate-reverse.</li>
+
+<li>Create a swinging animation.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The alternate-reverse value starts the animation in reverse and alternates the direction after every iteration.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="fillmode">
+
+<h2>animation-fill-mode</h2>
+
+<p>
+
+The <b>animation-fill-mode</b> property specifies how an element should look before the animation starts and after the animation finishes.
+
+Normally, when an animation ends, the element returns to its original CSS style.
+
+Using animation-fill-mode, you can control whether the first or last keyframe styles should remain applied.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-fill-mode:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>none</td>
+
+<td>Default behavior.</td>
+
+</tr>
+
+<tr>
+
+<td>forwards</td>
+
+<td>Keeps the last keyframe style.</td>
+
+</tr>
+
+<tr>
+
+<td>backwards</td>
+
+<td>Applies the first keyframe before animation starts.</td>
+
+</tr>
+
+<tr>
+
+<td>both</td>
+
+<td>Combines forwards and backwards.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+animation-fill-mode only affects the styles before the animation begins and after it finishes.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls animation state.</li>
+
+<li>Works before and after animation.</li>
+
+<li>Supports four values.</li>
+
+<li>Often used with animation-delay.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+animation-fill-mode controls the appearance of an element before and after an animation.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="none">
+
+<h2>none</h2>
+
+<p>
+
+The <b>none</b> value is the default value of the <b>animation-fill-mode</b> property.
+
+The element keeps its normal CSS style before the animation starts and returns to its original style after the animation finishes.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-fill-mode:none;
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+Original Style
+
+↓
+
+Animation
+
+↓
+
+Original Style
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser does not preserve any keyframe styles before or after the animation.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+This is the default behavior of every CSS animation.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>No style is preserved.</li>
+
+<li>Returns to original CSS.</li>
+
+<li>Simple animation behavior.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting the last keyframe to remain.</li>
+
+<li>Confusing none with forwards.</li>
+
+<li>Ignoring the original CSS.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default value of animation-fill-mode?</li>
+
+<li>What does none do?</li>
+
+<li>Does none keep the last keyframe?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an animation using none.</li>
+
+<li>Observe the element after animation ends.</li>
+
+<li>Compare none and forwards.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The none value restores the element to its original style after the animation ends.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="forwards">
+
+<h2>forwards</h2>
+
+<p>
+
+The <b>forwards</b> value keeps the styles of the last keyframe after the animation finishes.
+
+The element does not return to its original CSS style.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-fill-mode:forwards;
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+Original Style
+
+↓
+
+Animation
+
+↓
+
+Last Keyframe Remains
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+After completing the animation, the browser keeps the final keyframe styles instead of restoring the original styles.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+forwards is commonly used for fade-in and slide-in animations.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Keeps the final state.</li>
+
+<li>Does not return to the original style.</li>
+
+<li>Uses the last keyframe.</li>
+
+<li>Useful for UI animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting the animation to restart automatically.</li>
+
+<li>Confusing forwards with both.</li>
+
+<li>Ignoring the last keyframe.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does animation-fill-mode:forwards do?</li>
+
+<li>Which keyframe remains?</li>
+
+<li>Does the element return to its original style?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a fade-in animation using forwards.</li>
+
+<li>Create a slide animation that stays at the end.</li>
+
+<li>Compare forwards and none.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The forwards value keeps the last keyframe style after the animation finishes.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="backwards">
+
+<h2>backwards</h2>
+
+<p>
+
+The <b>backwards</b> value applies the styles of the first keyframe immediately, even before the animation starts.
+
+This is especially useful when an animation has a delay.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-fill-mode:backwards;
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+First Keyframe
+
+↓
+
+Delay
+
+↓
+
+Animation
+
+↓
+
+Original Style
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+During the animation delay, the browser displays the first keyframe styles instead of the original CSS styles.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+backwards is most useful when animation-delay is applied.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Applies the first keyframe immediately.</li>
+
+<li>Useful with animation-delay.</li>
+
+<li>Keeps the first keyframe during delay.</li>
+
+<li>Returns to the original style after animation.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting the last keyframe to remain.</li>
+
+<li>Using backwards without understanding delay.</li>
+
+<li>Confusing backwards with reverse.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is animation-fill-mode:backwards?</li>
+
+<li>When is backwards commonly used?</li>
+
+<li>Which keyframe is applied first?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an animation with a 3-second delay.</li>
+
+<li>Apply backwards and observe the result.</li>
+
+<li>Compare backwards and forwards.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The backwards value applies the first keyframe before the animation starts.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="both">
+
+<h2>both</h2>
+
+<p>
+
+The <b>both</b> value combines the behavior of <b>forwards</b> and <b>backwards</b>.
+
+The first keyframe is applied before the animation starts, and the last keyframe remains after the animation finishes.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-fill-mode:both;
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+First Keyframe
+
+↓
+
+Animation
+
+↓
+
+Last Keyframe Remains
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies the first keyframe during the delay and keeps the last keyframe after the animation ends.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+both is the most complete fill mode because it combines both behaviors.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Combines forwards and backwards.</li>
+
+<li>Applies the first keyframe before animation.</li>
+
+<li>Keeps the last keyframe after animation.</li>
+
+<li>Ideal for professional UI animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing both with alternate.</li>
+
+<li>Ignoring animation-delay.</li>
+
+<li>Expecting repeated iterations.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does animation-fill-mode:both do?</li>
+
+<li>Which two values does both combine?</li>
+
+<li>When should both be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an animation using both.</li>
+
+<li>Add animation-delay and observe the behavior.</li>
+
+<li>Compare all fill-mode values.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The both value applies the first keyframe before the animation starts and keeps the last keyframe after the animation finishes.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="playstate">
+
+<h2>animation-play-state</h2>
+
+<p>
+
+The <b>animation-play-state</b> property controls whether an animation is running or paused.
+
+It is commonly used to pause animations when the user hovers over an element or resumes them when needed.
+
+Unlike other animation properties, it does not restart the animation. It simply pauses and continues from the same position.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-play-state:value;
+
+}
+
+</pre>
+
+<h3>Available Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>running</td>
+
+<td>Animation plays normally.</td>
+
+</tr>
+
+<tr>
+
+<td>paused</td>
+
+<td>Animation pauses at its current position.</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The default value of animation-play-state is <b>running</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls play and pause.</li>
+
+<li>Default value is running.</li>
+
+<li>Does not restart animation.</li>
+
+<li>Useful for hover effects.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+animation-play-state controls whether an animation is playing or paused.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="running">
+
+<h2>running</h2>
+
+<p>
+
+The <b>running</b> value allows the animation to play normally.
+
+This is the default value of the animation-play-state property.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-play-state:running;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser continuously plays the animation according to the animation properties.
+
+If the animation was paused earlier, setting <b>running</b> resumes it from the same point.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+running does not restart the animation. It resumes playback.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>Animation keeps playing.</li>
+
+<li>Resumes paused animation.</li>
+
+<li>Does not reset animation.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Thinking running restarts the animation.</li>
+
+<li>Confusing running with animation-name.</li>
+
+<li>Using running unnecessarily.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the default value of animation-play-state?</li>
+
+<li>Does running restart the animation?</li>
+
+<li>What happens after changing paused to running?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an animation using running.</li>
+
+<li>Pause and resume the animation.</li>
+
+<li>Observe the resume behavior.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The running value allows the animation to play or resume normally.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="paused">
+
+<h2>paused</h2>
+
+<p>
+
+The <b>paused</b> value temporarily stops the animation at its current position.
+
+The animation remains frozen until the play state is changed back to <b>running</b>.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation-play-state:paused;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser freezes the animation exactly where it is.
+
+When the state changes back to <b>running</b>, the animation continues from the same position.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+paused is commonly used with the :hover pseudo-class.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Stops the animation temporarily.</li>
+
+<li>Does not reset animation.</li>
+
+<li>Works well with hover.</li>
+
+<li>Resumes from the same position.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Expecting the animation to restart.</li>
+
+<li>Confusing paused with animation-delay.</li>
+
+<li>Thinking paused removes the animation.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does animation-play-state:paused do?</li>
+
+<li>Where is paused commonly used?</li>
+
+<li>Does paused reset the animation?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Pause an animation on hover.</li>
+
+<li>Resume it after hover ends.</li>
+
+<li>Create a play/pause effect.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The paused value freezes the animation until it is resumed.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="animationshorthand">
+
+<h2>animation (Shorthand Property)</h2>
+
+<p>
+
+The <b>animation</b> property is a shorthand property that combines multiple animation properties into a single declaration.
+
+Instead of writing each property separately, you can define everything in one line.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+animation:name duration timing-function delay iteration-count direction fill-mode play-state;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+animation:slide 3s ease 1s infinite alternate forwards running;
+
+}
+
+</pre>
+
+<h3>Breakdown</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>slide</td>
+
+<td>animation-name</td>
+
+</tr>
+
+<tr>
+
+<td>3s</td>
+
+<td>animation-duration</td>
+
+</tr>
+
+<tr>
+
+<td>ease</td>
+
+<td>animation-timing-function</td>
+
+</tr>
+
+<tr>
+
+<td>1s</td>
+
+<td>animation-delay</td>
+
+</tr>
+
+<tr>
+
+<td>infinite</td>
+
+<td>animation-iteration-count</td>
+
+</tr>
+
+<tr>
+
+<td>alternate</td>
+
+<td>animation-direction</td>
+
+</tr>
+
+<tr>
+
+<td>forwards</td>
+
+<td>animation-fill-mode</td>
+
+</tr>
+
+<tr>
+
+<td>running</td>
+
+<td>animation-play-state</td>
+
+</tr>
+
+</table>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser reads each value in order and applies all animation settings using a single CSS property.
+
+This makes the code shorter, cleaner and easier to maintain.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The shorthand property is widely used in professional projects.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Combines all animation properties.</li>
+
+<li>Reduces CSS code.</li>
+
+<li>Improves readability.</li>
+
+<li>Easy to maintain.</li>
+
+<li>Commonly used in production websites.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Writing values in the wrong order.</li>
+
+<li>Forgetting the animation-name.</li>
+
+<li>Using invalid time values.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the animation shorthand property?</li>
+
+<li>Which properties does it combine?</li>
+
+<li>Why should shorthand be used?</li>
+
+<li>Write the syntax of animation shorthand.</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Convert individual animation properties into shorthand.</li>
+
+<li>Create a loading spinner using shorthand.</li>
+
+<li>Create a hover animation using shorthand.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The animation shorthand property combines all animation properties into one clean declaration.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="keyframes">
+
+<h2>@keyframes</h2>
+
+<p>
+
+The <b>@keyframes</b> rule is used to define the different stages of a CSS animation.
+
+It tells the browser what styles should be applied at different points during the animation.
+
+Without <b>@keyframes</b>, CSS animations cannot work.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+@keyframes animation-name{
+
+from{
+
+}
+
+to{
+
+}
+
+}
+
+</pre>
+
+<h3>OR</h3>
+
+<pre>
+
+@keyframes animation-name{
+
+0%{}
+
+25%{}
+
+50%{}
+
+75%{}
+
+100%{}
+
+}
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+@keyframes only defines the animation.
+
+To play it, you must use the <b>animation-name</b> property.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Required for every CSS Animation.</li>
+
+<li>Defines animation stages.</li>
+
+<li>Supports from/to and percentage values.</li>
+
+<li>Can animate multiple CSS properties.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+@keyframes defines how an animation changes over time.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="fromto">
+
+<h2>from &amp; to</h2>
+
+<p>
+
+The <b>from</b> and <b>to</b> keywords define the starting and ending states of an animation.
+
+<b>from</b> represents the beginning of the animation, while <b>to</b> represents the final stage.
+
+This method is best suited for simple animations with only two states.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+@keyframes move{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(300px);
+
+}
+
+}
+
+</pre>
+
+<h3>Animation Flow</h3>
+
+<pre>
+
+from (0%)
+
+↓
+
+Animation Starts
+
+↓
+
+to (100%)
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The element starts at <b>translateX(0)</b> and gradually moves to <b>translateX(300px)</b>.
+
+The browser automatically creates all intermediate frames.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The <b>from</b> keyword is exactly the same as <b>0%</b> and the <b>to</b> keyword is exactly the same as <b>100%</b>.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Simple animation syntax.</li>
+
+<li>Best for two-state animations.</li>
+
+<li>from = 0%.</li>
+
+<li>to = 100%.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using from without to.</li>
+
+<li>Forgetting animation-name.</li>
+
+<li>Thinking from and to are CSS properties.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the difference between from and to?</li>
+
+<li>Which percentages do from and to represent?</li>
+
+<li>When should from/to be used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a box moving from left to right.</li>
+
+<li>Create a fade-in animation using from and to.</li>
+
+<li>Create a scaling animation.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The from and to keywords define the beginning and ending states of an animation.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="percentagekeyframes">
+
+<h2>Percentage Method</h2>
+
+<p>
+
+Instead of using <b>from</b> and <b>to</b>, you can divide an animation into multiple stages using percentage values.
+
+This method provides greater control over the animation.
+
+Each percentage represents a specific point in time during the animation.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+@keyframes move{
+
+0%{}
+
+25%{}
+
+50%{}
+
+75%{}
+
+100%{}
+
+}
+
+</pre>
+
+<h3>Animation Timeline</h3>
+
+<pre>
+
+0%
+
+↓
+
+25%
+
+↓
+
+50%
+
+↓
+
+75%
+
+↓
+
+100%
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The browser automatically creates smooth transitions between each percentage.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Allows multiple animation stages.</li>
+
+<li>More flexible than from and to.</li>
+
+<li>Supports any percentage value.</li>
+
+<li>Perfect for complex animations.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The percentage method divides an animation into multiple controlled stages.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="zero">
+
+<h2>0%</h2>
+
+<p>
+
+The <b>0%</b> keyframe defines the starting point of the animation.
+
+It is exactly the same as using the <b>from</b> keyword.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+@keyframes move{
+
+0%{
+
+transform:translateX(0);
+
+}
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies these styles when the animation begins.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Beginning of animation.</li>
+
+<li>Same as from.</li>
+
+<li>Executed first.</li>
+
+<li>Defines initial styles.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+0% represents the beginning of the animation.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="twentyfive">
+
+<h2>25%</h2>
+
+<p>
+
+The <b>25%</b> keyframe represents one-quarter of the animation duration.
+
+The styles written here are applied after the first 25% of the animation has completed.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+25%{
+
+transform:translateX(100px);
+
+background:red;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When the animation reaches 25% of its duration, the browser applies these styles before continuing to the next stage.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>First quarter of animation.</li>
+
+<li>Intermediate stage.</li>
+
+<li>Useful for multi-step animations.</li>
+
+<li>Optional keyframe.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+25% represents the first quarter of the animation timeline.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="fifty">
+
+<h2>50%</h2>
+
+<p>
+
+The <b>50%</b> keyframe represents the middle of the animation.
+
+It is commonly used to create turning points or the highest point in an animation.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+50%{
+
+transform:scale(1.5);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies these styles when the animation reaches the halfway point.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Middle of animation.</li>
+
+<li>Common turning point.</li>
+
+<li>Useful for bounce effects.</li>
+
+<li>Optional keyframe.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+50% represents the middle stage of the animation.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="seventyfive">
+
+<h2>75%</h2>
+
+<p>
+
+The <b>75%</b> keyframe represents three-quarters of the animation duration.
+
+It is generally used to prepare the animation for its final state.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+75%{
+
+transform:rotate(180deg);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies these styles when the animation reaches 75% of its duration.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Three-quarter stage.</li>
+
+<li>Intermediate animation point.</li>
+
+<li>Useful for complex motion.</li>
+
+<li>Optional keyframe.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+75% represents the stage just before the animation finishes.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="hundred">
+
+<h2>100%</h2>
+
+<p>
+
+The <b>100%</b> keyframe defines the final state of the animation.
+
+It is exactly the same as using the <b>to</b> keyword.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+100%{
+
+transform:translateX(300px);
+
+opacity:1;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser applies these styles when the animation completes.
+
+If <b>animation-fill-mode:forwards</b> is used, these styles remain visible after the animation ends.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>End of animation.</li>
+
+<li>Same as to.</li>
+
+<li>Final animation state.</li>
+
+<li>Works with animation-fill-mode.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+100% represents the final stage of an animation.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="mediaqueries">
+
+<h2>Media Queries</h2>
+
+<p>
+
+A <b>Media Query</b> is used to apply different CSS styles based on the device's screen size, resolution or orientation.
+
+It is one of the most important features for creating <b>Responsive Websites</b>.
+
+Using Media Queries, the same website can automatically adjust its layout for mobiles, tablets, laptops and desktops.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+@media(condition){
+
+selector{
+
+property:value;
+
+}
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+@media(max-width:768px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</pre>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Browser Opens
+
+↓
+
+Checks Screen Width
+
+↓
+
+Condition True?
+
+↓
+
+Yes → Apply CSS
+
+↓
+
+No → Ignore CSS
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Media Queries only apply CSS when their condition becomes true.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates responsive websites.</li>
+
+<li>Applies CSS conditionally.</li>
+
+<li>Supports different devices.</li>
+
+<li>Works with width, height, orientation and resolution.</li>
+
+<li>Essential for modern web development.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting the @ symbol.</li>
+
+<li>Using incorrect breakpoints.</li>
+
+<li>Writing Media Queries in the wrong order.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Media Query?</li>
+
+<li>Why are Media Queries used?</li>
+
+<li>Can a website be responsive without Media Queries?</li>
+
+<li>Write the syntax of a Media Query.</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Media Query for mobile devices.</li>
+
+<li>Change the background color below 600px.</li>
+
+<li>Create a responsive Grid layout.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Media Queries apply CSS only when specific screen conditions are met, making websites responsive.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="maxwidth">
+
+<h2>max-width</h2>
+
+<p>
+
+The <b>max-width</b> Media Query applies CSS when the screen width is equal to or smaller than the specified value.
+
+It is mostly used for tablets and mobile devices.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+@media(max-width:768px){
+
+...
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+@media(max-width:768px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+If the screen width is <b>768px or less</b>, the browser applies the CSS inside the Media Query.
+
+If the width is greater than 768px, the browser ignores it.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+max-width is mainly used in the <b>Desktop First</b> approach.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works on smaller screens.</li>
+
+<li>Uses "less than or equal to".</li>
+
+<li>Common for mobile layouts.</li>
+
+<li>Very popular in responsive design.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing max-width with min-width.</li>
+
+<li>Writing breakpoints in the wrong order.</li>
+
+<li>Ignoring CSS specificity.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does max-width do?</li>
+
+<li>When is max-width used?</li>
+
+<li>What happens above 768px?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a mobile layout using max-width.</li>
+
+<li>Hide an element below 500px.</li>
+
+<li>Create a responsive navigation bar.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+max-width applies CSS when the screen width is equal to or smaller than the specified value.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="minwidth">
+
+<h2>min-width</h2>
+
+<p>
+
+The <b>min-width</b> Media Query applies CSS when the screen width is equal to or larger than the specified value.
+
+It is commonly used in the <b>Mobile First</b> approach.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+@media(min-width:768px){
+
+...
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+@media(min-width:768px){
+
+.container{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+If the screen width is <b>768px or greater</b>, the browser applies the CSS.
+
+If the screen is smaller, the Media Query is ignored.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+min-width is the preferred method for modern responsive websites.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works on larger screens.</li>
+
+<li>Uses "greater than or equal to".</li>
+
+<li>Used in Mobile First design.</li>
+
+<li>Recommended approach.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Mixing min-width and max-width incorrectly.</li>
+
+<li>Writing breakpoints randomly.</li>
+
+<li>Forgetting the base mobile CSS.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What does min-width do?</li>
+
+<li>Which design approach uses min-width?</li>
+
+<li>Difference between min-width and max-width?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a tablet layout using min-width.</li>
+
+<li>Create a desktop layout using min-width.</li>
+
+<li>Compare min-width and max-width.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+min-width applies CSS when the screen width is equal to or greater than the specified value.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="breakpoints">
+
+<h2>Common Breakpoints</h2>
+
+<p>
+
+A <b>Breakpoint</b> is a specific screen width where the layout changes to provide a better user experience.
+
+Different devices have different screen sizes, so developers use breakpoints to make websites responsive.
+
+</p>
+
+<h3>Common Breakpoints</h3>
+
+<table>
+
+<tr>
+
+<th>Device</th>
+
+<th>Screen Width</th>
+
+</tr>
+
+<tr>
+
+<td>Mobile</td>
+
+<td>0px - 575px</td>
+
+</tr>
+
+<tr>
+
+<td>Tablet</td>
+
+<td>576px - 767px</td>
+
+</tr>
+
+<tr>
+
+<td>Small Laptop</td>
+
+<td>768px - 991px</td>
+
+</tr>
+
+<tr>
+
+<td>Desktop</td>
+
+<td>992px - 1199px</td>
+
+</tr>
+
+<tr>
+
+<td>Large Desktop</td>
+
+<td>1200px and above</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+@media(max-width:575px){
+
+...
+
+}
+
+@media(min-width:768px){
+
+...
+
+}
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+These are the most commonly used breakpoints in responsive web development.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Breakpoints define screen ranges.</li>
+
+<li>Improve responsiveness.</li>
+
+<li>Used with Media Queries.</li>
+
+<li>Can be customized.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using too many breakpoints.</li>
+
+<li>Creating overlapping breakpoints.</li>
+
+<li>Ignoring tablet layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is a Breakpoint?</li>
+
+<li>Why are breakpoints used?</li>
+
+<li>Name common responsive breakpoints.</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create separate layouts for Mobile and Desktop.</li>
+
+<li>Add a breakpoint for Tablets.</li>
+
+<li>Create a responsive Grid using breakpoints.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Breakpoints define screen sizes where the website layout changes.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="mobilefirst">
+
+<h2>Mobile First</h2>
+
+<p>
+
+<b>Mobile First</b> is a responsive design approach where the website is designed for mobile devices first.
+
+After creating the mobile layout, additional styles are added for tablets, laptops and desktops using <b>min-width</b> Media Queries.
+
+</p>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Mobile CSS
+
+↓
+
+Tablet CSS
+
+↓
+
+Laptop CSS
+
+↓
+
+Desktop CSS
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+@media(min-width:768px){
+
+.container{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Google recommends the Mobile First approach because most users browse websites on mobile devices.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Starts with mobile layout.</li>
+
+<li>Uses min-width.</li>
+
+<li>Easy to scale upward.</li>
+
+<li>Recommended by Google.</li>
+
+<li>Modern development approach.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Writing desktop CSS first.</li>
+
+<li>Forgetting the base mobile styles.</li>
+
+<li>Using max-width with Mobile First.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Mobile First?</li>
+
+<li>Which Media Query is used in Mobile First?</li>
+
+<li>Why is Mobile First recommended?</li>
+
+<li>Who recommends Mobile First?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Mobile First layout.</li>
+
+<li>Add Tablet and Desktop breakpoints.</li>
+
+<li>Convert a desktop layout into Mobile First.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Mobile First means designing for mobile devices first and expanding the layout using min-width Media Queries.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="desktopfirst">
+
+<h2>Desktop First</h2>
+
+<p>
+
+<b>Desktop First</b> is a responsive design approach where the website is designed for desktop screens first.
+
+After creating the desktop layout, Media Queries with <b>max-width</b> are used to adjust the layout for tablets and mobile devices.
+
+</p>
+
+<h3>How It Works</h3>
+
+<pre>
+
+Desktop CSS
+
+↓
+
+Laptop CSS
+
+↓
+
+Tablet CSS
+
+↓
+
+Mobile CSS
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.container{
+
+grid-template-columns:1fr 1fr 1fr;
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Desktop First was commonly used before Mobile First became the standard approach.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Starts with desktop layout.</li>
+
+<li>Uses max-width.</li>
+
+<li>Scales down for smaller screens.</li>
+
+<li>Older responsive approach.</li>
+
+<li>Still used in some projects.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Mixing Desktop First and Mobile First.</li>
+
+<li>Writing Media Queries in the wrong order.</li>
+
+<li>Ignoring mobile optimization.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Desktop First?</li>
+
+<li>Which Media Query is used in Desktop First?</li>
+
+<li>Difference between Desktop First and Mobile First?</li>
+
+<li>Which approach is recommended today?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Desktop First layout.</li>
+
+<li>Convert a Mobile First layout into Desktop First.</li>
+
+<li>Compare both responsive approaches.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Desktop First means designing for desktop screens first and adapting the layout for smaller devices using max-width Media Queries.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="projects">
+
+<h2>Level 6 Mini Projects</h2>
+
+<p>
+
+Now it's time to apply everything you've learned in CSS Animations and Responsive Design.
+
+These projects are designed to improve your practical skills and help you build real-world websites.
+
+Try to complete each project without copying code.
+
+</p>
+
+<h3>Projects List</h3>
+
+<table>
+
+<tr>
+
+<th>No.</th>
+
+<th>Project Name</th>
+
+<th>Skills Used</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>Animated Loading Spinner</td>
+
+<td>Animation, Keyframes, Infinite</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Floating Card Animation</td>
+
+<td>Transform, Alternate, Ease-in-out</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>Responsive Landing Page</td>
+
+<td>Media Query, Grid, Flexbox</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>Animated Navigation Menu</td>
+
+<td>Transition, Animation, Hover</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+
+<td>Responsive Dashboard</td>
+
+<td>Grid, Media Query, Animation</td>
+
+</tr>
+
+</table>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Complete these projects without watching tutorials first.
+
+If you get stuck, then refer to your notes.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Use HTML and CSS only.</li>
+
+<li>Write clean and reusable code.</li>
+
+<li>Make every project responsive.</li>
+
+<li>Add animations wherever appropriate.</li>
+
+<li>Practice before moving to JavaScript.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>Why are projects important while learning CSS?</li>
+
+<li>What makes a website responsive?</li>
+
+<li>Which animation properties did you use?</li>
+
+<li>Which layout method did you prefer and why?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Tasks</h3>
+
+<ol>
+
+<li>Create an animated login page.</li>
+
+<li>Create a responsive portfolio homepage.</li>
+
+<li>Create a pricing section using Grid.</li>
+
+<li>Create an animated button collection.</li>
+
+<li>Create a responsive photo gallery.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+These mini projects help you combine Grid, Flexbox, Responsive Design and CSS Animations into real-world websites.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="congratulations">
+
+<h2>🎉 Congratulations!</h2>
+
+<p>
+
+Congratulations on completing <b>Level 6 – Advanced CSS</b>.
+
+You have successfully learned modern CSS techniques used by professional frontend developers.
+
+You are now capable of creating beautiful, responsive and animated websites.
+
+</p>
+
+<h3>What You Learned</h3>
+
+<ul>
+
+<li>Advanced Selectors</li>
+
+<li>Transforms</li>
+
+<li>Transitions</li>
+
+<li>CSS Grid Layout</li>
+
+<li>CSS Animations</li>
+
+<li>@keyframes</li>
+
+<li>Responsive Design</li>
+
+<li>Media Queries</li>
+
+<li>Mobile First Development</li>
+
+<li>Desktop First Development</li>
+
+</ul>
+
+<div class="note">
+
+<h3>⭐ Achievement Unlocked</h3>
+
+<p>
+
+You can now build modern responsive websites using only HTML and CSS.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>🚀 What's Next?</h3>
+
+<ul>
+
+<li>Start JavaScript.</li>
+
+<li>Learn DOM Manipulation.</li>
+
+<li>Learn ES6 Features.</li>
+
+<li>Build Interactive Projects.</li>
+
+<li>Move towards React.js.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💼 Before Moving to JavaScript</h3>
+
+<ol>
+
+<li>Revise all CSS Levels.</li>
+
+<li>Complete every Mini Project.</li>
+
+<li>Create one full responsive website.</li>
+
+<li>Understand Grid and Flexbox thoroughly.</li>
+
+<li>Practice animations regularly.</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>🏆 Final Challenge</h3>
+
+<ol>
+
+<li>Build a complete responsive Portfolio Website.</li>
+
+<li>Create an E-Commerce Landing Page.</li>
+
+<li>Create a Responsive Admin Dashboard.</li>
+
+<li>Create a Restaurant Website.</li>
+
+<li>Create your own Personal Brand Website.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Course Summary</h3>
+
+<p>
+
+You have completed all six levels of CSS, from basic styling to advanced layouts, animations and responsive design. You are now ready to begin learning JavaScript and build fully interactive web applications.
+
+</p>
+
+</div>
+
+</section>
+
+<div class="navigation">
+
+<a href="level5.html" class="btn">
+
+<i class="ri-arrow-left-line"></i>
+
+Previous Level
+
+</a>
+
+<a href="advance.html" class="btn">
+
+Advance CSS Properties
+
+<i class="ri-arrow-right-line"></i>
+
+</a>
+
+</div>
+
+<footer>
+
+<p>
+
+© 2026 On Time Tech Academy. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</body>
+</html>

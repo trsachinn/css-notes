@@ -1,0 +1,2834 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSS Level 4 | CSS Learning Path</title>
+
+<link rel="stylesheet" href="style2.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+
+
+</head>
+
+<body>
+
+<div class="main">
+
+<aside class="sidebar">
+
+<div class="top">
+
+<div class="logo">
+
+<h2>CSS3</h2>
+
+<p>Level 4</p>
+
+</div>
+
+<ul>
+
+<li><a href="#alpha" class="active">Alpha Channel</a></li>
+
+<li><a href="#opacity">Opacity Property</a></li>
+
+<li><a href="#transition">Transition Property</a></li>
+
+<li><a href="#transform">Transform Property</a></li>
+
+<li><a href="#translate">Translate()</a></li>
+
+<li><a href="#skew">Skew()</a></li>
+
+<li><a href="#shadow">Box Shadow</a></li>
+
+<li><a href="#filter">Filter Property</a></li>
+
+<li><a href="#background">Background Image</a></li>
+
+<li><a href="#bgsize">Background Size</a></li>
+
+<li><a href="#objectfit">Object-fit</a></li>
+
+<li><a href="#position">Position</a></li>
+
+<li><a href="#project">Cards Project</a></li>
+
+</ul>
+
+</div>
+
+<div class="back">
+<a href="#"><i class="ri-arrow-down-line"></i>Download Cheatsheet</a>
+
+
+<a href="cssnotes.html">
+
+<i class="ri-logout-box-line"></i>
+
+Back
+
+</a>
+
+</div>
+
+</aside>
+
+<div class="content">
+
+<header class="hero">
+
+<span class="badge">
+
+LEVEL 4
+
+</span>
+
+<h1>
+
+CSS Effects & Positioning
+
+</h1>
+
+<p>
+
+Learn Alpha Channel, Opacity, Transition, Transform, Shadows, Filters, Background Images, Positioning and build a modern Card Project.
+
+</p>
+
+</header>
+
+<section class="card" id="alpha">
+
+<h2>Alpha Channel in CSS</h2>
+
+<p>
+
+The <b>Alpha Channel</b> is used to control the transparency of a color.
+
+Instead of changing the opacity of an entire element, the Alpha Channel changes only the transparency of the color.
+
+It is commonly used with <b>RGBA()</b> and <b>HSLA()</b> color functions.
+
+</p>
+
+<h3>Syntax (RGBA)</h3>
+
+<pre>
+
+rgba(red, green, blue, alpha)
+
+</pre>
+
+<h3>Syntax (HSLA)</h3>
+
+<pre>
+
+hsla(hue, saturation, lightness, alpha)
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+background:rgba(255,0,0,.5);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The first three values define the color.
+
+The last value (Alpha) controls transparency.
+
+The Alpha value ranges from <b>0</b> to <b>1</b>.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Alpha Channel changes only the transparency of the color, not the entire element.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Alpha value ranges from 0 to 1.</li>
+
+<li>0 means fully transparent.</li>
+
+<li>1 means fully visible.</li>
+
+<li>Works with RGBA and HSLA.</li>
+
+<li>Perfect for overlays and glass effects.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using values greater than 1.</li>
+
+<li>Confusing Alpha Channel with Opacity.</li>
+
+<li>Using RGB instead of RGBA.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Alpha Channel?</li>
+
+<li>Which functions support Alpha Channel?</li>
+
+<li>What is the Alpha value range?</li>
+
+<li>Difference between Alpha Channel and Opacity?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a semi-transparent red box.</li>
+
+<li>Create a transparent blue background.</li>
+
+<li>Compare rgba() and rgb().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Alpha Channel controls the transparency of colors using RGBA() and HSLA() without affecting the entire element.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="opacity">
+
+<h2>Opacity Property</h2>
+
+<p>
+
+The <b>opacity</b> property controls the transparency of an entire HTML element.
+
+Unlike Alpha Channel, Opacity affects the complete element including its text, images and child elements.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+opacity:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card{
+
+opacity:.5;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser reduces the visibility of the entire element.
+
+Opacity values also range from <b>0</b> to <b>1</b>.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Opacity affects the whole element, whereas Alpha Channel affects only the color.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Value ranges from 0 to 1.</li>
+
+<li>0 means invisible.</li>
+
+<li>1 means fully visible.</li>
+
+<li>Affects child elements.</li>
+
+<li>Useful for hover effects.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using opacity when only background transparency is needed.</li>
+
+<li>Making text difficult to read.</li>
+
+<li>Using values outside the valid range.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Opacity Property?</li>
+
+<li>What is the valid opacity range?</li>
+
+<li>Difference between Opacity and Alpha Channel?</li>
+
+<li>Does Opacity affect child elements?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a card with 50% opacity.</li>
+
+<li>Create a hover effect using opacity.</li>
+
+<li>Compare opacity:.5 and rgba().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Opacity Property controls the transparency of an entire HTML element including all of its child elements.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="transition">
+
+<h2>Transition Property</h2>
+
+<p>
+
+The <b>transition</b> property is used to create smooth animations when the value of a CSS property changes.
+
+Without Transition, the change happens instantly.
+
+With Transition, the browser gradually changes the property over a specified duration.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+transition:property duration timing-function delay;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+button{
+
+background:red;
+
+transition:0.5s;
+
+}
+
+button:hover{
+
+background:black;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When the mouse moves over the button, the background color changes smoothly instead of changing instantly.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The shorthand transition property combines property, duration, timing-function and delay into one line.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates smooth animations.</li>
+
+<li>Works with hover and other state changes.</li>
+
+<li>Supports shorthand syntax.</li>
+
+<li>Improves User Experience.</li>
+
+<li>Can animate multiple properties.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Adding transition only inside :hover.</li>
+
+<li>Using very long durations.</li>
+
+<li>Trying to animate unsupported properties.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Transition Property?</li>
+
+<li>Why is Transition used?</li>
+
+<li>What are the four transition values?</li>
+
+<li>Can multiple properties be animated?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a smooth button hover effect.</li>
+
+<li>Animate the width of a div.</li>
+
+<li>Create a card hover animation using transition.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Transition Property creates smooth animations whenever a CSS property changes.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="transform">
+
+<h2>Transform Property</h2>
+
+<p>
+
+The <b>transform</b> property changes the position, size, angle or shape of an HTML element without affecting the surrounding layout.
+
+It is commonly used for animations and interactive effects.
+
+</p>
+
+<h3>Transform Functions</h3>
+
+<ul>
+
+<li>rotate()</li>
+
+<li>scale()</li>
+
+<li>translate()</li>
+
+<li>skew()</li>
+
+</ul>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+transform:value;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box:hover{
+
+transform:rotate(20deg);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When the mouse moves over the element, the browser rotates it by 20 degrees.
+
+The element changes visually without affecting nearby elements.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Multiple transform functions can be combined in a single property.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Does not affect document flow.</li>
+
+<li>Supports multiple transform functions.</li>
+
+<li>Commonly used with Transition.</li>
+
+<li>Creates modern UI animations.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Writing transform functions separately.</li>
+
+<li>Forgetting transition for smooth animation.</li>
+
+<li>Using incorrect units like px for rotate().</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Transform Property?</li>
+
+<li>Name four Transform functions.</li>
+
+<li>Does Transform affect layout?</li>
+
+<li>Can multiple Transform functions be combined?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Rotate a box using Transform.</li>
+
+<li>Scale a button on hover.</li>
+
+<li>Combine Rotate and Scale.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Transform Property changes the appearance of an element without changing the normal document layout.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="rotate">
+
+<h2>rotate()</h2>
+
+<p>
+
+The <b>rotate()</b> function rotates an HTML element clockwise or counter-clockwise around its center.
+
+Rotation is measured in degrees (<b>deg</b>).
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+transform:rotate(angle);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box:hover{
+
+transform:rotate(45deg);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser rotates the element by 45 degrees when the mouse hovers over it.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Positive values rotate clockwise, while negative values rotate counter-clockwise.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Uses degree (deg).</li>
+
+<li>Supports positive and negative values.</li>
+
+<li>Works best with Transition.</li>
+
+<li>Does not change layout.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using px instead of deg.</li>
+
+<li>Applying excessive rotation.</li>
+
+<li>Forgetting Transition.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is rotate()?</li>
+
+<li>Which unit is used with rotate()?</li>
+
+<li>What happens with negative values?</li>
+
+<li>Does rotate() affect layout?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Rotate an image by 90 degrees.</li>
+
+<li>Create a rotating icon on hover.</li>
+
+<li>Rotate a card by -15 degrees.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The rotate() function rotates an element using degree values without affecting page layout.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="scale">
+
+<h2>scale()</h2>
+
+<p>
+
+The <b>scale()</b> function increases or decreases the size of an HTML element.
+
+A value greater than <b>1</b> enlarges the element, while a value less than <b>1</b> reduces its size.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+transform:scale(value);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card:hover{
+
+transform:scale(1.1);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When the mouse moves over the card, it becomes 10% larger while maintaining its original position.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+scale() is one of the most commonly used Transform functions for hover effects.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>1 = Original size.</li>
+
+<li>Greater than 1 enlarges the element.</li>
+
+<li>Less than 1 reduces the size.</li>
+
+<li>Works smoothly with Transition.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using very large scale values.</li>
+
+<li>Forgetting Transition.</li>
+
+<li>Expecting layout changes after scaling.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is scale()?</li>
+
+<li>What does scale(1) mean?</li>
+
+<li>What happens with scale(0.5)?</li>
+
+<li>Where is scale() commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a card zoom effect.</li>
+
+<li>Increase an image size on hover.</li>
+
+<li>Create a button press effect using scale().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The scale() function changes the size of an element without affecting the document layout.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="translate">
+
+<h2>translate()</h2>
+
+<p>
+
+The <b>translate()</b> function moves an HTML element from its original position.
+
+Unlike Margin or Position, translate() changes only the visual position of an element without affecting the page layout.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+transform:translate(x,y);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box:hover{
+
+transform:translate(50px,20px);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When the mouse moves over the box, it shifts 50px horizontally and 20px vertically while keeping the surrounding layout unchanged.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Positive values move the element right and down, while negative values move it left and up.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Moves an element from its original position.</li>
+
+<li>Supports X and Y directions.</li>
+
+<li>Does not affect document flow.</li>
+
+<li>Works perfectly with Transition.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing translate() with Margin.</li>
+
+<li>Using transform multiple times separately.</li>
+
+<li>Forgetting Transition for smooth animation.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is translate()?</li>
+
+<li>Does translate() affect layout?</li>
+
+<li>What do positive values do?</li>
+
+<li>Can translate() move an element in both directions?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Move a box 100px to the right.</li>
+
+<li>Move a card diagonally using translate().</li>
+
+<li>Create a hover movement effect.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The translate() function visually moves an element without changing the document layout.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="skew">
+
+<h2>skew()</h2>
+
+<p>
+
+The <b>skew()</b> function tilts an HTML element along the X-axis, Y-axis or both.
+
+Instead of rotating the element, skew() slants its shape.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+transform:skew(x-angle,y-angle);
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card:hover{
+
+transform:skew(15deg);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+When the mouse moves over the card, the browser tilts the element by 15 degrees without changing its layout.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Skew is mainly used for creative UI designs and modern animations.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Uses degree (deg).</li>
+
+<li>Can skew on X-axis and Y-axis.</li>
+
+<li>Does not affect nearby elements.</li>
+
+<li>Often combined with Transition.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using very large skew values.</li>
+
+<li>Confusing skew() with rotate().</li>
+
+<li>Using px instead of deg.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is skew()?</li>
+
+<li>Which unit is used with skew()?</li>
+
+<li>Difference between rotate() and skew()?</li>
+
+<li>Can skew() work on both axes?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Skew a card by 20 degrees.</li>
+
+<li>Create a slanted button using skew().</li>
+
+<li>Compare rotate() and skew().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The skew() function tilts an element without changing its actual position in the document flow.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="shadow">
+
+<h2>Box Shadow Property</h2>
+
+<p>
+
+The <b>box-shadow</b> property adds shadow effects around an HTML element.
+
+It helps create depth, focus and a modern UI appearance.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+box-shadow:x-offset y-offset blur spread color;
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.card{
+
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The shadow appears below the card with a blur effect, making the element look elevated from the background.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Modern cards, modals and buttons commonly use Box Shadow.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Creates realistic depth.</li>
+
+<li>Supports multiple shadows.</li>
+
+<li>Works with RGBA colors.</li>
+
+<li>Improves UI appearance.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using very dark shadows.</li>
+
+<li>Applying excessive blur.</li>
+
+<li>Ignoring shadow consistency.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is box-shadow?</li>
+
+<li>Name the values of box-shadow.</li>
+
+<li>Can multiple shadows be applied?</li>
+
+<li>Where is box-shadow commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a shadow for a card.</li>
+
+<li>Add a shadow to a button.</li>
+
+<li>Create a glowing effect using box-shadow.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The box-shadow property creates depth by adding shadow effects around HTML elements.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="filter">
+
+<h2>Filter Property</h2>
+
+<p>
+
+The <b>filter</b> property applies graphical effects to HTML elements such as images, backgrounds and other visual components.
+
+It can blur, brighten, grayscale, invert and modify an element without editing the original image.
+
+</p>
+
+<h3>Common Filter Functions</h3>
+
+<table>
+
+<tr>
+
+<th>Function</th>
+
+<th>Purpose</th>
+
+</tr>
+
+<tr>
+
+<td>blur()</td>
+
+<td>Blurs the element.</td>
+
+</tr>
+
+<tr>
+
+<td>brightness()</td>
+
+<td>Adjusts brightness.</td>
+
+</tr>
+
+<tr>
+
+<td>contrast()</td>
+
+<td>Adjusts contrast.</td>
+
+</tr>
+
+<tr>
+
+<td>grayscale()</td>
+
+<td>Converts to black & white.</td>
+
+</tr>
+
+<tr>
+
+<td>invert()</td>
+
+<td>Inverts colors.</td>
+
+</tr>
+
+<tr>
+
+<td>sepia()</td>
+
+<td>Applies a vintage effect.</td>
+
+</tr>
+
+<tr>
+
+<td>drop-shadow()</td>
+
+<td>Adds a shadow around the visible shape.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+img:hover{
+
+filter:grayscale(100%)
+blur(2px)
+brightness(120%);
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser combines multiple filter functions and applies them from left to right, creating advanced visual effects.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Multiple filter functions can be combined in a single filter property.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Applies visual effects.</li>
+
+<li>Works best with images.</li>
+
+<li>Supports multiple filter functions.</li>
+
+<li>Often used with Transition.</li>
+
+<li>Creates modern UI effects.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using too many filters together.</li>
+
+<li>Applying heavy blur values.</li>
+
+<li>Forgetting Transition on hover effects.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Filter Property?</li>
+
+<li>Name five CSS filter functions.</li>
+
+<li>Can multiple filters be combined?</li>
+
+<li>Difference between box-shadow and drop-shadow()?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Convert an image to grayscale.</li>
+
+<li>Create a blur effect.</li>
+
+<li>Increase image brightness on hover.</li>
+
+<li>Create a vintage image using sepia().</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Filter Property applies graphical effects such as blur, brightness, grayscale and drop-shadow to create modern visual designs.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="background">
+
+<h2>Background Image Property</h2>
+
+<p>
+
+The <b>background-image</b> property is used to add an image as the background of an HTML element.
+
+Unlike the <b>&lt;img&gt;</b> tag, a background image becomes part of the element itself and is commonly used in hero sections, banners and cards.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+background-image:url("image.jpg");
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.hero{
+
+background-image:url("banner.jpg");
+
+height:400px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The browser loads the image and displays it as the background of the selected element.
+
+The image automatically repeats unless another background property is applied.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+Background images are commonly combined with background-size, background-position and background-repeat.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Uses the url() function.</li>
+
+<li>Can be applied to any HTML element.</li>
+
+<li>Repeats by default.</li>
+
+<li>Frequently used in Hero Sections.</li>
+
+<li>Can use multiple background images.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using an incorrect image path.</li>
+
+<li>Forgetting quotation marks.</li>
+
+<li>Ignoring image optimization.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is the Background Image Property?</li>
+
+<li>Which function loads the image?</li>
+
+<li>Does a background image repeat by default?</li>
+
+<li>Where is background-image commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Hero Section with a background image.</li>
+
+<li>Apply a background image to a card.</li>
+
+<li>Use a local image as the background.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The background-image property places an image behind an HTML element and is widely used in modern website layouts.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="bgsize">
+
+<h2>Background Size Property</h2>
+
+<p>
+
+The <b>background-size</b> property controls the size of a background image inside an HTML element.
+
+It determines whether the image keeps its original size, stretches or covers the entire container.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+background-size:value;
+
+}
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>auto</td>
+
+<td>Default image size.</td>
+
+</tr>
+
+<tr>
+
+<td>cover</td>
+
+<td>Fills the entire container.</td>
+
+</tr>
+
+<tr>
+
+<td>contain</td>
+
+<td>Shows the complete image.</td>
+
+</tr>
+
+<tr>
+
+<td>100% 100%</td>
+
+<td>Stretches the image.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+.hero{
+
+background-image:url("banner.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The image expands to completely cover the element while maintaining its aspect ratio.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The <b>cover</b> value is the most commonly used option for responsive Hero Sections.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls image size.</li>
+
+<li>Works with background-image.</li>
+
+<li>Supports cover and contain.</li>
+
+<li>Useful for responsive websites.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Stretching images using 100% 100%.</li>
+
+<li>Confusing cover with contain.</li>
+
+<li>Ignoring aspect ratio.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is background-size?</li>
+
+<li>Difference between cover and contain?</li>
+
+<li>Which value is used in Hero Sections?</li>
+
+<li>What does auto mean?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a Hero Section using cover.</li>
+
+<li>Compare cover and contain.</li>
+
+<li>Stretch an image using 100% 100%.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The background-size property controls how a background image fits inside an HTML element.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="objectfit">
+
+<h2>Object-fit Property</h2>
+
+<p>
+
+The <b>object-fit</b> property controls how an image or video fits inside its container.
+
+It works only with replaced elements such as <b>&lt;img&gt;</b> and <b>&lt;video&gt;</b>.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+img{
+
+object-fit:value;
+
+}
+
+</pre>
+
+<h3>Common Values</h3>
+
+<table>
+
+<tr>
+
+<th>Value</th>
+
+<th>Description</th>
+
+</tr>
+
+<tr>
+
+<td>fill</td>
+
+<td>Stretches the image.</td>
+
+</tr>
+
+<tr>
+
+<td>contain</td>
+
+<td>Shows the complete image.</td>
+
+</tr>
+
+<tr>
+
+<td>cover</td>
+
+<td>Fills the container while maintaining aspect ratio.</td>
+
+</tr>
+
+<tr>
+
+<td>none</td>
+
+<td>Keeps the original size.</td>
+
+</tr>
+
+<tr>
+
+<td>scale-down</td>
+
+<td>Uses the smaller result of none or contain.</td>
+
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+
+img{
+
+width:300px;
+
+height:200px;
+
+object-fit:cover;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The image fills the container without distortion by cropping the extra portions while maintaining its aspect ratio.
+
+</p>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+object-fit:cover is widely used in image galleries, profile cards and blogs.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Works with images and videos.</li>
+
+<li>Maintains image quality.</li>
+
+<li>Supports cover and contain.</li>
+
+<li>Prevents image distortion.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using object-fit without width and height.</li>
+
+<li>Confusing object-fit with background-size.</li>
+
+<li>Using fill when image quality is important.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is object-fit?</li>
+
+<li>Difference between object-fit and background-size?</li>
+
+<li>Which elements support object-fit?</li>
+
+<li>Which value is most commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create an image gallery using object-fit:cover.</li>
+
+<li>Compare cover and contain.</li>
+
+<li>Create a profile image without distortion.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The object-fit property controls how images and videos fit inside their containers while maintaining proper proportions.
+
+</p>
+
+</div>
+
+</section>
+<section class="card" id="position">
+
+<h2>Position Property</h2>
+
+<p>
+
+The <b>position</b> property specifies how an HTML element is positioned on a webpage.
+
+It controls the placement of an element using properties such as
+<b>top</b>, <b>right</b>, <b>bottom</b> and <b>left</b>.
+
+The five main position values are:
+
+<b>static, relative, absolute, fixed and sticky.</b>
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+selector{
+
+position:value;
+
+}
+
+</pre>
+
+<div class="note">
+
+<h3>⭐ Notes</h3>
+
+<p>
+
+The Position Property is widely used for navigation bars, floating buttons, popups, cards and responsive layouts.
+
+</p>
+
+</div>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Controls element positioning.</li>
+
+<li>Works with top, right, bottom and left.</li>
+
+<li>Has five position values.</li>
+
+<li>Essential for modern layouts.</li>
+
+</ul>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+The Position Property controls where an HTML element appears on a webpage.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="static">
+
+<h2>Static Position</h2>
+
+<p>
+
+<b>Static</b> is the default position value of every HTML element.
+
+Elements remain in the normal document flow and ignore the properties top, right, bottom and left.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+
+.box{
+
+position:static;
+
+}
+
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+position:static;
+
+top:50px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+Although <b>top:50px</b> is written, it has no effect because static elements cannot be moved.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Default value.</li>
+
+<li>Remains in normal flow.</li>
+
+<li>Ignores top, left, right and bottom.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using top or left with static elements.</li>
+
+<li>Expecting static elements to move.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Static Position?</li>
+
+<li>Can top work with Static?</li>
+
+<li>Is Static the default position?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a static div.</li>
+
+<li>Apply top:50px and observe the result.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Static is the default position and does not respond to top, right, bottom or left.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="relative">
+
+<h2>Relative Position</h2>
+
+<p>
+
+The <b>relative</b> position moves an element relative to its original position while still keeping its original space in the layout.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+.box{
+
+position:relative;
+
+top:20px;
+
+left:40px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The element moves 20px downward and 40px to the right, but its original space remains reserved.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Moves relative to original position.</li>
+
+<li>Original space remains occupied.</li>
+
+<li>Supports top, left, right and bottom.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Confusing Relative with Absolute.</li>
+
+<li>Using large offset values.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Relative Position?</li>
+
+<li>Does Relative keep its original space?</li>
+
+<li>Can Relative use top and left?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Move a box using relative positioning.</li>
+
+<li>Compare Static and Relative.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Relative Position moves an element while keeping its original layout space.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="absolute">
+
+<h2>Absolute Position</h2>
+
+<p>
+
+The <b>absolute</b> position removes an element from the normal document flow and positions it relative to its nearest positioned ancestor.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+.parent{
+
+position:relative;
+
+}
+
+.child{
+
+position:absolute;
+
+top:20px;
+
+right:20px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The child element is positioned relative to the parent because the parent has <b>position:relative</b>.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Removes the element from normal flow.</li>
+
+<li>Uses the nearest positioned parent.</li>
+
+<li>Perfect for badges and overlays.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting position:relative on the parent.</li>
+
+<li>Expecting Absolute elements to reserve space.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Absolute Position?</li>
+
+<li>Relative to which element does Absolute work?</li>
+
+<li>Does Absolute occupy layout space?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a notification badge.</li>
+
+<li>Position an icon at the top-right corner.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Absolute Position removes an element from normal flow and positions it relative to the nearest positioned ancestor.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="fixed">
+
+<h2>Fixed Position</h2>
+
+<p>
+
+The <b>fixed</b> position attaches an element to the browser window.
+
+The element remains visible even while scrolling.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+.button{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The button always stays at the bottom-right corner of the browser window.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Relative to the viewport.</li>
+
+<li>Stays visible during scrolling.</li>
+
+<li>Used for floating buttons.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Using Fixed when Sticky is needed.</li>
+
+<li>Covering important content.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Fixed Position?</li>
+
+<li>Does Fixed move while scrolling?</li>
+
+<li>Where is Fixed commonly used?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a floating WhatsApp button.</li>
+
+<li>Create a fixed Back to Top button.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Fixed Position keeps an element attached to the browser window during scrolling.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="sticky">
+
+<h2>Sticky Position</h2>
+
+<p>
+
+The <b>sticky</b> position behaves like Relative until a specified scroll position is reached.
+
+After that, it sticks to the specified position in the viewport.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+
+header{
+
+position:sticky;
+
+top:0;
+
+}
+
+</pre>
+
+<h3>Explanation</h3>
+
+<p>
+
+The header scrolls normally at first and then sticks to the top of the page when it reaches the specified position.
+
+</p>
+
+<div class="important">
+
+<h3>📌 Important Points</h3>
+
+<ul>
+
+<li>Combines Relative and Fixed behavior.</li>
+
+<li>Requires top, left, right or bottom.</li>
+
+<li>Commonly used for sticky navigation bars.</li>
+
+</ul>
+
+</div>
+
+<div class="mistake">
+
+<h3>⚠️ Common Mistakes</h3>
+
+<ul>
+
+<li>Forgetting to define top.</li>
+
+<li>Using Sticky inside overflowing containers.</li>
+
+</ul>
+
+</div>
+
+<div class="interview">
+
+<h3>💡 Interview Questions</h3>
+
+<ol>
+
+<li>What is Sticky Position?</li>
+
+<li>How is Sticky different from Fixed?</li>
+
+<li>Why is top required with Sticky?</li>
+
+</ol>
+
+</div>
+
+<div class="practice">
+
+<h3>📝 Practice Questions</h3>
+
+<ol>
+
+<li>Create a sticky navbar.</li>
+
+<li>Create a sticky sidebar.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Summary</h3>
+
+<p>
+
+Sticky Position behaves like Relative until scrolling reaches the specified position, after which it behaves like Fixed.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card" id="project">
+
+<h2>Mini Project - Modern Profile Card</h2>
+
+<p>
+
+Build a responsive profile card using the concepts learned in this level, including Background Image, Box Shadow, Transform, Transition and Position.
+
+This project helps you combine multiple CSS properties to create a modern UI component.
+
+</p>
+
+<div class="practice">
+
+<h3>📝 Challenge</h3>
+
+<ol>
+
+<li>Create a profile card with a background image.</li>
+
+<li>Add a profile image using object-fit: cover.</li>
+
+<li>Apply a smooth hover transition.</li>
+
+<li>Scale the card on hover.</li>
+
+<li>Add a soft box shadow.</li>
+
+<li>Place a verified badge using absolute positioning.</li>
+
+</ol>
+
+</div>
+
+<div class="summary">
+
+<h3>📖 Level 4 Summary</h3>
+
+<p>
+
+In this level, you learned Alpha Channel, Opacity, Transition, Transform, Translate, Skew, Box Shadow, Filter, Background Image, Background Size, Object-fit and Position. These concepts are essential for building modern, responsive and interactive user interfaces.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>🎉 Level 4 Completed</h2>
+
+<p>
+
+Congratulations! You have successfully completed <b>CSS Level 4</b>.
+
+In this level, you learned Alpha Channel, Opacity, Transition, Transform, Rotate, Scale, Translate, Skew, Box Shadow, Filter Property, Background Image, Background Size, Object-fit and Position.
+
+You also built a modern CSS Card Project using these concepts.
+
+You are now ready to move to <b>CSS Level 5</b>, where you will explore Flexbox, advanced layouts and responsive design techniques.
+
+</p>
+
+</section>
+
+<div class="navigation">
+
+<a href="level3.html" class="btn">
+
+<i class="ri-arrow-left-line"></i>
+
+Previous Level
+
+</a>
+
+<a href="level5.html" class="btn">
+
+Next Level
+
+<i class="ri-arrow-right-line"></i>
+
+</a>
+
+</div>
+
+<footer>
+
+<p>
+
+© 2026 On Time Tech Academy. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

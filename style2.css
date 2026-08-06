@@ -66,7 +66,7 @@ img {
 }
 
 .sidebar {
-  width: 280px;
+  width: 310px;
 
   background: #181818;
 
@@ -86,7 +86,7 @@ img {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 30px;
+  gap: 40px;
 }
 
 .logo {
@@ -156,6 +156,13 @@ img {
 .sidebar .back{
   width: max-content;
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar .back a:nth-of-type(1){
+  background-color: rgb(225, 15, 15);
 }
 
 .sidebar .back a{
